@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T23:50:48.745Z",
+  "fetchedAt": "2026-11-28T23:55:52.069Z",
   "swarms": [
     {
       "monsterId": 204,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-11-29T00:04:06.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 213,
-      "pokemon": "Shuckle",
-      "region": "Sinnoh",
-      "location": "Route 219",
-      "sourceId": 1795909994,
-      "despawnTimestamp": 1795909993,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-28T23:53:14.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,16 +19,24 @@
       "pokemon": "Houndoom",
       "region": "Kanto",
       "location": "Kindle Road",
-      "secondsAgo": 8242,
-      "sourceId": 1795901606
+      "secondsAgo": 8545,
+      "sourceId": 1795901607
+    },
+    {
+      "monsterId": 213,
+      "pokemon": "Shuckle",
+      "region": "Sinnoh",
+      "location": "Route 219",
+      "secondsAgo": 1657,
+      "sourceId": 1795908495
     },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Unova",
       "location": "Relic Castle",
-      "secondsAgo": 10304,
-      "sourceId": 1795899544
+      "secondsAgo": 10607,
+      "sourceId": 1795899545
     }
   ],
   "alpha": {
