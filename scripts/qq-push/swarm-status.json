@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-11-28T21:31:21.074Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-11-28T21:35:42.254Z",
+  "swarms": [
     {
-      "monsterId": 5,
-      "pokemon": "Charmeleon",
+      "monsterId": 229,
+      "pokemon": "Houndoom",
       "region": "Kanto",
-      "location": "Rock Tunnel",
-      "secondsAgo": 8955,
-      "sourceId": 1795892526
-    },
+      "location": "Kindle Road",
+      "sourceId": 1795903106,
+      "despawnTimestamp": 1795903106,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-28T21:58:26.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 158,
       "pokemon": "Totodile",
       "region": "Johto",
       "location": "Route 32",
-      "secondsAgo": 4471,
+      "secondsAgo": 4732,
       "sourceId": 1795897010
     },
     {
@@ -23,15 +27,15 @@
       "pokemon": "Croagunk",
       "region": "Hoenn",
       "location": "Route 121",
-      "secondsAgo": 6159,
-      "sourceId": 1795895322
+      "secondsAgo": 6421,
+      "sourceId": 1795895321
     },
     {
       "monsterId": 389,
       "pokemon": "Torterra",
       "region": "Sinnoh",
       "location": "Route 212",
-      "secondsAgo": 1729,
+      "secondsAgo": 1990,
       "sourceId": 1795899752
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Volcarona",
       "region": "Unova",
       "location": "Relic Castle",
-      "secondsAgo": 1936,
+      "secondsAgo": 2197,
       "sourceId": 1795899545
     }
   ],
