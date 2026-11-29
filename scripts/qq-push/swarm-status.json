@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-11-29T17:20:50.888Z",
-  "swarms": [],
+  "fetchedAt": "2026-11-29T17:25:44.977Z",
+  "swarms": [
+    {
+      "monsterId": 455,
+      "pokemon": "Carnivine",
+      "region": "Sinnoh",
+      "location": "Route 225",
+      "sourceId": 1795974379,
+      "despawnTimestamp": 1795974378,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-29T17:46:19.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 346,
       "pokemon": "Cradily",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 1952,
+      "secondsAgo": 2246,
       "sourceId": 1795970898
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Houndoom",
       "region": "Johto",
       "location": "Burned Tower",
-      "secondsAgo": 6659,
+      "secondsAgo": 6953,
       "sourceId": 1795966191
     },
     {
@@ -23,24 +35,16 @@
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 5304,
+      "secondsAgo": 5598,
       "sourceId": 1795967546
-    },
-    {
-      "monsterId": 412,
-      "pokemon": "Burmy",
-      "region": "Sinnoh",
-      "location": "Route 202",
-      "secondsAgo": 13517,
-      "sourceId": 1795959333
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 9072,
-      "sourceId": 1795963778
+      "secondsAgo": 9367,
+      "sourceId": 1795963777
     }
   ],
   "alpha": {
