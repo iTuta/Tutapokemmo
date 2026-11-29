@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-11-29T20:55:52.339Z",
+  "fetchedAt": "2026-11-29T21:01:40.814Z",
   "swarms": [
-    {
-      "monsterId": 198,
-      "pokemon": "Murkrow",
-      "region": "Kanto",
-      "location": "Route 7",
-      "sourceId": 1795985922,
-      "despawnTimestamp": 1795985922,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-29T20:58:42.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 349,
       "pokemon": "Feebas",
@@ -22,31 +11,42 @@
       "hasValuable": false,
       "timestampUtc": "2026-11-29T21:18:11.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 390,
+      "pokemon": "Chimchar",
+      "region": "Sinnoh",
+      "location": "Route 211",
+      "sourceId": 1795987342,
+      "despawnTimestamp": 1795987342,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-29T21:22:22.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
+    {
+      "monsterId": 198,
+      "pokemon": "Murkrow",
+      "region": "Kanto",
+      "location": "Route 7",
+      "secondsAgo": 1677,
+      "sourceId": 1795984423
+    },
     {
       "monsterId": 517,
       "pokemon": "Munna",
       "region": "Hoenn",
       "location": "Route 102",
-      "secondsAgo": 2892,
-      "sourceId": 1795982860
-    },
-    {
-      "monsterId": 455,
-      "pokemon": "Carnivine",
-      "region": "Sinnoh",
-      "location": "Route 225",
-      "secondsAgo": 12873,
-      "sourceId": 1795972879
+      "secondsAgo": 3241,
+      "sourceId": 1795982859
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 21974,
+      "secondsAgo": 22322,
       "sourceId": 1795963778
     }
   ],
