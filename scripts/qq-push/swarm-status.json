@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T20:50:51.437Z",
+  "fetchedAt": "2026-11-29T20:55:52.339Z",
   "swarms": [
     {
       "monsterId": 198,
@@ -11,23 +11,26 @@
       "hasValuable": false,
       "timestampUtc": "2026-11-29T20:58:42.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 349,
+      "pokemon": "Feebas",
+      "region": "Johto",
+      "location": "Lake Of Rage",
+      "sourceId": 1795987091,
+      "despawnTimestamp": 1795987091,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-29T21:18:11.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
-    {
-      "monsterId": 157,
-      "pokemon": "Typhlosion",
-      "region": "Johto",
-      "location": "Route 45",
-      "secondsAgo": 6649,
-      "sourceId": 1795978802
-    },
     {
       "monsterId": 517,
       "pokemon": "Munna",
       "region": "Hoenn",
       "location": "Route 102",
-      "secondsAgo": 2591,
+      "secondsAgo": 2892,
       "sourceId": 1795982860
     },
     {
@@ -35,7 +38,7 @@
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 12572,
+      "secondsAgo": 12873,
       "sourceId": 1795972879
     },
     {
@@ -43,7 +46,7 @@
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 21673,
+      "secondsAgo": 21974,
       "sourceId": 1795963778
     }
   ],
