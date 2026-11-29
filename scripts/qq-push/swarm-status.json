@@ -1,45 +1,46 @@
 {
-  "fetchedAt": "2026-11-29T23:05:45.522Z",
-  "swarms": [
-    {
-      "monsterId": 328,
-      "pokemon": "Trapinch",
-      "region": "Sinnoh",
-      "location": "Oreburgh Mine",
-      "sourceId": 1795993798,
-      "despawnTimestamp": 1795993798,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-29T23:09:58.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 373,
-      "pokemon": "Salamence",
-      "region": "Unova",
-      "location": "Dragonspiral Tower",
-      "sourceId": 1795993740,
-      "despawnTimestamp": 1795993739,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-29T23:09:00.000Z",
-      "publishedBy": ""
-    }
-  ],
+  "fetchedAt": "2026-11-29T23:10:47.887Z",
+  "swarms": [],
   "lastSeen": [
     {
       "monsterId": 416,
       "pokemon": "Vespiquen",
       "region": "Kanto",
       "location": "Five Isle Meadow",
-      "secondsAgo": 5292,
+      "secondsAgo": 5594,
       "sourceId": 1795988253
+    },
+    {
+      "monsterId": 349,
+      "pokemon": "Feebas",
+      "region": "Johto",
+      "location": "Lake Of Rage",
+      "secondsAgo": 8256,
+      "sourceId": 1795985591
     },
     {
       "monsterId": 260,
       "pokemon": "Swampert",
       "region": "Hoenn",
       "location": "Route 109",
-      "secondsAgo": 7390,
+      "secondsAgo": 7692,
       "sourceId": 1795986155
+    },
+    {
+      "monsterId": 328,
+      "pokemon": "Trapinch",
+      "region": "Sinnoh",
+      "location": "Oreburgh Mine",
+      "secondsAgo": 1549,
+      "sourceId": 1795992298
+    },
+    {
+      "monsterId": 373,
+      "pokemon": "Salamence",
+      "region": "Unova",
+      "location": "Dragonspiral Tower",
+      "secondsAgo": 1607,
+      "sourceId": 1795992240
     }
   ],
   "alpha": {
