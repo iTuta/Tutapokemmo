@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-11-29T04:55:45.046Z",
-  "swarms": [],
+  "fetchedAt": "2026-11-29T05:01:07.583Z",
+  "swarms": [
+    {
+      "monsterId": 388,
+      "pokemon": "Grotle",
+      "region": "Sinnoh",
+      "location": "Sendoff Spring",
+      "sourceId": 1795929879,
+      "despawnTimestamp": 1795929879,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-29T05:24:39.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 135,
       "pokemon": "Jolteon",
       "region": "Kanto",
       "location": "Ruin Valley",
-      "secondsAgo": 2787,
-      "sourceId": 1795925358
+      "secondsAgo": 3110,
+      "sourceId": 1795925357
     },
     {
       "monsterId": 158,
       "pokemon": "Totodile",
       "region": "Johto",
       "location": "Route 32",
-      "secondsAgo": 8392,
+      "secondsAgo": 8714,
       "sourceId": 1795919753
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Croagunk",
       "region": "Hoenn",
       "location": "Route 121",
-      "secondsAgo": 32823,
-      "sourceId": 1795895322
-    },
-    {
-      "monsterId": 392,
-      "pokemon": "Infernape",
-      "region": "Sinnoh",
-      "location": "Route 221",
-      "secondsAgo": 10945,
-      "sourceId": 1795917200
+      "secondsAgo": 33146,
+      "sourceId": 1795895321
     },
     {
       "monsterId": 125,
       "pokemon": "Electabuzz",
       "region": "Unova",
       "location": "Chargestone Cave",
-      "secondsAgo": 3131,
+      "secondsAgo": 3453,
       "sourceId": 1795925014
     }
   ],
