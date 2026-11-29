@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T16:01:04.283Z",
+  "fetchedAt": "2026-11-29T16:05:47.014Z",
   "swarms": [
     {
       "monsterId": 319,
@@ -7,7 +7,7 @@
       "region": "Kanto",
       "location": "Water Labyrinth",
       "sourceId": 1795968574,
-      "despawnTimestamp": 1795968574,
+      "despawnTimestamp": 1795968573,
       "hasValuable": false,
       "timestampUtc": "2026-11-29T16:09:34.000Z",
       "publishedBy": ""
@@ -18,7 +18,7 @@
       "region": "Hoenn",
       "location": "Seafloor Cavern",
       "sourceId": 1795969046,
-      "despawnTimestamp": 1795969046,
+      "despawnTimestamp": 1795969045,
       "hasValuable": false,
       "timestampUtc": "2026-11-29T16:17:26.000Z",
       "publishedBy": ""
@@ -30,16 +30,24 @@
       "pokemon": "Houndoom",
       "region": "Johto",
       "location": "Burned Tower",
-      "secondsAgo": 1873,
+      "secondsAgo": 2155,
       "sourceId": 1795966191
+    },
+    {
+      "monsterId": 412,
+      "pokemon": "Burmy",
+      "region": "Sinnoh",
+      "location": "Route 202",
+      "secondsAgo": 9013,
+      "sourceId": 1795959333
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 4286,
-      "sourceId": 1795963778
+      "secondsAgo": 4569,
+      "sourceId": 1795963777
     }
   ],
   "alpha": {
@@ -52,6 +60,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-11-29T11:18:21.000Z",
     "timestampRaw": "2026-11-29T11:18:21.000Z",
-    "publishedBy": ""
+    "publishedBy": "IronLion"
   }
 }
