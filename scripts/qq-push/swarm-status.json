@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-11-29T19:10:56.096Z",
+  "fetchedAt": "2026-11-29T19:16:09.119Z",
   "swarms": [
+    {
+      "monsterId": 6,
+      "pokemon": "Charizard",
+      "region": "Kanto",
+      "location": "Mt. Ember",
+      "sourceId": 1795980975,
+      "despawnTimestamp": 1795980975,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-29T19:36:15.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 157,
       "pokemon": "Typhlosion",
@@ -11,34 +22,23 @@
       "hasValuable": false,
       "timestampUtc": "2026-11-29T19:25:01.000Z",
       "publishedBy": ""
-    },
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 453,
       "pokemon": "Croagunk",
       "region": "Hoenn",
       "location": "Route 121",
-      "sourceId": 1795979526,
-      "despawnTimestamp": 1795979526,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-29T19:12:06.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 346,
-      "pokemon": "Cradily",
-      "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "secondsAgo": 8557,
-      "sourceId": 1795970899
+      "secondsAgo": 1742,
+      "sourceId": 1795978027
     },
     {
       "monsterId": 455,
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 6576,
+      "secondsAgo": 6889,
       "sourceId": 1795972880
     },
     {
@@ -46,7 +46,7 @@
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 15678,
+      "secondsAgo": 15991,
       "sourceId": 1795963778
     }
   ],
