@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-11-29T16:05:47.014Z",
+  "fetchedAt": "2026-11-29T16:10:46.325Z",
   "swarms": [
-    {
-      "monsterId": 319,
-      "pokemon": "Sharpedo",
-      "region": "Kanto",
-      "location": "Water Labyrinth",
-      "sourceId": 1795968574,
-      "despawnTimestamp": 1795968573,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-29T16:09:34.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
       "sourceId": 1795969046,
-      "despawnTimestamp": 1795969045,
+      "despawnTimestamp": 1795969046,
       "hasValuable": false,
       "timestampUtc": "2026-11-29T16:17:26.000Z",
       "publishedBy": ""
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 319,
+      "pokemon": "Sharpedo",
+      "region": "Kanto",
+      "location": "Water Labyrinth",
+      "secondsAgo": 1571,
+      "sourceId": 1795967075
+    },
+    {
       "monsterId": 229,
       "pokemon": "Houndoom",
       "region": "Johto",
       "location": "Burned Tower",
-      "secondsAgo": 2155,
+      "secondsAgo": 2455,
       "sourceId": 1795966191
     },
     {
@@ -38,16 +35,16 @@
       "pokemon": "Burmy",
       "region": "Sinnoh",
       "location": "Route 202",
-      "secondsAgo": 9013,
-      "sourceId": 1795959333
+      "secondsAgo": 9312,
+      "sourceId": 1795959334
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 4569,
-      "sourceId": 1795963777
+      "secondsAgo": 4868,
+      "sourceId": 1795963778
     }
   ],
   "alpha": {
