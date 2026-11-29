@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-11-29T13:15:44.150Z",
-  "swarms": [],
+  "fetchedAt": "2026-11-29T13:20:53.152Z",
+  "swarms": [
+    {
+      "monsterId": 152,
+      "pokemon": "Chikorita",
+      "region": "Johto",
+      "location": "Route 31",
+      "sourceId": 1795959814,
+      "despawnTimestamp": 1795959814,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-29T13:43:34.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 211,
       "pokemon": "Qwilfish",
       "region": "Kanto",
       "location": "Route 20",
-      "secondsAgo": 3323,
+      "secondsAgo": 3632,
       "sourceId": 1795954821
-    },
-    {
-      "monsterId": 176,
-      "pokemon": "Togetic",
-      "region": "Johto",
-      "location": "Route 27",
-      "secondsAgo": 4745,
-      "sourceId": 1795953399
     },
     {
       "monsterId": 299,
       "pokemon": "Nosepass",
       "region": "Hoenn",
       "location": "Granite Cave",
-      "secondsAgo": 4116,
+      "secondsAgo": 4425,
       "sourceId": 1795954028
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Tropius",
       "region": "Sinnoh",
       "location": "Route 226",
-      "secondsAgo": 7763,
+      "secondsAgo": 8072,
       "sourceId": 1795950381
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Togetic",
       "region": "Unova",
       "location": "Dreamyard",
-      "secondsAgo": 3778,
+      "secondsAgo": 4087,
       "sourceId": 1795954366
     }
   ],
