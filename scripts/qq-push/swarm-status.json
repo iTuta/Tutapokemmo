@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T04:20:56.098Z",
+  "fetchedAt": "2026-11-29T04:25:39.877Z",
   "swarms": [
     {
       "monsterId": 135,
@@ -7,7 +7,7 @@
       "region": "Kanto",
       "location": "Ruin Valley",
       "sourceId": 1795926857,
-      "despawnTimestamp": 1795926857,
+      "despawnTimestamp": 1795926856,
       "hasValuable": false,
       "timestampUtc": "2026-11-29T04:34:17.000Z",
       "publishedBy": ""
@@ -30,16 +30,24 @@
       "pokemon": "Totodile",
       "region": "Johto",
       "location": "Route 32",
-      "secondsAgo": 6303,
+      "secondsAgo": 6586,
       "sourceId": 1795919753
+    },
+    {
+      "monsterId": 453,
+      "pokemon": "Croagunk",
+      "region": "Hoenn",
+      "location": "Route 121",
+      "secondsAgo": 31018,
+      "sourceId": 1795895321
     },
     {
       "monsterId": 392,
       "pokemon": "Infernape",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 8856,
-      "sourceId": 1795917200
+      "secondsAgo": 9140,
+      "sourceId": 1795917199
     }
   ],
   "alpha": {
@@ -52,6 +60,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-11-28T23:40:05.000Z",
     "timestampRaw": "2026-11-28T23:40:05.000Z",
-    "publishedBy": ""
+    "publishedBy": "IronLion"
   }
 }
