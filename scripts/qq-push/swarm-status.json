@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-11-29T04:05:47.564Z",
+  "fetchedAt": "2026-11-29T04:10:51.992Z",
   "swarms": [
+    {
+      "monsterId": 135,
+      "pokemon": "Jolteon",
+      "region": "Kanto",
+      "location": "Ruin Valley",
+      "sourceId": 1795926857,
+      "despawnTimestamp": 1795926856,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-29T04:34:17.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 125,
       "pokemon": "Electabuzz",
       "region": "Unova",
       "location": "Chargestone Cave",
       "sourceId": 1795926513,
-      "despawnTimestamp": 1795926513,
+      "despawnTimestamp": 1795926512,
       "hasValuable": false,
       "timestampUtc": "2026-11-29T04:28:33.000Z",
       "publishedBy": ""
@@ -15,19 +26,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 141,
-      "pokemon": "Kabutops",
-      "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "secondsAgo": 11483,
-      "sourceId": 1795913664
-    },
-    {
       "monsterId": 158,
       "pokemon": "Totodile",
       "region": "Johto",
       "location": "Route 32",
-      "secondsAgo": 5394,
+      "secondsAgo": 5698,
       "sourceId": 1795919753
     },
     {
@@ -35,7 +38,7 @@
       "pokemon": "Infernape",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 7948,
+      "secondsAgo": 8252,
       "sourceId": 1795917199
     }
   ],
