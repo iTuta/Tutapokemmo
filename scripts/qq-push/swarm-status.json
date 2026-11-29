@@ -1,38 +1,42 @@
 {
-  "fetchedAt": "2026-11-29T09:46:18.590Z",
-  "swarms": [],
+  "fetchedAt": "2026-11-29T09:50:47.215Z",
+  "swarms": [
+    {
+      "monsterId": 455,
+      "pokemon": "Carnivine",
+      "region": "Unova",
+      "location": "Route 18",
+      "sourceId": 1795947190,
+      "despawnTimestamp": 1795947190,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-29T10:13:10.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 115,
       "pokemon": "Kangaskhan",
       "region": "Johto",
       "location": "Dark Cave",
-      "secondsAgo": 5201,
-      "sourceId": 1795940377
+      "secondsAgo": 5469,
+      "sourceId": 1795940378
     },
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 15134,
-      "sourceId": 1795930444
+      "secondsAgo": 15402,
+      "sourceId": 1795930445
     },
     {
       "monsterId": 115,
       "pokemon": "Kangaskhan",
       "region": "Sinnoh",
       "location": "Wayward Cave",
-      "secondsAgo": 3643,
-      "sourceId": 1795941935
-    },
-    {
-      "monsterId": 162,
-      "pokemon": "Furret",
-      "region": "Unova",
-      "location": "Abundant Shrine",
-      "secondsAgo": 12548,
-      "sourceId": 1795933030
+      "secondsAgo": 3911,
+      "sourceId": 1795941936
     }
   ],
   "alpha": {
