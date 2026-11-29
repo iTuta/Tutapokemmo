@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-11-29T02:31:02.579Z",
-  "swarms": [],
+  "fetchedAt": "2026-11-29T02:35:55.685Z",
+  "swarms": [
+    {
+      "monsterId": 158,
+      "pokemon": "Totodile",
+      "region": "Johto",
+      "location": "Route 32",
+      "sourceId": 1795921252,
+      "despawnTimestamp": 1795921252,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-29T03:00:52.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 141,
       "pokemon": "Kabutops",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 5798,
+      "secondsAgo": 6091,
       "sourceId": 1795913664
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Johto",
-      "location": "Route 36",
-      "secondsAgo": 10315,
-      "sourceId": 1795909147
     },
     {
       "monsterId": 453,
       "pokemon": "Croagunk",
       "region": "Hoenn",
       "location": "Route 121",
-      "secondsAgo": 24141,
+      "secondsAgo": 24434,
       "sourceId": 1795895321
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Infernape",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 2263,
+      "secondsAgo": 2556,
       "sourceId": 1795917199
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Porygon2",
       "region": "Unova",
       "location": "P2 Laboratory",
-      "secondsAgo": 3291,
+      "secondsAgo": 3584,
       "sourceId": 1795916171
     }
   ],
