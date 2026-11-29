@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-11-29T14:25:42.468Z",
+  "fetchedAt": "2026-11-29T14:31:00.585Z",
   "swarms": [
-    {
-      "monsterId": 5,
-      "pokemon": "Charmeleon",
-      "region": "Kanto",
-      "location": "Rock Tunnel",
-      "sourceId": 1795962381,
-      "despawnTimestamp": 1795962381,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-29T14:26:21.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 102,
       "pokemon": "Exeggcute",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 5,
+      "pokemon": "Charmeleon",
+      "region": "Kanto",
+      "location": "Rock Tunnel",
+      "secondsAgo": 1779,
+      "sourceId": 1795960881
+    },
+    {
       "monsterId": 299,
       "pokemon": "Nosepass",
       "region": "Hoenn",
       "location": "Granite Cave",
-      "secondsAgo": 8314,
+      "secondsAgo": 8632,
       "sourceId": 1795954028
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Burmy",
       "region": "Sinnoh",
       "location": "Route 202",
-      "secondsAgo": 3008,
+      "secondsAgo": 3326,
       "sourceId": 1795959334
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Togetic",
       "region": "Unova",
       "location": "Dreamyard",
-      "secondsAgo": 7976,
+      "secondsAgo": 8294,
       "sourceId": 1795954366
     }
   ],
