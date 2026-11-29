@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-11-29T15:26:13.411Z",
-  "swarms": [],
+  "fetchedAt": "2026-11-29T15:30:56.831Z",
+  "swarms": [
+    {
+      "monsterId": 229,
+      "pokemon": "Houndoom",
+      "region": "Johto",
+      "location": "Burned Tower",
+      "sourceId": 1795967690,
+      "despawnTimestamp": 1795967690,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-29T15:54:50.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 5,
       "pokemon": "Charmeleon",
       "region": "Kanto",
       "location": "Rock Tunnel",
-      "secondsAgo": 5091,
-      "sourceId": 1795960882
-    },
-    {
-      "monsterId": 102,
-      "pokemon": "Exeggcute",
-      "region": "Johto",
-      "location": "Route 30",
-      "secondsAgo": 3769,
-      "sourceId": 1795962204
+      "secondsAgo": 5375,
+      "sourceId": 1795960881
     },
     {
       "monsterId": 429,
       "pokemon": "Mismagius",
       "region": "Hoenn",
       "location": "Route 122",
-      "secondsAgo": 2889,
+      "secondsAgo": 3172,
       "sourceId": 1795963084
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 2195,
+      "secondsAgo": 2478,
       "sourceId": 1795963778
     }
   ],
