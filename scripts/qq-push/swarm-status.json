@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T12:21:21.747Z",
+  "fetchedAt": "2026-11-29T12:25:40.705Z",
   "swarms": [
     {
       "monsterId": 211,
@@ -10,28 +10,6 @@
       "despawnTimestamp": 1795956319,
       "hasValuable": false,
       "timestampUtc": "2026-11-29T12:45:19.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 176,
-      "pokemon": "Togetic",
-      "region": "Johto",
-      "location": "Route 27",
-      "sourceId": 1795954898,
-      "despawnTimestamp": 1795954897,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-29T12:21:38.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 299,
-      "pokemon": "Nosepass",
-      "region": "Hoenn",
-      "location": "Granite Cave",
-      "sourceId": 1795954987,
-      "despawnTimestamp": 1795954986,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-29T12:23:07.000Z",
       "publishedBy": ""
     },
     {
@@ -48,11 +26,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 176,
+      "pokemon": "Togetic",
+      "region": "Johto",
+      "location": "Route 27",
+      "secondsAgo": 1742,
+      "sourceId": 1795953398
+    },
+    {
+      "monsterId": 299,
+      "pokemon": "Nosepass",
+      "region": "Hoenn",
+      "location": "Granite Cave",
+      "secondsAgo": 1113,
+      "sourceId": 1795954027
+    },
+    {
       "monsterId": 357,
       "pokemon": "Tropius",
       "region": "Sinnoh",
       "location": "Route 226",
-      "secondsAgo": 4500,
+      "secondsAgo": 4759,
       "sourceId": 1795950381
     }
   ],
