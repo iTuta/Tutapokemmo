@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-11-30T19:10:52.953Z",
-  "swarms": [],
+  "fetchedAt": "2026-11-30T19:15:56.636Z",
+  "swarms": [
+    {
+      "monsterId": 157,
+      "pokemon": "Typhlosion",
+      "region": "Johto",
+      "location": "Route 45",
+      "sourceId": 1796067586,
+      "despawnTimestamp": 1796067585,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-30T19:39:46.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 350,
       "pokemon": "Milotic",
       "region": "Kanto",
       "location": "Resort Gorgeous",
-      "secondsAgo": 3145,
+      "secondsAgo": 3449,
       "sourceId": 1796062707
-    },
-    {
-      "monsterId": 229,
-      "pokemon": "Houndoom",
-      "region": "Johto",
-      "location": "Burned Tower",
-      "secondsAgo": 7795,
-      "sourceId": 1796058057
     },
     {
       "monsterId": 223,
       "pokemon": "Remoraid",
       "region": "Hoenn",
       "location": "Route 108",
-      "secondsAgo": 3096,
+      "secondsAgo": 3400,
       "sourceId": 1796062756
     },
     {
@@ -31,15 +35,15 @@
       "pokemon": "Scyther",
       "region": "Sinnoh",
       "location": "Route 210",
-      "secondsAgo": 5326,
-      "sourceId": 1796060526
+      "secondsAgo": 5629,
+      "sourceId": 1796060527
     },
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 8216,
+      "secondsAgo": 8520,
       "sourceId": 1796057636
     }
   ],
