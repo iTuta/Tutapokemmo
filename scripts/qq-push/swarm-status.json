@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T17:15:52.194Z",
+  "fetchedAt": "2026-11-30T17:20:54.307Z",
   "swarms": [
     {
       "monsterId": 229,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-11-30T17:25:57.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 311,
-      "pokemon": "Plusle",
-      "region": "Unova",
-      "location": "Route 5",
-      "sourceId": 1796059136,
-      "despawnTimestamp": 1796059136,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-30T17:18:56.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,7 +19,7 @@
       "pokemon": "Blastoise",
       "region": "Kanto",
       "location": "Cape Brink",
-      "secondsAgo": 7231,
+      "secondsAgo": 7533,
       "sourceId": 1796051721
     },
     {
@@ -38,7 +27,7 @@
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
-      "secondsAgo": 13592,
+      "secondsAgo": 13894,
       "sourceId": 1796045360
     },
     {
@@ -46,8 +35,16 @@
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "Route 207",
-      "secondsAgo": 12457,
+      "secondsAgo": 12759,
       "sourceId": 1796046495
+    },
+    {
+      "monsterId": 311,
+      "pokemon": "Plusle",
+      "region": "Unova",
+      "location": "Route 5",
+      "secondsAgo": 1617,
+      "sourceId": 1796057637
     }
   ],
   "alpha": {
