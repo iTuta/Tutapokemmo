@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-11-30T03:55:44.001Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-11-30T04:01:07.182Z",
+  "swarms": [
     {
-      "monsterId": 314,
-      "pokemon": "Illumise",
+      "monsterId": 457,
+      "pokemon": "Lumineon",
       "region": "Kanto",
-      "location": "Water Path",
-      "secondsAgo": 8534,
-      "sourceId": 1796002409
-    },
+      "location": "Route 12",
+      "sourceId": 1796012564,
+      "despawnTimestamp": 1796012564,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-30T04:22:44.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Johto",
       "location": "Cliff Cave",
-      "secondsAgo": 6359,
+      "secondsAgo": 6683,
       "sourceId": 1796004584
     },
     {
@@ -23,15 +27,15 @@
       "pokemon": "Sudowoodo",
       "region": "Hoenn",
       "location": "Battle Frontier",
-      "secondsAgo": 16841,
-      "sourceId": 1795994102
+      "secondsAgo": 17164,
+      "sourceId": 1795994103
     },
     {
       "monsterId": 281,
       "pokemon": "Kirlia",
       "region": "Sinnoh",
       "location": "Snowpoint Temple",
-      "secondsAgo": 8652,
+      "secondsAgo": 8976,
       "sourceId": 1796002291
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 7664,
+      "secondsAgo": 7988,
       "sourceId": 1796003279
     }
   ],
