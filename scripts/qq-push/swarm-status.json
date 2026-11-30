@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-11-30T12:20:50.770Z",
-  "swarms": [],
+  "fetchedAt": "2026-11-30T12:25:45.428Z",
+  "swarms": [
+    {
+      "monsterId": 227,
+      "pokemon": "Skarmory",
+      "region": "Johto",
+      "location": "Route 26",
+      "sourceId": 1796042977,
+      "despawnTimestamp": 1796042977,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-30T12:49:37.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 373,
       "pokemon": "Salamence",
       "region": "Kanto",
       "location": "Victory Road",
-      "secondsAgo": 18248,
+      "secondsAgo": 18543,
       "sourceId": 1796023002
-    },
-    {
-      "monsterId": 448,
-      "pokemon": "Lucario",
-      "region": "Johto",
-      "location": "Mt. Silver Cave",
-      "secondsAgo": 3679,
-      "sourceId": 1796037571
     },
     {
       "monsterId": 254,
       "pokemon": "Sceptile",
       "region": "Hoenn",
       "location": "Route 119",
-      "secondsAgo": 1588,
+      "secondsAgo": 1883,
       "sourceId": 1796039662
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Whiscash",
       "region": "Sinnoh",
       "location": "Ravaged Path",
-      "secondsAgo": 3883,
+      "secondsAgo": 4178,
       "sourceId": 1796037367
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Pupitar",
       "region": "Unova",
       "location": "Twist Mountain",
-      "secondsAgo": 3454,
+      "secondsAgo": 3749,
       "sourceId": 1796037796
     }
   ],
