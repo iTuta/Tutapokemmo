@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-11-30T20:20:55.611Z",
+  "fetchedAt": "2026-11-30T20:25:59.792Z",
   "swarms": [
+    {
+      "monsterId": 281,
+      "pokemon": "Kirlia",
+      "region": "Johto",
+      "location": "Route 43",
+      "sourceId": 1796071855,
+      "despawnTimestamp": 1796071854,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-30T20:50:55.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 479,
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
       "sourceId": 1796071267,
-      "despawnTimestamp": 1796071267,
+      "despawnTimestamp": 1796071266,
       "hasValuable": false,
       "timestampUtc": "2026-11-30T20:41:07.000Z",
       "publishedBy": ""
@@ -30,23 +41,15 @@
       "pokemon": "Milotic",
       "region": "Kanto",
       "location": "Resort Gorgeous",
-      "secondsAgo": 7348,
+      "secondsAgo": 7652,
       "sourceId": 1796062707
-    },
-    {
-      "monsterId": 157,
-      "pokemon": "Typhlosion",
-      "region": "Johto",
-      "location": "Route 45",
-      "secondsAgo": 3969,
-      "sourceId": 1796066086
     },
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 12419,
+      "secondsAgo": 12723,
       "sourceId": 1796057636
     }
   ],
