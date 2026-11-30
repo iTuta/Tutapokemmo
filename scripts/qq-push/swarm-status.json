@@ -1,28 +1,6 @@
 {
-  "fetchedAt": "2026-11-30T01:55:50.532Z",
+  "fetchedAt": "2026-11-30T02:01:31.215Z",
   "swarms": [
-    {
-      "monsterId": 314,
-      "pokemon": "Illumise",
-      "region": "Kanto",
-      "location": "Water Path",
-      "sourceId": 1796003909,
-      "despawnTimestamp": 1796003909,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-30T01:58:29.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 281,
-      "pokemon": "Kirlia",
-      "region": "Sinnoh",
-      "location": "Snowpoint Temple",
-      "sourceId": 1796003791,
-      "despawnTimestamp": 1796003790,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-30T01:56:31.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 224,
       "pokemon": "Octillery",
@@ -37,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 314,
+      "pokemon": "Illumise",
+      "region": "Kanto",
+      "location": "Water Path",
+      "secondsAgo": 1681,
+      "sourceId": 1796002410
+    },
+    {
       "monsterId": 349,
       "pokemon": "Feebas",
       "region": "Johto",
       "location": "Lake Of Rage",
-      "secondsAgo": 18158,
+      "secondsAgo": 18499,
       "sourceId": 1795985592
     },
     {
@@ -49,8 +35,16 @@
       "pokemon": "Sudowoodo",
       "region": "Hoenn",
       "location": "Battle Frontier",
-      "secondsAgo": 9647,
+      "secondsAgo": 9988,
       "sourceId": 1795994103
+    },
+    {
+      "monsterId": 281,
+      "pokemon": "Kirlia",
+      "region": "Sinnoh",
+      "location": "Snowpoint Temple",
+      "secondsAgo": 1800,
+      "sourceId": 1796002291
     }
   ],
   "alpha": {
