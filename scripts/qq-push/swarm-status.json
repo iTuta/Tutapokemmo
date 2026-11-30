@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-11-30T09:31:00.822Z",
-  "swarms": [],
+  "fetchedAt": "2026-11-30T09:35:51.659Z",
+  "swarms": [
+    {
+      "monsterId": 248,
+      "pokemon": "Tyranitar",
+      "region": "Sinnoh",
+      "location": "Stark Mountain",
+      "sourceId": 1796032563,
+      "despawnTimestamp": 1796032563,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-30T09:56:03.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 373,
       "pokemon": "Salamence",
       "region": "Kanto",
       "location": "Victory Road",
-      "secondsAgo": 8059,
-      "sourceId": 1796023001
+      "secondsAgo": 8349,
+      "sourceId": 1796023002
     },
     {
       "monsterId": 128,
       "pokemon": "Tauros",
       "region": "Johto",
       "location": "Route 38",
-      "secondsAgo": 2506,
+      "secondsAgo": 2797,
       "sourceId": 1796028554
     },
     {
@@ -23,16 +35,16 @@
       "pokemon": "Blaziken",
       "region": "Hoenn",
       "location": "Magma Hideout",
-      "secondsAgo": 1325,
+      "secondsAgo": 1616,
       "sourceId": 1796029735
     },
     {
-      "monsterId": 281,
-      "pokemon": "Kirlia",
-      "region": "Sinnoh",
-      "location": "Snowpoint Temple",
-      "secondsAgo": 28769,
-      "sourceId": 1796002291
+      "monsterId": 517,
+      "pokemon": "Munna",
+      "region": "Unova",
+      "location": "Dreamyard",
+      "secondsAgo": 9017,
+      "sourceId": 1796022334
     }
   ],
   "alpha": {
@@ -45,6 +57,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-11-30T04:48:43.000Z",
     "timestampRaw": "2026-11-30T04:48:43.000Z",
-    "publishedBy": ""
+    "publishedBy": "Ahina"
   }
 }
