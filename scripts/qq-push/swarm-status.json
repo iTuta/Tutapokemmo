@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-11-30T16:51:00.467Z",
-  "swarms": [],
+  "fetchedAt": "2026-11-30T16:55:44.095Z",
+  "swarms": [
+    {
+      "monsterId": 311,
+      "pokemon": "Plusle",
+      "region": "Unova",
+      "location": "Route 5",
+      "sourceId": 1796059136,
+      "despawnTimestamp": 1796059136,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-30T17:18:56.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 9,
       "pokemon": "Blastoise",
       "region": "Kanto",
       "location": "Cape Brink",
-      "secondsAgo": 5739,
+      "secondsAgo": 6023,
       "sourceId": 1796051721
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Skarmory",
       "region": "Johto",
       "location": "Route 26",
-      "secondsAgo": 15982,
+      "secondsAgo": 16266,
       "sourceId": 1796041478
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
-      "secondsAgo": 12100,
+      "secondsAgo": 12384,
       "sourceId": 1796045360
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "Route 207",
-      "secondsAgo": 10966,
-      "sourceId": 1796046494
-    },
-    {
-      "monsterId": 162,
-      "pokemon": "Furret",
-      "region": "Unova",
-      "location": "Abundant Shrine",
-      "secondsAgo": 8795,
-      "sourceId": 1796048665
+      "secondsAgo": 11249,
+      "sourceId": 1796046495
     }
   ],
   "alpha": {
