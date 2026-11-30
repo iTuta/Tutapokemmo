@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-11-30T15:11:00.879Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-11-30T15:16:19.097Z",
+  "swarms": [
     {
-      "monsterId": 442,
-      "pokemon": "Spiritomb",
+      "monsterId": 9,
+      "pokemon": "Blastoise",
       "region": "Kanto",
-      "location": "Lost Cave",
-      "secondsAgo": 9365,
-      "sourceId": 1796042095
-    },
+      "location": "Cape Brink",
+      "sourceId": 1796053220,
+      "despawnTimestamp": 1796053220,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-30T15:40:20.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 227,
       "pokemon": "Skarmory",
       "region": "Johto",
       "location": "Route 26",
-      "secondsAgo": 9983,
-      "sourceId": 1796041477
+      "secondsAgo": 10301,
+      "sourceId": 1796041478
     },
     {
       "monsterId": 479,
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
-      "secondsAgo": 6100,
+      "secondsAgo": 6419,
       "sourceId": 1796045360
     },
     {
@@ -31,16 +35,16 @@
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "Route 207",
-      "secondsAgo": 4966,
-      "sourceId": 1796046494
+      "secondsAgo": 5284,
+      "sourceId": 1796046495
     },
     {
       "monsterId": 162,
       "pokemon": "Furret",
       "region": "Unova",
       "location": "Abundant Shrine",
-      "secondsAgo": 2795,
-      "sourceId": 1796048665
+      "secondsAgo": 3113,
+      "sourceId": 1796048666
     }
   ],
   "alpha": {
