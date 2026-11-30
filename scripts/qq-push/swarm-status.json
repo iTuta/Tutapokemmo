@@ -1,13 +1,36 @@
 {
-  "fetchedAt": "2026-11-30T20:01:12.753Z",
-  "swarms": [],
+  "fetchedAt": "2026-11-30T20:05:50.701Z",
+  "swarms": [
+    {
+      "monsterId": 239,
+      "pokemon": "Elekid",
+      "region": "Sinnoh",
+      "location": "Valley Windworks",
+      "sourceId": 1796070505,
+      "despawnTimestamp": 1796070504,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-30T20:28:25.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 222,
+      "pokemon": "Corsola",
+      "region": "Unova",
+      "location": "Undella Bay",
+      "sourceId": 1796070523,
+      "despawnTimestamp": 1796070523,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-30T20:28:43.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 350,
       "pokemon": "Milotic",
       "region": "Kanto",
       "location": "Resort Gorgeous",
-      "secondsAgo": 6165,
+      "secondsAgo": 6443,
       "sourceId": 1796062707
     },
     {
@@ -15,7 +38,7 @@
       "pokemon": "Typhlosion",
       "region": "Johto",
       "location": "Route 45",
-      "secondsAgo": 2786,
+      "secondsAgo": 3064,
       "sourceId": 1796066086
     },
     {
@@ -23,24 +46,8 @@
       "pokemon": "Remoraid",
       "region": "Hoenn",
       "location": "Route 108",
-      "secondsAgo": 6116,
+      "secondsAgo": 6394,
       "sourceId": 1796062756
-    },
-    {
-      "monsterId": 123,
-      "pokemon": "Scyther",
-      "region": "Sinnoh",
-      "location": "Route 210",
-      "secondsAgo": 8345,
-      "sourceId": 1796060527
-    },
-    {
-      "monsterId": 311,
-      "pokemon": "Plusle",
-      "region": "Unova",
-      "location": "Route 5",
-      "secondsAgo": 11236,
-      "sourceId": 1796057636
     }
   ],
   "alpha": {
