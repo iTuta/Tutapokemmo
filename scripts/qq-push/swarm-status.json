@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-11-30T07:01:09.687Z",
-  "swarms": [],
+  "fetchedAt": "2026-11-30T07:05:51.470Z",
+  "swarms": [
+    {
+      "monsterId": 517,
+      "pokemon": "Munna",
+      "region": "Unova",
+      "location": "Dreamyard",
+      "sourceId": 1796023834,
+      "despawnTimestamp": 1796023833,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-30T07:30:34.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 3,
       "pokemon": "Venusaur",
       "region": "Kanto",
       "location": "Berry Forest",
-      "secondsAgo": 6539,
+      "secondsAgo": 6821,
       "sourceId": 1796015530
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Chikorita",
       "region": "Johto",
       "location": "Route 31",
-      "secondsAgo": 5443,
+      "secondsAgo": 5725,
       "sourceId": 1796016626
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Luvdisc",
       "region": "Hoenn",
       "location": "Route 132",
-      "secondsAgo": 5999,
+      "secondsAgo": 6281,
       "sourceId": 1796016070
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Kirlia",
       "region": "Sinnoh",
       "location": "Snowpoint Temple",
-      "secondsAgo": 19778,
+      "secondsAgo": 20060,
       "sourceId": 1796002291
-    },
-    {
-      "monsterId": 331,
-      "pokemon": "Cacnea",
-      "region": "Unova",
-      "location": "Route 4",
-      "secondsAgo": 9256,
-      "sourceId": 1796012813
     }
   ],
   "alpha": {
