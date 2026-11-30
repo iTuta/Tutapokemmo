@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-11-30T05:10:54.818Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-11-30T05:16:00.182Z",
+  "swarms": [
     {
-      "monsterId": 457,
-      "pokemon": "Lumineon",
+      "monsterId": 3,
+      "pokemon": "Venusaur",
       "region": "Kanto",
-      "location": "Route 12",
-      "secondsAgo": 4390,
-      "sourceId": 1796011064
-    },
+      "location": "Berry Forest",
+      "sourceId": 1796017030,
+      "despawnTimestamp": 1796017030,
+      "hasValuable": false,
+      "timestampUtc": "2026-11-30T05:37:10.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Johto",
       "location": "Cliff Cave",
-      "secondsAgo": 10870,
+      "secondsAgo": 11176,
       "sourceId": 1796004584
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Sudowoodo",
       "region": "Hoenn",
       "location": "Battle Frontier",
-      "secondsAgo": 21351,
+      "secondsAgo": 21657,
       "sourceId": 1795994103
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Kirlia",
       "region": "Sinnoh",
       "location": "Snowpoint Temple",
-      "secondsAgo": 13163,
+      "secondsAgo": 13469,
       "sourceId": 1796002291
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Cacnea",
       "region": "Unova",
       "location": "Route 4",
-      "secondsAgo": 2641,
-      "sourceId": 1796012813
+      "secondsAgo": 2946,
+      "sourceId": 1796012814
     }
   ],
   "alpha": {
