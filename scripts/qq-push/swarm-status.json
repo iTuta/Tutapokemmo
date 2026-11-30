@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T20:25:59.792Z",
+  "fetchedAt": "2026-11-30T20:31:05.208Z",
   "swarms": [
     {
       "monsterId": 281,
@@ -7,7 +7,7 @@
       "region": "Johto",
       "location": "Route 43",
       "sourceId": 1796071855,
-      "despawnTimestamp": 1796071854,
+      "despawnTimestamp": 1796071855,
       "hasValuable": false,
       "timestampUtc": "2026-11-30T20:50:55.000Z",
       "publishedBy": ""
@@ -18,20 +18,9 @@
       "region": "Hoenn",
       "location": "New Mauville",
       "sourceId": 1796071267,
-      "despawnTimestamp": 1796071266,
+      "despawnTimestamp": 1796071267,
       "hasValuable": false,
       "timestampUtc": "2026-11-30T20:41:07.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 239,
-      "pokemon": "Elekid",
-      "region": "Sinnoh",
-      "location": "Valley Windworks",
-      "sourceId": 1796070505,
-      "despawnTimestamp": 1796070504,
-      "hasValuable": false,
-      "timestampUtc": "2026-11-30T20:28:25.000Z",
       "publishedBy": ""
     }
   ],
@@ -41,16 +30,24 @@
       "pokemon": "Milotic",
       "region": "Kanto",
       "location": "Resort Gorgeous",
-      "secondsAgo": 7652,
+      "secondsAgo": 7958,
       "sourceId": 1796062707
+    },
+    {
+      "monsterId": 239,
+      "pokemon": "Elekid",
+      "region": "Sinnoh",
+      "location": "Valley Windworks",
+      "secondsAgo": 1659,
+      "sourceId": 1796069006
     },
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 12723,
-      "sourceId": 1796057636
+      "secondsAgo": 13028,
+      "sourceId": 1796057637
     }
   ],
   "alpha": {
