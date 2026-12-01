@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T14:31:10.204Z",
+  "fetchedAt": "2026-12-01T14:36:29.451Z",
   "swarms": [
     {
       "monsterId": 3,
@@ -7,27 +7,30 @@
       "region": "Kanto",
       "location": "Berry Forest",
       "sourceId": 1796135971,
-      "despawnTimestamp": 1796135971,
+      "despawnTimestamp": 1796135970,
       "hasValuable": false,
       "timestampUtc": "2026-12-01T14:39:31.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 153,
+      "pokemon": "Bayleef",
+      "region": "Johto",
+      "location": "National Park",
+      "sourceId": 1796137020,
+      "despawnTimestamp": 1796137019,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T14:57:00.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 213,
-      "pokemon": "Shuckle",
-      "region": "Johto",
-      "location": "Cliff Cave",
-      "secondsAgo": 10221,
-      "sourceId": 1796125249
-    },
-    {
       "monsterId": 450,
       "pokemon": "Hippowdon",
       "region": "Hoenn",
       "location": "Victory Road",
-      "secondsAgo": 6378,
+      "secondsAgo": 6697,
       "sourceId": 1796129092
     },
     {
@@ -35,7 +38,7 @@
       "pokemon": "Pinsir",
       "region": "Unova",
       "location": "Route 12",
-      "secondsAgo": 3080,
+      "secondsAgo": 3399,
       "sourceId": 1796132390
     }
   ],
