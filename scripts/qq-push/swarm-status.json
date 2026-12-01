@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-01T00:50:46.578Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-01T00:55:47.154Z",
+  "swarms": [
+    {
+      "monsterId": 359,
+      "pokemon": "Absol",
+      "region": "Sinnoh",
+      "location": "Mt. Coronet",
+      "sourceId": 1796087799,
+      "despawnTimestamp": 1796087799,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T01:16:39.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 328,
       "pokemon": "Trapinch",
       "region": "Kanto",
       "location": "Diglett&#x27;s Cave",
-      "secondsAgo": 14308,
+      "secondsAgo": 14609,
       "sourceId": 1796071938
     },
     {
@@ -15,31 +27,23 @@
       "pokemon": "Shuckle",
       "region": "Johto",
       "location": "Cliff Cave",
-      "secondsAgo": 3786,
-      "sourceId": 1796082460
+      "secondsAgo": 4086,
+      "sourceId": 1796082461
     },
     {
       "monsterId": 107,
       "pokemon": "Hitmonchan",
       "region": "Hoenn",
       "location": "Fiery Path",
-      "secondsAgo": 12200,
+      "secondsAgo": 12501,
       "sourceId": 1796074046
-    },
-    {
-      "monsterId": 340,
-      "pokemon": "Whiscash",
-      "region": "Sinnoh",
-      "location": "Ravaged Path",
-      "secondsAgo": 7499,
-      "sourceId": 1796078747
     },
     {
       "monsterId": 193,
       "pokemon": "Yanma",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 6067,
+      "secondsAgo": 6368,
       "sourceId": 1796080179
     }
   ],
