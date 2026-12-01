@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T14:36:29.451Z",
+  "fetchedAt": "2026-12-01T14:41:11.657Z",
   "swarms": [
-    {
-      "monsterId": 3,
-      "pokemon": "Venusaur",
-      "region": "Kanto",
-      "location": "Berry Forest",
-      "sourceId": 1796135971,
-      "despawnTimestamp": 1796135970,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-01T14:39:31.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 153,
       "pokemon": "Bayleef",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 3,
+      "pokemon": "Venusaur",
+      "region": "Kanto",
+      "location": "Berry Forest",
+      "secondsAgo": 1000,
+      "sourceId": 1796135071
+    },
+    {
       "monsterId": 450,
       "pokemon": "Hippowdon",
       "region": "Hoenn",
       "location": "Victory Road",
-      "secondsAgo": 6697,
+      "secondsAgo": 6979,
       "sourceId": 1796129092
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Pinsir",
       "region": "Unova",
       "location": "Route 12",
-      "secondsAgo": 3399,
+      "secondsAgo": 3681,
       "sourceId": 1796132390
     }
   ],
