@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-01T18:20:50.202Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-01T18:30:13.210Z",
+  "swarms": [
+    {
+      "monsterId": 115,
+      "pokemon": "Kangaskhan",
+      "region": "Johto",
+      "location": "Dark Cave",
+      "sourceId": 1796150840,
+      "despawnTimestamp": 1796150840,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T18:47:20.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 409,
       "pokemon": "Rampardos",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 2069,
+      "secondsAgo": 2632,
       "sourceId": 1796147181
-    },
-    {
-      "monsterId": 153,
-      "pokemon": "Bayleef",
-      "region": "Johto",
-      "location": "National Park",
-      "secondsAgo": 13730,
-      "sourceId": 1796135520
     },
     {
       "monsterId": 91,
       "pokemon": "Cloyster",
       "region": "Hoenn",
       "location": "Route 133",
-      "secondsAgo": 4210,
+      "secondsAgo": 4773,
       "sourceId": 1796145040
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Hippopotas",
       "region": "Sinnoh",
       "location": "Maniac Tunnel",
-      "secondsAgo": 3926,
+      "secondsAgo": 4489,
       "sourceId": 1796145324
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Lumineon",
       "region": "Unova",
       "location": "Route 17",
-      "secondsAgo": 9709,
+      "secondsAgo": 10272,
       "sourceId": 1796139541
     }
   ],
