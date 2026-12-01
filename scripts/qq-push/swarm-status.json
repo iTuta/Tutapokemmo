@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-01T09:31:02.772Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-01T09:36:28.868Z",
+  "swarms": [
+    {
+      "monsterId": 351,
+      "pokemon": "Castform",
+      "region": "Sinnoh",
+      "location": "Route 210",
+      "sourceId": 1796118672,
+      "despawnTimestamp": 1796118671,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T09:51:12.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 479,
       "pokemon": "Rotom",
       "region": "Kanto",
       "location": "Power Plant",
-      "secondsAgo": 20690,
+      "secondsAgo": 21016,
       "sourceId": 1796096772
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Absol",
       "region": "Johto",
       "location": "Route 28",
-      "secondsAgo": 8090,
+      "secondsAgo": 8416,
       "sourceId": 1796109372
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Skarmory",
       "region": "Hoenn",
       "location": "Route 113",
-      "secondsAgo": 19043,
+      "secondsAgo": 19369,
       "sourceId": 1796098419
-    },
-    {
-      "monsterId": 288,
-      "pokemon": "Vigoroth",
-      "region": "Sinnoh",
-      "location": "Route 215",
-      "secondsAgo": 11769,
-      "sourceId": 1796105693
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 6048,
+      "secondsAgo": 6374,
       "sourceId": 1796111414
     }
   ],
