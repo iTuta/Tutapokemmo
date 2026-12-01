@@ -1,45 +1,49 @@
 {
-  "fetchedAt": "2026-12-01T22:30:59.809Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-01T22:35:48.292Z",
+  "swarms": [
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Hoenn",
+      "location": "Route 106",
+      "sourceId": 1796165921,
+      "despawnTimestamp": 1796165921,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T22:58:41.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 8,
       "pokemon": "Wartortle",
       "region": "Kanto",
       "location": "Seafoam Islands",
-      "secondsAgo": 5046,
-      "sourceId": 1796159213
+      "secondsAgo": 5334,
+      "sourceId": 1796159214
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Johto",
       "location": "Route 37",
-      "secondsAgo": 8598,
+      "secondsAgo": 8887,
       "sourceId": 1796155661
-    },
-    {
-      "monsterId": 256,
-      "pokemon": "Combusken",
-      "region": "Hoenn",
-      "location": "Route 114",
-      "secondsAgo": 6353,
-      "sourceId": 1796157906
     },
     {
       "monsterId": 193,
       "pokemon": "Yanma",
       "region": "Sinnoh",
       "location": "Route 205",
-      "secondsAgo": 3002,
-      "sourceId": 1796161257
+      "secondsAgo": 3290,
+      "sourceId": 1796161258
     },
     {
       "monsterId": 222,
       "pokemon": "Corsola",
       "region": "Unova",
       "location": "Undella Bay",
-      "secondsAgo": 4762,
+      "secondsAgo": 5051,
       "sourceId": 1796159497
     }
   ],
