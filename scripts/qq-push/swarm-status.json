@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T10:05:51.452Z",
+  "fetchedAt": "2026-12-01T10:10:57.364Z",
   "swarms": [
-    {
-      "monsterId": 373,
-      "pokemon": "Salamence",
-      "region": "Kanto",
-      "location": "Victory Road",
-      "sourceId": 1796119617,
-      "despawnTimestamp": 1796119617,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-01T10:06:57.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 260,
       "pokemon": "Swampert",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 373,
+      "pokemon": "Salamence",
+      "region": "Kanto",
+      "location": "Victory Road",
+      "secondsAgo": 1739,
+      "sourceId": 1796118118
+    },
+    {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Johto",
       "location": "Route 28",
-      "secondsAgo": 10179,
+      "secondsAgo": 10485,
       "sourceId": 1796109372
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 8136,
+      "secondsAgo": 8442,
       "sourceId": 1796111415
     }
   ],
