@@ -1,36 +1,21 @@
 {
-  "fetchedAt": "2026-12-01T21:31:30.529Z",
-  "swarms": [
+  "fetchedAt": "2026-12-01T21:38:42.381Z",
+  "swarms": [],
+  "lastSeen": [
     {
       "monsterId": 8,
       "pokemon": "Wartortle",
       "region": "Kanto",
       "location": "Seafoam Islands",
-      "sourceId": 1796160713,
-      "despawnTimestamp": 1796160713,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-01T21:31:53.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1908,
+      "sourceId": 1796159214
     },
-    {
-      "monsterId": 222,
-      "pokemon": "Corsola",
-      "region": "Unova",
-      "location": "Undella Bay",
-      "sourceId": 1796160996,
-      "despawnTimestamp": 1796160996,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-01T21:36:36.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Johto",
       "location": "Route 37",
-      "secondsAgo": 5029,
+      "secondsAgo": 5461,
       "sourceId": 1796155661
     },
     {
@@ -38,7 +23,7 @@
       "pokemon": "Combusken",
       "region": "Hoenn",
       "location": "Route 114",
-      "secondsAgo": 2784,
+      "secondsAgo": 3216,
       "sourceId": 1796157906
     },
     {
@@ -46,8 +31,16 @@
       "pokemon": "Hippopotas",
       "region": "Sinnoh",
       "location": "Maniac Tunnel",
-      "secondsAgo": 15366,
+      "secondsAgo": 15798,
       "sourceId": 1796145324
+    },
+    {
+      "monsterId": 222,
+      "pokemon": "Corsola",
+      "region": "Unova",
+      "location": "Undella Bay",
+      "secondsAgo": 1625,
+      "sourceId": 1796159497
     }
   ],
   "alpha": {
