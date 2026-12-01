@@ -1,46 +1,53 @@
 {
-  "fetchedAt": "2026-12-01T15:35:09.680Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-01T15:43:45.151Z",
+  "swarms": [
+    {
+      "monsterId": 257,
+      "pokemon": "Blaziken",
+      "region": "Hoenn",
+      "location": "Magma Hideout",
+      "sourceId": 1796140826,
+      "despawnTimestamp": 1796140826,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T16:00:26.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 457,
+      "pokemon": "Lumineon",
+      "region": "Unova",
+      "location": "Route 17",
+      "sourceId": 1796141040,
+      "despawnTimestamp": 1796141040,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T16:04:00.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 3,
       "pokemon": "Venusaur",
       "region": "Kanto",
       "location": "Berry Forest",
-      "secondsAgo": 4238,
-      "sourceId": 1796135071
+      "secondsAgo": 4753,
+      "sourceId": 1796135072
     },
     {
       "monsterId": 153,
       "pokemon": "Bayleef",
       "region": "Johto",
       "location": "National Park",
-      "secondsAgo": 3789,
-      "sourceId": 1796135520
-    },
-    {
-      "monsterId": 450,
-      "pokemon": "Hippowdon",
-      "region": "Hoenn",
-      "location": "Victory Road",
-      "secondsAgo": 10217,
-      "sourceId": 1796129092
+      "secondsAgo": 4304,
+      "sourceId": 1796135521
     },
     {
       "monsterId": 351,
       "pokemon": "Castform",
       "region": "Sinnoh",
       "location": "Route 210",
-      "secondsAgo": 21837,
-      "sourceId": 1796117472
-    },
-    {
-      "monsterId": 127,
-      "pokemon": "Pinsir",
-      "region": "Unova",
-      "location": "Route 12",
-      "secondsAgo": 6919,
-      "sourceId": 1796132390
+      "secondsAgo": 22352,
+      "sourceId": 1796117473
     }
   ],
   "alpha": {
