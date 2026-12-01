@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-01T23:25:49.338Z",
+  "fetchedAt": "2026-12-01T23:31:07.665Z",
   "swarms": [
+    {
+      "monsterId": 139,
+      "pokemon": "Omastar",
+      "region": "Kanto",
+      "location": "Tanoby Ruins",
+      "sourceId": 1796169317,
+      "despawnTimestamp": 1796169316,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T23:55:17.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
@@ -10,6 +21,17 @@
       "despawnTimestamp": 1796168496,
       "hasValuable": false,
       "timestampUtc": "2026-12-01T23:41:36.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 227,
+      "pokemon": "Skarmory",
+      "region": "Sinnoh",
+      "location": "Route 227",
+      "sourceId": 1796168894,
+      "despawnTimestamp": 1796168894,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T23:48:14.000Z",
       "publishedBy": ""
     },
     {
@@ -26,28 +48,12 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 8,
-      "pokemon": "Wartortle",
-      "region": "Kanto",
-      "location": "Seafoam Islands",
-      "secondsAgo": 8335,
-      "sourceId": 1796159214
-    },
-    {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Hoenn",
       "location": "Route 106",
-      "secondsAgo": 3127,
+      "secondsAgo": 3445,
       "sourceId": 1796164422
-    },
-    {
-      "monsterId": 193,
-      "pokemon": "Yanma",
-      "region": "Sinnoh",
-      "location": "Route 205",
-      "secondsAgo": 6291,
-      "sourceId": 1796161258
     }
   ],
   "alpha": {
