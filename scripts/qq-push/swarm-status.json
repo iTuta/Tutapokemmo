@@ -1,13 +1,36 @@
 {
-  "fetchedAt": "2026-12-01T06:11:35.829Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-01T06:16:13.517Z",
+  "swarms": [
+    {
+      "monsterId": 288,
+      "pokemon": "Vigoroth",
+      "region": "Sinnoh",
+      "location": "Route 215",
+      "sourceId": 1796107192,
+      "despawnTimestamp": 1796107192,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T06:39:52.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 455,
+      "pokemon": "Carnivine",
+      "region": "Unova",
+      "location": "Route 18",
+      "sourceId": 1796107026,
+      "despawnTimestamp": 1796107026,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T06:37:06.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 479,
       "pokemon": "Rotom",
       "region": "Kanto",
       "location": "Power Plant",
-      "secondsAgo": 8723,
+      "secondsAgo": 9001,
       "sourceId": 1796096772
     },
     {
@@ -15,7 +38,7 @@
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 8141,
+      "secondsAgo": 8419,
       "sourceId": 1796097354
     },
     {
@@ -23,24 +46,8 @@
       "pokemon": "Skarmory",
       "region": "Hoenn",
       "location": "Route 113",
-      "secondsAgo": 7076,
-      "sourceId": 1796098419
-    },
-    {
-      "monsterId": 359,
-      "pokemon": "Absol",
-      "region": "Sinnoh",
-      "location": "Mt. Coronet",
-      "secondsAgo": 17105,
-      "sourceId": 1796088390
-    },
-    {
-      "monsterId": 193,
-      "pokemon": "Yanma",
-      "region": "Unova",
-      "location": "Pinwheel Forest",
-      "secondsAgo": 11186,
-      "sourceId": 1796094309
+      "secondsAgo": 7353,
+      "sourceId": 1796098420
     }
   ],
   "alpha": {
