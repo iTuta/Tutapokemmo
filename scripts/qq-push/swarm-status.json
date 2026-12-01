@@ -1,38 +1,50 @@
 {
-  "fetchedAt": "2026-12-01T03:45:54.206Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-01T03:50:55.734Z",
+  "swarms": [
     {
-      "monsterId": 319,
-      "pokemon": "Sharpedo",
+      "monsterId": 479,
+      "pokemon": "Rotom",
       "region": "Kanto",
-      "location": "Water Labyrinth",
-      "secondsAgo": 7699,
-      "sourceId": 1796089055
-    },
+      "location": "Power Plant",
+      "sourceId": 1796098272,
+      "despawnTimestamp": 1796098271,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T04:11:12.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Johto",
       "location": "Cliff Cave",
-      "secondsAgo": 14293,
-      "sourceId": 1796082461
+      "secondsAgo": 14595,
+      "sourceId": 1796082460
     },
     {
       "monsterId": 439,
       "pokemon": "Mime Jr.",
       "region": "Hoenn",
       "location": "Rusturf Tunnel",
-      "secondsAgo": 4535,
-      "sourceId": 1796092219
+      "secondsAgo": 4837,
+      "sourceId": 1796092218
+    },
+    {
+      "monsterId": 359,
+      "pokemon": "Absol",
+      "region": "Sinnoh",
+      "location": "Mt. Coronet",
+      "secondsAgo": 8665,
+      "sourceId": 1796088390
     },
     {
       "monsterId": 193,
       "pokemon": "Yanma",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 2444,
-      "sourceId": 1796094310
+      "secondsAgo": 2746,
+      "sourceId": 1796094309
     }
   ],
   "alpha": {
