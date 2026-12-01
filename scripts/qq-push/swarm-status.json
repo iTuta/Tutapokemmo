@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-01T01:35:47.192Z",
+  "fetchedAt": "2026-12-01T01:40:51.794Z",
   "swarms": [
+    {
+      "monsterId": 319,
+      "pokemon": "Sharpedo",
+      "region": "Kanto",
+      "location": "Water Labyrinth",
+      "sourceId": 1796090554,
+      "despawnTimestamp": 1796090553,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T02:02:34.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 468,
       "pokemon": "Togekiss",
@@ -11,40 +22,35 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-01T01:41:06.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 455,
+      "pokemon": "Carnivine",
+      "region": "Unova",
+      "location": "Route 18",
+      "sourceId": 1796089874,
+      "despawnTimestamp": 1796089873,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T01:51:14.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
-    {
-      "monsterId": 328,
-      "pokemon": "Trapinch",
-      "region": "Kanto",
-      "location": "Diglett&#x27;s Cave",
-      "secondsAgo": 17009,
-      "sourceId": 1796071938
-    },
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Johto",
       "location": "Cliff Cave",
-      "secondsAgo": 6486,
-      "sourceId": 1796082461
+      "secondsAgo": 6791,
+      "sourceId": 1796082460
     },
     {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Sinnoh",
       "location": "Mt. Coronet",
-      "secondsAgo": 556,
-      "sourceId": 1796088391
-    },
-    {
-      "monsterId": 193,
-      "pokemon": "Yanma",
-      "region": "Unova",
-      "location": "Pinwheel Forest",
-      "secondsAgo": 8768,
-      "sourceId": 1796080179
+      "secondsAgo": 861,
+      "sourceId": 1796088390
     }
   ],
   "alpha": {
