@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-01T12:40:49.798Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-01T12:46:14.522Z",
+  "swarms": [
+    {
+      "monsterId": 450,
+      "pokemon": "Hippowdon",
+      "region": "Hoenn",
+      "location": "Victory Road",
+      "sourceId": 1796130591,
+      "despawnTimestamp": 1796130591,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-01T13:09:51.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 409,
       "pokemon": "Rampardos",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 5940,
+      "secondsAgo": 6265,
       "sourceId": 1796122909
     },
     {
@@ -15,31 +27,23 @@
       "pokemon": "Shuckle",
       "region": "Johto",
       "location": "Cliff Cave",
-      "secondsAgo": 3601,
+      "secondsAgo": 3926,
       "sourceId": 1796125248
-    },
-    {
-      "monsterId": 260,
-      "pokemon": "Swampert",
-      "region": "Hoenn",
-      "location": "Route 109",
-      "secondsAgo": 9367,
-      "sourceId": 1796119482
     },
     {
       "monsterId": 351,
       "pokemon": "Castform",
       "region": "Sinnoh",
       "location": "Route 210",
-      "secondsAgo": 11377,
-      "sourceId": 1796117472
+      "secondsAgo": 11701,
+      "sourceId": 1796117473
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 17435,
+      "secondsAgo": 17760,
       "sourceId": 1796111414
     }
   ],
