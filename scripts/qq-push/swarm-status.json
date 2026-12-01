@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T23:35:48.938Z",
+  "fetchedAt": "2026-12-01T23:43:44.536Z",
   "swarms": [
     {
       "monsterId": 139,
@@ -13,17 +13,6 @@
       "publishedBy": ""
     },
     {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Johto",
-      "location": "Route 36",
-      "sourceId": 1796168496,
-      "despawnTimestamp": 1796168495,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-01T23:41:36.000Z",
-      "publishedBy": ""
-    },
-    {
       "monsterId": 227,
       "pokemon": "Skarmory",
       "region": "Sinnoh",
@@ -33,27 +22,32 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-01T23:48:14.000Z",
       "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Johto",
+      "location": "Route 36",
+      "secondsAgo": 1627,
+      "sourceId": 1796166997
+    },
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Hoenn",
+      "location": "Route 106",
+      "secondsAgo": 4202,
+      "sourceId": 1796164422
     },
     {
       "monsterId": 373,
       "pokemon": "Salamence",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "sourceId": 1796168186,
-      "despawnTimestamp": 1796168186,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-01T23:36:26.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Hoenn",
-      "location": "Route 106",
-      "secondsAgo": 3726,
-      "sourceId": 1796164422
+      "secondsAgo": 1937,
+      "sourceId": 1796166687
     }
   ],
   "alpha": {
