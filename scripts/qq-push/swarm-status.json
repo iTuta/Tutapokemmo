@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T16:31:01.294Z",
+  "fetchedAt": "2026-12-02T16:35:53.071Z",
   "swarms": [
     {
       "monsterId": 152,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-02T16:42:00.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 115,
-      "pokemon": "Kangaskhan",
-      "region": "Sinnoh",
-      "location": "Wayward Cave",
-      "sourceId": 1796229102,
-      "despawnTimestamp": 1796229101,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-02T16:31:42.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,7 +19,7 @@
       "pokemon": "Kirlia",
       "region": "Kanto",
       "location": "Route 8",
-      "secondsAgo": 5954,
+      "secondsAgo": 6246,
       "sourceId": 1796223107
     },
     {
@@ -38,15 +27,23 @@
       "pokemon": "Blissey",
       "region": "Hoenn",
       "location": "Artisan Cave",
-      "secondsAgo": 11337,
+      "secondsAgo": 11629,
       "sourceId": 1796217724
+    },
+    {
+      "monsterId": 115,
+      "pokemon": "Kangaskhan",
+      "region": "Sinnoh",
+      "location": "Wayward Cave",
+      "secondsAgo": 1750,
+      "sourceId": 1796227603
     },
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Unova",
       "location": "Route 10",
-      "secondsAgo": 6452,
+      "secondsAgo": 6744,
       "sourceId": 1796222609
     }
   ],
