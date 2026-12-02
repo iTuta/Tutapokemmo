@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-02T15:15:56.914Z",
+  "fetchedAt": "2026-12-02T15:22:47.179Z",
   "swarms": [
-    {
-      "monsterId": 281,
-      "pokemon": "Kirlia",
-      "region": "Kanto",
-      "location": "Route 8",
-      "sourceId": 1796224606,
-      "despawnTimestamp": 1796224605,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-02T15:16:46.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 389,
       "pokemon": "Torterra",
       "region": "Sinnoh",
       "location": "Route 212",
       "sourceId": 1796225079,
-      "despawnTimestamp": 1796225078,
+      "despawnTimestamp": 1796225079,
       "hasValuable": false,
       "timestampUtc": "2026-12-02T15:24:39.000Z",
       "publishedBy": ""
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 281,
+      "pokemon": "Kirlia",
+      "region": "Kanto",
+      "location": "Route 8",
+      "secondsAgo": 1860,
+      "sourceId": 1796223107
+    },
+    {
       "monsterId": 102,
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 8819,
+      "secondsAgo": 9230,
       "sourceId": 1796215737
     },
     {
@@ -38,8 +35,8 @@
       "pokemon": "Heracross",
       "region": "Unova",
       "location": "Route 10",
-      "secondsAgo": 1948,
-      "sourceId": 1796222608
+      "secondsAgo": 2358,
+      "sourceId": 1796222609
     }
   ],
   "alpha": {
