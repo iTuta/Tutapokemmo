@@ -1,13 +1,36 @@
 {
-  "fetchedAt": "2026-12-02T20:46:01.388Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-02T20:51:47.292Z",
+  "swarms": [
+    {
+      "monsterId": 252,
+      "pokemon": "Treecko",
+      "region": "Hoenn",
+      "location": "Petalburg Woods",
+      "sourceId": 1796246099,
+      "despawnTimestamp": 1796246099,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T21:14:59.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 91,
+      "pokemon": "Cloyster",
+      "region": "Sinnoh",
+      "location": "Route 223",
+      "sourceId": 1796246179,
+      "despawnTimestamp": 1796246179,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T21:16:19.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 121,
       "pokemon": "Starmie",
       "region": "Kanto",
       "location": "Seven Island",
-      "secondsAgo": 5010,
+      "secondsAgo": 5356,
       "sourceId": 1796239351
     },
     {
@@ -15,32 +38,16 @@
       "pokemon": "Wailmer",
       "region": "Johto",
       "location": "Route 40",
-      "secondsAgo": 5057,
+      "secondsAgo": 5403,
       "sourceId": 1796239304
-    },
-    {
-      "monsterId": 369,
-      "pokemon": "Relicanth",
-      "region": "Hoenn",
-      "location": "Route 126",
-      "secondsAgo": 12170,
-      "sourceId": 1796232191
-    },
-    {
-      "monsterId": 392,
-      "pokemon": "Infernape",
-      "region": "Sinnoh",
-      "location": "Route 221",
-      "secondsAgo": 10221,
-      "sourceId": 1796234140
     },
     {
       "monsterId": 224,
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 1365,
-      "sourceId": 1796242996
+      "secondsAgo": 1712,
+      "sourceId": 1796242995
     }
   ],
   "alpha": {
