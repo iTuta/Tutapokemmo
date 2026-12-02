@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-02T05:15:51.148Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-02T05:20:50.286Z",
+  "swarms": [
+    {
+      "monsterId": 300,
+      "pokemon": "Skitty",
+      "region": "Sinnoh",
+      "location": "Route 204",
+      "sourceId": 1796189908,
+      "despawnTimestamp": 1796189908,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T05:38:28.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Kanto",
       "location": "Route 2",
-      "secondsAgo": 4154,
+      "secondsAgo": 4453,
       "sourceId": 1796184397
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Starmie",
       "region": "Johto",
       "location": "Cliff Edge Gate",
-      "secondsAgo": 4272,
+      "secondsAgo": 4571,
       "sourceId": 1796184279
-    },
-    {
-      "monsterId": 213,
-      "pokemon": "Shuckle",
-      "region": "Sinnoh",
-      "location": "Route 219",
-      "secondsAgo": 7538,
-      "sourceId": 1796181013
     },
     {
       "monsterId": 420,
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
-      "secondsAgo": 3055,
+      "secondsAgo": 3354,
       "sourceId": 1796185496
     }
   ],
