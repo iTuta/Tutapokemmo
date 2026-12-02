@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T13:45:51.777Z",
+  "fetchedAt": "2026-12-02T13:50:51.278Z",
   "swarms": [
     {
       "monsterId": 321,
@@ -7,20 +7,9 @@
       "region": "Kanto",
       "location": "Green Path",
       "sourceId": 1796220614,
-      "despawnTimestamp": 1796220613,
+      "despawnTimestamp": 1796220614,
       "hasValuable": false,
       "timestampUtc": "2026-12-02T14:10:14.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 242,
-      "pokemon": "Blissey",
-      "region": "Hoenn",
-      "location": "Artisan Cave",
-      "sourceId": 1796219223,
-      "despawnTimestamp": 1796219223,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-02T13:47:03.000Z",
       "publishedBy": ""
     }
   ],
@@ -30,23 +19,31 @@
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 3414,
+      "secondsAgo": 3714,
       "sourceId": 1796215737
+    },
+    {
+      "monsterId": 242,
+      "pokemon": "Blissey",
+      "region": "Hoenn",
+      "location": "Artisan Cave",
+      "secondsAgo": 1727,
+      "sourceId": 1796217724
     },
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 20857,
-      "sourceId": 1796198294
+      "secondsAgo": 21156,
+      "sourceId": 1796198295
     },
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 2979,
+      "secondsAgo": 3279,
       "sourceId": 1796216172
     }
   ],
