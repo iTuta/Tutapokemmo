@@ -1,52 +1,49 @@
 {
-  "fetchedAt": "2026-12-02T21:10:59.272Z",
+  "fetchedAt": "2026-12-02T21:16:29.257Z",
   "swarms": [
+    {
+      "monsterId": 312,
+      "pokemon": "Minun",
+      "region": "Kanto",
+      "location": "Route 22",
+      "sourceId": 1796247440,
+      "despawnTimestamp": 1796247440,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T21:37:20.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
+      "monsterId": 320,
+      "pokemon": "Wailmer",
+      "region": "Johto",
+      "location": "Route 40",
+      "secondsAgo": 6885,
+      "sourceId": 1796239304
+    },
     {
       "monsterId": 252,
       "pokemon": "Treecko",
       "region": "Hoenn",
       "location": "Petalburg Woods",
-      "sourceId": 1796246099,
-      "despawnTimestamp": 1796246099,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-02T21:14:59.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1589,
+      "sourceId": 1796244600
     },
     {
       "monsterId": 91,
       "pokemon": "Cloyster",
       "region": "Sinnoh",
       "location": "Route 223",
-      "sourceId": 1796246179,
-      "despawnTimestamp": 1796246179,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-02T21:16:19.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 121,
-      "pokemon": "Starmie",
-      "region": "Kanto",
-      "location": "Seven Island",
-      "secondsAgo": 6508,
-      "sourceId": 1796239351
-    },
-    {
-      "monsterId": 320,
-      "pokemon": "Wailmer",
-      "region": "Johto",
-      "location": "Route 40",
-      "secondsAgo": 6555,
-      "sourceId": 1796239304
+      "secondsAgo": 1509,
+      "sourceId": 1796244680
     },
     {
       "monsterId": 224,
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 2864,
+      "secondsAgo": 3194,
       "sourceId": 1796242995
     }
   ],
