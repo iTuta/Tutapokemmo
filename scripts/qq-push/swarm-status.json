@@ -1,35 +1,13 @@
 {
-  "fetchedAt": "2026-12-02T04:31:04.560Z",
+  "fetchedAt": "2026-12-02T04:35:48.980Z",
   "swarms": [
-    {
-      "monsterId": 311,
-      "pokemon": "Plusle",
-      "region": "Kanto",
-      "location": "Route 2",
-      "sourceId": 1796185896,
-      "despawnTimestamp": 1796185896,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-02T04:31:36.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 517,
-      "pokemon": "Munna",
-      "region": "Hoenn",
-      "location": "Route 102",
-      "sourceId": 1796186577,
-      "despawnTimestamp": 1796186576,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-02T04:42:57.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 420,
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
       "sourceId": 1796186995,
-      "despawnTimestamp": 1796186995,
+      "despawnTimestamp": 1796186994,
       "hasValuable": false,
       "timestampUtc": "2026-12-02T04:49:55.000Z",
       "publishedBy": ""
@@ -37,32 +15,40 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 311,
+      "pokemon": "Plusle",
+      "region": "Kanto",
+      "location": "Route 2",
+      "secondsAgo": 1752,
+      "sourceId": 1796184396
+    },
+    {
       "monsterId": 121,
       "pokemon": "Starmie",
       "region": "Johto",
       "location": "Cliff Edge Gate",
-      "secondsAgo": 1585,
-      "sourceId": 1796184279
+      "secondsAgo": 1870,
+      "sourceId": 1796184278
     },
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Sinnoh",
       "location": "Route 219",
-      "secondsAgo": 4852,
+      "secondsAgo": 5136,
       "sourceId": 1796181012
     }
   ],
   "alpha": {
-    "monsterId": 448,
-    "pokemon": "Lucario",
-    "region": "Unova",
-    "location": "Guidance Chamber",
-    "sourceId": 1796138364,
-    "despawnTimestamp": 1796155464,
+    "monsterId": 127,
+    "pokemon": "Pinsir",
+    "region": "Hoenn",
+    "location": "Route 123",
+    "sourceId": 1796173470,
+    "despawnTimestamp": 1796190570,
     "hasValuable": false,
-    "timestampUtc": "2026-12-01T15:19:24.000Z",
-    "timestampRaw": "2026-12-01T15:19:24.000Z",
-    "publishedBy": "wewoo"
+    "timestampUtc": "2026-12-02T01:04:30.000Z",
+    "timestampRaw": "2026-12-02T01:04:30.000Z",
+    "publishedBy": ""
   }
 }
