@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T04:25:57.331Z",
+  "fetchedAt": "2026-12-02T04:31:04.560Z",
   "swarms": [
     {
       "monsterId": 311,
@@ -10,17 +10,6 @@
       "despawnTimestamp": 1796185896,
       "hasValuable": false,
       "timestampUtc": "2026-12-02T04:31:36.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 121,
-      "pokemon": "Starmie",
-      "region": "Johto",
-      "location": "Cliff Edge Gate",
-      "sourceId": 1796185778,
-      "despawnTimestamp": 1796185778,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-02T04:29:38.000Z",
       "publishedBy": ""
     },
     {
@@ -48,11 +37,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 121,
+      "pokemon": "Starmie",
+      "region": "Johto",
+      "location": "Cliff Edge Gate",
+      "secondsAgo": 1585,
+      "sourceId": 1796184279
+    },
+    {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Sinnoh",
       "location": "Route 219",
-      "secondsAgo": 4545,
+      "secondsAgo": 4852,
       "sourceId": 1796181012
     }
   ],
