@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-02T10:35:53.067Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-02T10:40:51.428Z",
+  "swarms": [
+    {
+      "monsterId": 373,
+      "pokemon": "Salamence",
+      "region": "Unova",
+      "location": "Dragonspiral Tower",
+      "sourceId": 1796209539,
+      "despawnTimestamp": 1796209538,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T11:05:39.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 11605,
+      "secondsAgo": 11903,
       "sourceId": 1796196148
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Nincada",
       "region": "Johto",
       "location": "Route 46",
-      "secondsAgo": 2192,
+      "secondsAgo": 2490,
       "sourceId": 1796205561
     },
     {
@@ -23,16 +35,8 @@
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 9458,
+      "secondsAgo": 9756,
       "sourceId": 1796198295
-    },
-    {
-      "monsterId": 285,
-      "pokemon": "Shroomish",
-      "region": "Unova",
-      "location": "Pinwheel Forest",
-      "secondsAgo": 12025,
-      "sourceId": 1796195728
     }
   ],
   "alpha": {
