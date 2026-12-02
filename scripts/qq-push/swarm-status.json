@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T15:06:03.814Z",
+  "fetchedAt": "2026-12-02T15:11:00.819Z",
   "swarms": [
     {
       "monsterId": 281,
@@ -22,17 +22,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-02T15:24:39.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 214,
-      "pokemon": "Heracross",
-      "region": "Unova",
-      "location": "Route 10",
-      "sourceId": 1796224108,
-      "despawnTimestamp": 1796224107,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-02T15:08:28.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -41,8 +30,16 @@
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 8226,
+      "secondsAgo": 8523,
       "sourceId": 1796215737
+    },
+    {
+      "monsterId": 214,
+      "pokemon": "Heracross",
+      "region": "Unova",
+      "location": "Route 10",
+      "secondsAgo": 1652,
+      "sourceId": 1796222608
     }
   ],
   "alpha": {
