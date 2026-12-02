@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-02T14:46:00.739Z",
+  "fetchedAt": "2026-12-02T14:56:06.198Z",
   "swarms": [
+    {
+      "monsterId": 281,
+      "pokemon": "Kirlia",
+      "region": "Kanto",
+      "location": "Route 8",
+      "sourceId": 1796224606,
+      "despawnTimestamp": 1796224606,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T15:16:46.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Unova",
       "location": "Route 10",
       "sourceId": 1796224108,
-      "despawnTimestamp": 1796224107,
+      "despawnTimestamp": 1796224108,
       "hasValuable": false,
       "timestampUtc": "2026-12-02T15:08:28.000Z",
       "publishedBy": ""
@@ -15,19 +26,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 321,
-      "pokemon": "Wailord",
-      "region": "Kanto",
-      "location": "Green Path",
-      "secondsAgo": 3646,
-      "sourceId": 1796219114
-    },
-    {
       "monsterId": 102,
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 7023,
+      "secondsAgo": 7629,
       "sourceId": 1796215737
     },
     {
@@ -35,8 +38,8 @@
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 24466,
-      "sourceId": 1796198294
+      "secondsAgo": 25071,
+      "sourceId": 1796198295
     }
   ],
   "alpha": {
