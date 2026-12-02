@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-02T04:05:46.547Z",
+  "fetchedAt": "2026-12-02T04:10:57.784Z",
   "swarms": [
+    {
+      "monsterId": 311,
+      "pokemon": "Plusle",
+      "region": "Kanto",
+      "location": "Route 2",
+      "sourceId": 1796185896,
+      "despawnTimestamp": 1796185896,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T04:31:36.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 121,
       "pokemon": "Starmie",
       "region": "Johto",
       "location": "Cliff Edge Gate",
       "sourceId": 1796185778,
-      "despawnTimestamp": 1796185778,
+      "despawnTimestamp": 1796185777,
       "hasValuable": false,
       "timestampUtc": "2026-12-02T04:29:38.000Z",
       "publishedBy": ""
@@ -15,19 +26,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 9,
-      "pokemon": "Blastoise",
-      "region": "Kanto",
-      "location": "Cape Brink",
-      "secondsAgo": 12435,
-      "sourceId": 1796171911
-    },
-    {
       "monsterId": 349,
       "pokemon": "Feebas",
       "region": "Hoenn",
       "location": "Route 130",
-      "secondsAgo": 6748,
+      "secondsAgo": 7059,
       "sourceId": 1796177598
     },
     {
@@ -35,7 +38,7 @@
       "pokemon": "Shuckle",
       "region": "Sinnoh",
       "location": "Route 219",
-      "secondsAgo": 3334,
+      "secondsAgo": 3645,
       "sourceId": 1796181012
     },
     {
@@ -43,7 +46,7 @@
       "pokemon": "Ninjask",
       "region": "Unova",
       "location": "Route 11",
-      "secondsAgo": 10140,
+      "secondsAgo": 10451,
       "sourceId": 1796174206
     }
   ],
