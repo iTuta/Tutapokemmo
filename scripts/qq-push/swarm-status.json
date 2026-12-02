@@ -1,42 +1,50 @@
 {
-  "fetchedAt": "2026-12-02T22:31:08.313Z",
+  "fetchedAt": "2026-12-02T22:40:47.978Z",
   "swarms": [
     {
-      "monsterId": 340,
-      "pokemon": "Whiscash",
-      "region": "Sinnoh",
-      "location": "Ravaged Path",
-      "sourceId": 1796250890,
-      "despawnTimestamp": 1796250890,
+      "monsterId": 373,
+      "pokemon": "Salamence",
+      "region": "Unova",
+      "location": "Dragonspiral Tower",
+      "sourceId": 1796252477,
+      "despawnTimestamp": 1796252477,
       "hasValuable": false,
-      "timestampUtc": "2026-12-02T22:34:50.000Z",
+      "timestampUtc": "2026-12-02T23:01:17.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
+      "monsterId": 312,
+      "pokemon": "Minun",
+      "region": "Kanto",
+      "location": "Route 22",
+      "secondsAgo": 5307,
+      "sourceId": 1796245940
+    },
+    {
       "monsterId": 153,
       "pokemon": "Bayleef",
       "region": "Johto",
       "location": "National Park",
-      "secondsAgo": 1737,
-      "sourceId": 1796248931
+      "secondsAgo": 2317,
+      "sourceId": 1796248930
     },
     {
       "monsterId": 252,
       "pokemon": "Treecko",
       "region": "Hoenn",
       "location": "Petalburg Woods",
-      "secondsAgo": 6068,
-      "sourceId": 1796244600
+      "secondsAgo": 6648,
+      "sourceId": 1796244599
     },
     {
-      "monsterId": 224,
-      "pokemon": "Octillery",
-      "region": "Unova",
-      "location": "Route 13",
-      "secondsAgo": 7673,
-      "sourceId": 1796242995
+      "monsterId": 340,
+      "pokemon": "Whiscash",
+      "region": "Sinnoh",
+      "location": "Ravaged Path",
+      "secondsAgo": 1556,
+      "sourceId": 1796249691
     }
   ],
   "alpha": {
@@ -49,6 +57,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-02T17:48:00.000Z",
     "timestampRaw": "2026-12-02T17:48:00.000Z",
-    "publishedBy": ""
+    "publishedBy": "wewoo"
   }
 }
