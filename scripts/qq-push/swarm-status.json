@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T07:40:58.017Z",
+  "fetchedAt": "2026-12-02T07:46:21.993Z",
   "swarms": [
     {
       "monsterId": 242,
@@ -11,26 +11,23 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-02T07:47:27.000Z",
       "publishedBy": ""
-    },
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 319,
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "sourceId": 1796197300,
-      "despawnTimestamp": 1796197299,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-02T07:41:40.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
+      "secondsAgo": 1781,
+      "sourceId": 1796195800
+    },
     {
       "monsterId": 185,
       "pokemon": "Sudowoodo",
       "region": "Hoenn",
       "location": "Battle Frontier",
-      "secondsAgo": 3169,
+      "secondsAgo": 3493,
       "sourceId": 1796194088
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Skitty",
       "region": "Sinnoh",
       "location": "Route 204",
-      "secondsAgo": 8549,
+      "secondsAgo": 8873,
       "sourceId": 1796188708
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 1530,
+      "secondsAgo": 1854,
       "sourceId": 1796195727
     }
   ],
