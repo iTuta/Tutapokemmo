@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-02T09:45:47.405Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-02T09:51:00.480Z",
+  "swarms": [
+    {
+      "monsterId": 479,
+      "pokemon": "Rotom",
+      "region": "Hoenn",
+      "location": "New Mauville",
+      "sourceId": 1796206367,
+      "despawnTimestamp": 1796206367,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T10:12:47.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 8599,
+      "secondsAgo": 8912,
       "sourceId": 1796196148
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 8946,
+      "secondsAgo": 9259,
       "sourceId": 1796195801
-    },
-    {
-      "monsterId": 376,
-      "pokemon": "Metagross",
-      "region": "Hoenn",
-      "location": "Meteor Falls",
-      "secondsAgo": 3970,
-      "sourceId": 1796200777
     },
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 6452,
+      "secondsAgo": 6765,
       "sourceId": 1796198295
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 9020,
+      "secondsAgo": 9333,
       "sourceId": 1796195727
     }
   ],
