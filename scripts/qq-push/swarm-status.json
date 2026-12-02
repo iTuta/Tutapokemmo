@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-02T00:35:48.577Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-02T00:40:57.257Z",
+  "swarms": [
     {
-      "monsterId": 139,
-      "pokemon": "Omastar",
+      "monsterId": 9,
+      "pokemon": "Blastoise",
       "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "secondsAgo": 3931,
-      "sourceId": 1796167817
-    },
+      "location": "Cape Brink",
+      "sourceId": 1796173411,
+      "despawnTimestamp": 1796173411,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T01:03:31.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Johto",
       "location": "Route 36",
-      "secondsAgo": 4751,
+      "secondsAgo": 5060,
       "sourceId": 1796166997
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Staryu",
       "region": "Hoenn",
       "location": "Route 106",
-      "secondsAgo": 7326,
+      "secondsAgo": 7635,
       "sourceId": 1796164422
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
-      "secondsAgo": 4053,
+      "secondsAgo": 4362,
       "sourceId": 1796167695
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Salamence",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 5061,
+      "secondsAgo": 5370,
       "sourceId": 1796166687
     }
   ],
