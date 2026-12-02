@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-02T12:46:12.506Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-02T12:50:55.298Z",
+  "swarms": [
+    {
+      "monsterId": 102,
+      "pokemon": "Exeggcute",
+      "region": "Johto",
+      "location": "Route 30",
+      "sourceId": 1796217237,
+      "despawnTimestamp": 1796217236,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T13:13:57.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 19424,
+      "secondsAgo": 19707,
       "sourceId": 1796196148
-    },
-    {
-      "monsterId": 290,
-      "pokemon": "Nincada",
-      "region": "Johto",
-      "location": "Route 46",
-      "secondsAgo": 10011,
-      "sourceId": 1796205561
     },
     {
       "monsterId": 479,
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
-      "secondsAgo": 10524,
+      "secondsAgo": 10807,
       "sourceId": 1796205048
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 17277,
+      "secondsAgo": 17560,
       "sourceId": 1796198295
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Salamence",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 7533,
-      "sourceId": 1796208039
+      "secondsAgo": 7815,
+      "sourceId": 1796208040
     }
   ],
   "alpha": {
