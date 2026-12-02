@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-02T08:35:44.924Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-02T08:41:12.561Z",
+  "swarms": [
+    {
+      "monsterId": 376,
+      "pokemon": "Metagross",
+      "region": "Hoenn",
+      "location": "Meteor Falls",
+      "sourceId": 1796202277,
+      "despawnTimestamp": 1796202276,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T09:04:37.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 4396,
+      "secondsAgo": 4724,
       "sourceId": 1796196148
     },
     {
@@ -15,31 +27,23 @@
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 4744,
-      "sourceId": 1796195800
-    },
-    {
-      "monsterId": 185,
-      "pokemon": "Sudowoodo",
-      "region": "Hoenn",
-      "location": "Battle Frontier",
-      "secondsAgo": 6456,
-      "sourceId": 1796194088
+      "secondsAgo": 5071,
+      "sourceId": 1796195801
     },
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 2250,
-      "sourceId": 1796198294
+      "secondsAgo": 2577,
+      "sourceId": 1796198295
     },
     {
       "monsterId": 285,
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 4817,
+      "secondsAgo": 5145,
       "sourceId": 1796195727
     }
   ],
