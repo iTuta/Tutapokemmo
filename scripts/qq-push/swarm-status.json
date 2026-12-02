@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-02T22:26:01.564Z",
+  "fetchedAt": "2026-12-02T22:31:08.313Z",
   "swarms": [
-    {
-      "monsterId": 153,
-      "pokemon": "Bayleef",
-      "region": "Johto",
-      "location": "National Park",
-      "sourceId": 1796250430,
-      "despawnTimestamp": 1796250430,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-02T22:27:10.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 340,
       "pokemon": "Whiscash",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 153,
+      "pokemon": "Bayleef",
+      "region": "Johto",
+      "location": "National Park",
+      "secondsAgo": 1737,
+      "sourceId": 1796248931
+    },
+    {
       "monsterId": 252,
       "pokemon": "Treecko",
       "region": "Hoenn",
       "location": "Petalburg Woods",
-      "secondsAgo": 5761,
+      "secondsAgo": 6068,
       "sourceId": 1796244600
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 7366,
+      "secondsAgo": 7673,
       "sourceId": 1796242995
     }
   ],
