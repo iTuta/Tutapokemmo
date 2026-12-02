@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-02T22:01:15.854Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-02T22:05:50.935Z",
+  "swarms": [
     {
-      "monsterId": 320,
-      "pokemon": "Wailmer",
+      "monsterId": 153,
+      "pokemon": "Bayleef",
       "region": "Johto",
-      "location": "Route 40",
-      "secondsAgo": 9572,
-      "sourceId": 1796239303
-    },
+      "location": "National Park",
+      "sourceId": 1796250430,
+      "despawnTimestamp": 1796250429,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T22:27:10.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 252,
       "pokemon": "Treecko",
       "region": "Hoenn",
       "location": "Petalburg Woods",
-      "secondsAgo": 4276,
+      "secondsAgo": 4551,
       "sourceId": 1796244599
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Cloyster",
       "region": "Sinnoh",
       "location": "Route 223",
-      "secondsAgo": 4196,
+      "secondsAgo": 4471,
       "sourceId": 1796244679
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 5880,
+      "secondsAgo": 6155,
       "sourceId": 1796242995
     }
   ],
