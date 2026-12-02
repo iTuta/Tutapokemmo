@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-02T20:21:41.089Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-02T20:25:52.700Z",
+  "swarms": [
+    {
+      "monsterId": 224,
+      "pokemon": "Octillery",
+      "region": "Unova",
+      "location": "Route 13",
+      "sourceId": 1796244315,
+      "despawnTimestamp": 1796244314,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T20:45:15.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 121,
       "pokemon": "Starmie",
       "region": "Kanto",
       "location": "Seven Island",
-      "secondsAgo": 3550,
+      "secondsAgo": 3801,
       "sourceId": 1796239351
     },
     {
@@ -15,15 +27,15 @@
       "pokemon": "Wailmer",
       "region": "Johto",
       "location": "Route 40",
-      "secondsAgo": 3597,
-      "sourceId": 1796239304
+      "secondsAgo": 3849,
+      "sourceId": 1796239303
     },
     {
       "monsterId": 369,
       "pokemon": "Relicanth",
       "region": "Hoenn",
       "location": "Route 126",
-      "secondsAgo": 10710,
+      "secondsAgo": 10961,
       "sourceId": 1796232191
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Infernape",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 8761,
-      "sourceId": 1796234140
-    },
-    {
-      "monsterId": 285,
-      "pokemon": "Shroomish",
-      "region": "Unova",
-      "location": "Pinwheel Forest",
-      "secondsAgo": 7475,
-      "sourceId": 1796235426
+      "secondsAgo": 9013,
+      "sourceId": 1796234139
     }
   ],
   "alpha": {
