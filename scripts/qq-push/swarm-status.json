@@ -1,45 +1,49 @@
 {
-  "fetchedAt": "2026-12-02T02:01:28.893Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-02T02:05:49.555Z",
+  "swarms": [
+    {
+      "monsterId": 241,
+      "pokemon": "Miltank",
+      "region": "Johto",
+      "location": "Route 39",
+      "sourceId": 1796178617,
+      "despawnTimestamp": 1796178616,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-02T02:30:17.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 9,
       "pokemon": "Blastoise",
       "region": "Kanto",
       "location": "Cape Brink",
-      "secondsAgo": 4977,
+      "secondsAgo": 5238,
       "sourceId": 1796171911
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Johto",
-      "location": "Route 36",
-      "secondsAgo": 9892,
-      "sourceId": 1796166996
     },
     {
       "monsterId": 319,
       "pokemon": "Sharpedo",
       "region": "Hoenn",
       "location": "Route 127",
-      "secondsAgo": 2544,
-      "sourceId": 1796174344
+      "secondsAgo": 2804,
+      "sourceId": 1796174345
     },
     {
       "monsterId": 227,
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
-      "secondsAgo": 9194,
-      "sourceId": 1796167694
+      "secondsAgo": 9454,
+      "sourceId": 1796167695
     },
     {
       "monsterId": 291,
       "pokemon": "Ninjask",
       "region": "Unova",
       "location": "Route 11",
-      "secondsAgo": 2682,
+      "secondsAgo": 2943,
       "sourceId": 1796174206
     }
   ],
