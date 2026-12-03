@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T12:41:04.219Z",
+  "fetchedAt": "2026-12-03T12:46:06.467Z",
   "swarms": [
     {
       "monsterId": 370,
@@ -7,44 +7,50 @@
       "region": "Kanto",
       "location": "Route 19",
       "sourceId": 1796302314,
-      "despawnTimestamp": 1796302314,
+      "despawnTimestamp": 1796302313,
       "hasValuable": false,
       "timestampUtc": "2026-12-03T12:51:54.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 358,
+      "pokemon": "Chimecho",
+      "region": "Johto",
+      "location": "Bellchime Trail",
+      "sourceId": 1796303352,
+      "despawnTimestamp": 1796303352,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T13:09:12.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 134,
+      "pokemon": "Vaporeon",
+      "region": "Hoenn",
+      "location": "Route 134",
+      "sourceId": 1796303393,
+      "despawnTimestamp": 1796303393,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T13:09:53.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 241,
-      "pokemon": "Miltank",
-      "region": "Johto",
-      "location": "Route 39",
-      "secondsAgo": 10161,
-      "sourceId": 1796291503
-    },
-    {
-      "monsterId": 425,
-      "pokemon": "Drifloon",
-      "region": "Hoenn",
-      "location": "Route 105",
-      "secondsAgo": 12047,
-      "sourceId": 1796289617
-    },
-    {
       "monsterId": 438,
       "pokemon": "Bonsly",
       "region": "Sinnoh",
       "location": "Eterna Forest",
-      "secondsAgo": 2642,
-      "sourceId": 1796299022
+      "secondsAgo": 2945,
+      "sourceId": 1796299021
     },
     {
       "monsterId": 148,
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 4430,
-      "sourceId": 1796297234
+      "secondsAgo": 4733,
+      "sourceId": 1796297233
     }
   ],
   "alpha": {
