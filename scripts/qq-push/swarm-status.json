@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-03T09:15:56.357Z",
+  "fetchedAt": "2026-12-03T09:20:57.712Z",
   "swarms": [
+    {
+      "monsterId": 425,
+      "pokemon": "Drifloon",
+      "region": "Hoenn",
+      "location": "Route 105",
+      "sourceId": 1796291116,
+      "despawnTimestamp": 1796291116,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T09:45:16.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 227,
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
       "sourceId": 1796290812,
-      "despawnTimestamp": 1796290812,
+      "despawnTimestamp": 1796290811,
       "hasValuable": false,
       "timestampUtc": "2026-12-03T09:40:12.000Z",
       "publishedBy": ""
@@ -19,7 +30,7 @@
       "pokemon": "Trapinch",
       "region": "Kanto",
       "location": "Diglett&#x27;s Cave",
-      "secondsAgo": 11567,
+      "secondsAgo": 11868,
       "sourceId": 1796277789
     },
     {
@@ -27,23 +38,15 @@
       "pokemon": "Lucario",
       "region": "Johto",
       "location": "Mt. Silver Cave",
-      "secondsAgo": 6776,
-      "sourceId": 1796282580
-    },
-    {
-      "monsterId": 455,
-      "pokemon": "Carnivine",
-      "region": "Hoenn",
-      "location": "Route 123",
-      "secondsAgo": 5321,
-      "sourceId": 1796284035
+      "secondsAgo": 7078,
+      "sourceId": 1796282579
     },
     {
       "monsterId": 229,
       "pokemon": "Houndoom",
       "region": "Unova",
       "location": "Route 15",
-      "secondsAgo": 2232,
+      "secondsAgo": 2533,
       "sourceId": 1796287124
     }
   ],
