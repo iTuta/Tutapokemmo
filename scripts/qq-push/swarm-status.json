@@ -1,21 +1,44 @@
 {
-  "fetchedAt": "2026-12-03T06:35:50.208Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-03T06:41:02.706Z",
+  "swarms": [
+    {
+      "monsterId": 424,
+      "pokemon": "Ambipom",
+      "region": "Sinnoh",
+      "location": "Route 216",
+      "sourceId": 1796281297,
+      "despawnTimestamp": 1796281297,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T07:01:37.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 451,
+      "pokemon": "Skorupi",
+      "region": "Unova",
+      "location": "Desert Resort",
+      "sourceId": 1796281443,
+      "despawnTimestamp": 1796281443,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T07:04:03.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 328,
       "pokemon": "Trapinch",
       "region": "Kanto",
       "location": "Diglett&#x27;s Cave",
-      "secondsAgo": 1960,
-      "sourceId": 1796277790
+      "secondsAgo": 2273,
+      "sourceId": 1796277789
     },
     {
       "monsterId": 102,
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 19951,
+      "secondsAgo": 20263,
       "sourceId": 1796259799
     },
     {
@@ -23,24 +46,8 @@
       "pokemon": "Dragonite",
       "region": "Hoenn",
       "location": "Route 131",
-      "secondsAgo": 6637,
+      "secondsAgo": 6949,
       "sourceId": 1796273113
-    },
-    {
-      "monsterId": 122,
-      "pokemon": "Mr. Mime",
-      "region": "Sinnoh",
-      "location": "Route 224",
-      "secondsAgo": 5263,
-      "sourceId": 1796274487
-    },
-    {
-      "monsterId": 224,
-      "pokemon": "Octillery",
-      "region": "Unova",
-      "location": "Route 13",
-      "secondsAgo": 19783,
-      "sourceId": 1796259967
     }
   ],
   "alpha": {
