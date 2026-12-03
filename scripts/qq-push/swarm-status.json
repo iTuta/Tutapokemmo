@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T01:50:55.304Z",
+  "fetchedAt": "2026-12-03T01:55:47.367Z",
   "swarms": [
     {
       "monsterId": 8,
@@ -7,20 +7,9 @@
       "region": "Kanto",
       "location": "Seafoam Islands",
       "sourceId": 1796263388,
-      "despawnTimestamp": 1796263388,
+      "despawnTimestamp": 1796263387,
       "hasValuable": false,
       "timestampUtc": "2026-12-03T02:03:08.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 321,
-      "pokemon": "Wailord",
-      "region": "Hoenn",
-      "location": "Route 129",
-      "sourceId": 1796262848,
-      "despawnTimestamp": 1796262848,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-03T01:54:08.000Z",
       "publishedBy": ""
     }
   ],
@@ -30,15 +19,23 @@
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 2856,
+      "secondsAgo": 3148,
       "sourceId": 1796259799
+    },
+    {
+      "monsterId": 321,
+      "pokemon": "Wailord",
+      "region": "Hoenn",
+      "location": "Route 129",
+      "secondsAgo": 1598,
+      "sourceId": 1796261349
     },
     {
       "monsterId": 224,
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 2688,
+      "secondsAgo": 2980,
       "sourceId": 1796259967
     }
   ],
