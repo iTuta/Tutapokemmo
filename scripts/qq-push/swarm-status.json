@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T15:31:09.244Z",
+  "fetchedAt": "2026-12-03T15:35:47.991Z",
   "swarms": [
     {
       "monsterId": 135,
@@ -7,50 +7,47 @@
       "region": "Kanto",
       "location": "Ruin Valley",
       "sourceId": 1796312406,
-      "despawnTimestamp": 1796312406,
+      "despawnTimestamp": 1796312405,
       "hasValuable": false,
       "timestampUtc": "2026-12-03T15:40:06.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 375,
+      "pokemon": "Metang",
+      "region": "Johto",
+      "location": "Ice Path",
+      "sourceId": 1796313417,
+      "despawnTimestamp": 1796313416,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T15:56:57.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
+      "monsterId": 259,
+      "pokemon": "Marshtomp",
+      "region": "Hoenn",
+      "location": "Route 124",
+      "secondsAgo": 2803,
+      "sourceId": 1796309344
     },
     {
       "monsterId": 122,
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "sourceId": 1796311876,
-      "despawnTimestamp": 1796311876,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-03T15:31:16.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1771,
+      "sourceId": 1796310376
     },
     {
       "monsterId": 373,
       "pokemon": "Salamence",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "sourceId": 1796312000,
-      "despawnTimestamp": 1796312000,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-03T15:33:20.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 154,
-      "pokemon": "Meganium",
-      "region": "Johto",
-      "location": "Route 48",
-      "secondsAgo": 3918,
-      "sourceId": 1796307951
-    },
-    {
-      "monsterId": 259,
-      "pokemon": "Marshtomp",
-      "region": "Hoenn",
-      "location": "Route 124",
-      "secondsAgo": 2525,
-      "sourceId": 1796309344
+      "secondsAgo": 1647,
+      "sourceId": 1796310500
     }
   ],
   "alpha": {
