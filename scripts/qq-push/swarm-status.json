@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-03T03:45:54.493Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-03T03:50:52.364Z",
+  "swarms": [
+    {
+      "monsterId": 255,
+      "pokemon": "Torchic",
+      "region": "Hoenn",
+      "location": "Route 112",
+      "sourceId": 1796271310,
+      "despawnTimestamp": 1796271309,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T04:15:10.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 8,
       "pokemon": "Wartortle",
       "region": "Kanto",
       "location": "Seafoam Islands",
-      "secondsAgo": 7366,
+      "secondsAgo": 7664,
       "sourceId": 1796262188
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 9755,
+      "secondsAgo": 10053,
       "sourceId": 1796259799
-    },
-    {
-      "monsterId": 349,
-      "pokemon": "Feebas",
-      "region": "Hoenn",
-      "location": "Route 130",
-      "secondsAgo": 3936,
-      "sourceId": 1796265618
     },
     {
       "monsterId": 424,
       "pokemon": "Ambipom",
       "region": "Sinnoh",
       "location": "Route 216",
-      "secondsAgo": 11784,
+      "secondsAgo": 12082,
       "sourceId": 1796257770
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 9588,
-      "sourceId": 1796259966
+      "secondsAgo": 9885,
+      "sourceId": 1796259967
     }
   ],
   "alpha": {
