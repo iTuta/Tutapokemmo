@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-03T12:50:57.434Z",
+  "fetchedAt": "2026-12-03T12:55:49.919Z",
   "swarms": [
-    {
-      "monsterId": 370,
-      "pokemon": "Luvdisc",
-      "region": "Kanto",
-      "location": "Route 19",
-      "sourceId": 1796302314,
-      "despawnTimestamp": 1796302313,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-03T12:51:54.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 358,
       "pokemon": "Chimecho",
       "region": "Johto",
       "location": "Bellchime Trail",
       "sourceId": 1796303352,
-      "despawnTimestamp": 1796303352,
+      "despawnTimestamp": 1796303351,
       "hasValuable": false,
       "timestampUtc": "2026-12-03T13:09:12.000Z",
       "publishedBy": ""
@@ -29,7 +18,7 @@
       "region": "Hoenn",
       "location": "Route 134",
       "sourceId": 1796303393,
-      "despawnTimestamp": 1796303393,
+      "despawnTimestamp": 1796303392,
       "hasValuable": false,
       "timestampUtc": "2026-12-03T13:09:53.000Z",
       "publishedBy": ""
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 370,
+      "pokemon": "Luvdisc",
+      "region": "Kanto",
+      "location": "Route 19",
+      "secondsAgo": 1735,
+      "sourceId": 1796300814
+    },
+    {
       "monsterId": 438,
       "pokemon": "Bonsly",
       "region": "Sinnoh",
       "location": "Eterna Forest",
-      "secondsAgo": 3236,
+      "secondsAgo": 3528,
       "sourceId": 1796299021
     },
     {
@@ -49,7 +46,7 @@
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 5024,
+      "secondsAgo": 5316,
       "sourceId": 1796297233
     }
   ],
