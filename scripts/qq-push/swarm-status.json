@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-03T01:40:58.803Z",
+  "fetchedAt": "2026-12-03T01:45:58.916Z",
   "swarms": [
+    {
+      "monsterId": 8,
+      "pokemon": "Wartortle",
+      "region": "Kanto",
+      "location": "Seafoam Islands",
+      "sourceId": 1796263388,
+      "despawnTimestamp": 1796263387,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T02:03:08.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 321,
       "pokemon": "Wailord",
@@ -15,19 +26,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 370,
-      "pokemon": "Luvdisc",
-      "region": "Kanto",
-      "location": "Route 19",
-      "secondsAgo": 6422,
-      "sourceId": 1796255636
-    },
-    {
       "monsterId": 102,
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 2259,
+      "secondsAgo": 2559,
       "sourceId": 1796259799
     },
     {
@@ -35,7 +38,7 @@
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 2092,
+      "secondsAgo": 2392,
       "sourceId": 1796259966
     }
   ],
