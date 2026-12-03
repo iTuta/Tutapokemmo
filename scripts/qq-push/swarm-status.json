@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-03T15:35:47.991Z",
+  "fetchedAt": "2026-12-03T15:41:02.284Z",
   "swarms": [
-    {
-      "monsterId": 135,
-      "pokemon": "Jolteon",
-      "region": "Kanto",
-      "location": "Ruin Valley",
-      "sourceId": 1796312406,
-      "despawnTimestamp": 1796312405,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-03T15:40:06.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 375,
       "pokemon": "Metang",
       "region": "Johto",
       "location": "Ice Path",
       "sourceId": 1796313417,
-      "despawnTimestamp": 1796313416,
+      "despawnTimestamp": 1796313417,
       "hasValuable": false,
       "timestampUtc": "2026-12-03T15:56:57.000Z",
       "publishedBy": ""
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 135,
+      "pokemon": "Jolteon",
+      "region": "Kanto",
+      "location": "Ruin Valley",
+      "secondsAgo": 1555,
+      "sourceId": 1796310907
+    },
+    {
       "monsterId": 259,
       "pokemon": "Marshtomp",
       "region": "Hoenn",
       "location": "Route 124",
-      "secondsAgo": 2803,
+      "secondsAgo": 3118,
       "sourceId": 1796309344
     },
     {
@@ -38,16 +35,16 @@
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 1771,
-      "sourceId": 1796310376
+      "secondsAgo": 2085,
+      "sourceId": 1796310377
     },
     {
       "monsterId": 373,
       "pokemon": "Salamence",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 1647,
-      "sourceId": 1796310500
+      "secondsAgo": 1961,
+      "sourceId": 1796310501
     }
   ],
   "alpha": {
