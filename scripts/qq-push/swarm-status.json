@@ -1,38 +1,42 @@
 {
-  "fetchedAt": "2026-12-03T08:35:47.402Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-03T08:40:53.854Z",
+  "swarms": [
+    {
+      "monsterId": 229,
+      "pokemon": "Houndoom",
+      "region": "Unova",
+      "location": "Route 15",
+      "sourceId": 1796288624,
+      "despawnTimestamp": 1796288623,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T09:03:44.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 448,
       "pokemon": "Lucario",
       "region": "Johto",
       "location": "Mt. Silver Cave",
-      "secondsAgo": 4367,
-      "sourceId": 1796282580
+      "secondsAgo": 4674,
+      "sourceId": 1796282579
     },
     {
       "monsterId": 455,
       "pokemon": "Carnivine",
       "region": "Hoenn",
       "location": "Route 123",
-      "secondsAgo": 2912,
-      "sourceId": 1796284035
+      "secondsAgo": 3219,
+      "sourceId": 1796284034
     },
     {
       "monsterId": 424,
       "pokemon": "Ambipom",
       "region": "Sinnoh",
       "location": "Route 216",
-      "secondsAgo": 7149,
+      "secondsAgo": 7455,
       "sourceId": 1796279798
-    },
-    {
-      "monsterId": 451,
-      "pokemon": "Skorupi",
-      "region": "Unova",
-      "location": "Desert Resort",
-      "secondsAgo": 7003,
-      "sourceId": 1796279944
     }
   ],
   "alpha": {
