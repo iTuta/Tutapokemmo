@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-03T19:01:21.503Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-03T19:05:53.365Z",
+  "swarms": [
+    {
+      "monsterId": 193,
+      "pokemon": "Yanma",
+      "region": "Sinnoh",
+      "location": "Route 205",
+      "sourceId": 1796325991,
+      "despawnTimestamp": 1796325991,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T19:26:31.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Kanto",
       "location": "Route 2",
-      "secondsAgo": 1201,
+      "secondsAgo": 1473,
       "sourceId": 1796323280
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Barboach",
       "region": "Johto",
       "location": "Slowpoke Well",
-      "secondsAgo": 8974,
+      "secondsAgo": 9246,
       "sourceId": 1796315507
-    },
-    {
-      "monsterId": 393,
-      "pokemon": "Piplup",
-      "region": "Sinnoh",
-      "location": "Route 204",
-      "secondsAgo": 7727,
-      "sourceId": 1796316754
     },
     {
       "monsterId": 457,
       "pokemon": "Lumineon",
       "region": "Unova",
       "location": "Route 17",
-      "secondsAgo": 9470,
+      "secondsAgo": 9742,
       "sourceId": 1796315011
     }
   ],
