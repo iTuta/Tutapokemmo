@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-03T05:01:31.419Z",
+  "fetchedAt": "2026-12-03T05:06:13.793Z",
   "swarms": [
-    {
-      "monsterId": 122,
-      "pokemon": "Mr. Mime",
-      "region": "Kanto",
-      "location": "Route 21",
-      "sourceId": 1796274172,
-      "despawnTimestamp": 1796274172,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-03T05:02:52.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 149,
       "pokemon": "Dragonite",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 122,
+      "pokemon": "Mr. Mime",
+      "region": "Kanto",
+      "location": "Route 21",
+      "secondsAgo": 1701,
+      "sourceId": 1796272672
+    },
+    {
       "monsterId": 102,
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 14292,
+      "secondsAgo": 14574,
       "sourceId": 1796259799
     },
     {
@@ -38,15 +35,15 @@
       "pokemon": "Ambipom",
       "region": "Sinnoh",
       "location": "Route 216",
-      "secondsAgo": 16321,
-      "sourceId": 1796257770
+      "secondsAgo": 16604,
+      "sourceId": 1796257769
     },
     {
       "monsterId": 224,
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 14125,
+      "secondsAgo": 14407,
       "sourceId": 1796259966
     }
   ],
