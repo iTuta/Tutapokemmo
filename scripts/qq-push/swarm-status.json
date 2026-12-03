@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-03T02:35:54.936Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-03T02:40:58.491Z",
+  "swarms": [
+    {
+      "monsterId": 349,
+      "pokemon": "Feebas",
+      "region": "Hoenn",
+      "location": "Route 130",
+      "sourceId": 1796267117,
+      "despawnTimestamp": 1796267117,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T03:05:17.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 8,
       "pokemon": "Wartortle",
       "region": "Kanto",
       "location": "Seafoam Islands",
-      "secondsAgo": 3166,
+      "secondsAgo": 3470,
       "sourceId": 1796262188
     },
     {
@@ -15,31 +27,23 @@
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 5555,
+      "secondsAgo": 5859,
       "sourceId": 1796259799
-    },
-    {
-      "monsterId": 321,
-      "pokemon": "Wailord",
-      "region": "Hoenn",
-      "location": "Route 129",
-      "secondsAgo": 4006,
-      "sourceId": 1796261348
     },
     {
       "monsterId": 424,
       "pokemon": "Ambipom",
       "region": "Sinnoh",
       "location": "Route 216",
-      "secondsAgo": 7585,
-      "sourceId": 1796257769
+      "secondsAgo": 7888,
+      "sourceId": 1796257770
     },
     {
       "monsterId": 224,
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 5388,
+      "secondsAgo": 5692,
       "sourceId": 1796259966
     }
   ],
