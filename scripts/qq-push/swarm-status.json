@@ -1,25 +1,33 @@
 {
-  "fetchedAt": "2026-12-03T11:25:52.705Z",
+  "fetchedAt": "2026-12-03T11:31:33.877Z",
   "swarms": [
     {
-      "monsterId": 137,
-      "pokemon": "Porygon",
-      "region": "Kanto",
-      "location": "Pokemon Mansion",
-      "sourceId": 1796297428,
-      "despawnTimestamp": 1796297427,
+      "monsterId": 148,
+      "pokemon": "Dragonair",
+      "region": "Unova",
+      "location": "Dragonspiral Tower",
+      "sourceId": 1796298733,
+      "despawnTimestamp": 1796298732,
       "hasValuable": false,
-      "timestampUtc": "2026-12-03T11:30:28.000Z",
+      "timestampUtc": "2026-12-03T11:52:13.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
+      "monsterId": 137,
+      "pokemon": "Porygon",
+      "region": "Kanto",
+      "location": "Pokemon Mansion",
+      "secondsAgo": 1565,
+      "sourceId": 1796295928
+    },
+    {
       "monsterId": 241,
       "pokemon": "Miltank",
       "region": "Johto",
       "location": "Route 39",
-      "secondsAgo": 5650,
+      "secondsAgo": 5991,
       "sourceId": 1796291502
     },
     {
@@ -27,7 +35,7 @@
       "pokemon": "Drifloon",
       "region": "Hoenn",
       "location": "Route 105",
-      "secondsAgo": 7535,
+      "secondsAgo": 7876,
       "sourceId": 1796289617
     },
     {
@@ -35,16 +43,8 @@
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
-      "secondsAgo": 7840,
+      "secondsAgo": 8181,
       "sourceId": 1796289312
-    },
-    {
-      "monsterId": 229,
-      "pokemon": "Houndoom",
-      "region": "Unova",
-      "location": "Route 15",
-      "secondsAgo": 10028,
-      "sourceId": 1796287124
     }
   ],
   "alpha": {
