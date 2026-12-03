@@ -1,37 +1,44 @@
 {
-  "fetchedAt": "2026-12-03T16:31:14.974Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-03T16:35:55.993Z",
+  "swarms": [
+    {
+      "monsterId": 339,
+      "pokemon": "Barboach",
+      "region": "Johto",
+      "location": "Slowpoke Well",
+      "sourceId": 1796317006,
+      "despawnTimestamp": 1796317006,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T16:56:46.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 570,
+      "pokemon": "Zorua",
+      "region": "Hoenn",
+      "location": "Route 101",
+      "sourceId": 1796317080,
+      "despawnTimestamp": 1796317079,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T16:58:00.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 135,
       "pokemon": "Jolteon",
       "region": "Kanto",
       "location": "Ruin Valley",
-      "secondsAgo": 4568,
+      "secondsAgo": 4849,
       "sourceId": 1796310906
-    },
-    {
-      "monsterId": 375,
-      "pokemon": "Metang",
-      "region": "Johto",
-      "location": "Ice Path",
-      "secondsAgo": 3557,
-      "sourceId": 1796311917
-    },
-    {
-      "monsterId": 259,
-      "pokemon": "Marshtomp",
-      "region": "Hoenn",
-      "location": "Route 124",
-      "secondsAgo": 6130,
-      "sourceId": 1796309344
     },
     {
       "monsterId": 122,
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 5098,
+      "secondsAgo": 5379,
       "sourceId": 1796310376
     }
   ],
