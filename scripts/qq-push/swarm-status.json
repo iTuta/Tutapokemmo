@@ -1,56 +1,50 @@
 {
-  "fetchedAt": "2026-12-03T22:17:17.298Z",
+  "fetchedAt": "2026-12-03T22:21:11.001Z",
   "swarms": [
-    {
-      "monsterId": 4,
-      "pokemon": "Charmander",
-      "region": "Kanto",
-      "location": "Route 3",
-      "sourceId": 1796336294,
-      "despawnTimestamp": 1796336293,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-03T22:18:14.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 395,
       "pokemon": "Empoleon",
       "region": "Sinnoh",
       "location": "Lake Acuity",
       "sourceId": 1796337636,
-      "despawnTimestamp": 1796337636,
+      "despawnTimestamp": 1796337635,
       "hasValuable": false,
       "timestampUtc": "2026-12-03T22:40:36.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 212,
-      "pokemon": "Scizor",
-      "region": "Unova",
-      "location": "Route 14",
-      "sourceId": 1796336255,
-      "despawnTimestamp": 1796336254,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-03T22:17:35.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
+      "monsterId": 4,
+      "pokemon": "Charmander",
+      "region": "Kanto",
+      "location": "Route 3",
+      "secondsAgo": 1676,
+      "sourceId": 1796334794
+    },
+    {
       "monsterId": 176,
       "pokemon": "Togetic",
       "region": "Johto",
       "location": "Route 27",
-      "secondsAgo": 10240,
-      "sourceId": 1796325997
+      "secondsAgo": 10474,
+      "sourceId": 1796325996
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Hoenn",
       "location": "Route 101",
-      "secondsAgo": 20656,
-      "sourceId": 1796315581
+      "secondsAgo": 20890,
+      "sourceId": 1796315580
+    },
+    {
+      "monsterId": 212,
+      "pokemon": "Scizor",
+      "region": "Unova",
+      "location": "Route 14",
+      "secondsAgo": 1715,
+      "sourceId": 1796334755
     }
   ],
   "alpha": {
