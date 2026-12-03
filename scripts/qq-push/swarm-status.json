@@ -1,28 +1,6 @@
 {
-  "fetchedAt": "2026-12-03T16:55:52.580Z",
+  "fetchedAt": "2026-12-03T17:01:17.243Z",
   "swarms": [
-    {
-      "monsterId": 339,
-      "pokemon": "Barboach",
-      "region": "Johto",
-      "location": "Slowpoke Well",
-      "sourceId": 1796317006,
-      "despawnTimestamp": 1796317006,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-03T16:56:46.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 570,
-      "pokemon": "Zorua",
-      "region": "Hoenn",
-      "location": "Route 101",
-      "sourceId": 1796317080,
-      "despawnTimestamp": 1796317080,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-03T16:58:00.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 393,
       "pokemon": "Piplup",
@@ -41,8 +19,24 @@
       "pokemon": "Jolteon",
       "region": "Kanto",
       "location": "Ruin Valley",
-      "secondsAgo": 6046,
-      "sourceId": 1796310906
+      "secondsAgo": 6370,
+      "sourceId": 1796310907
+    },
+    {
+      "monsterId": 339,
+      "pokemon": "Barboach",
+      "region": "Johto",
+      "location": "Slowpoke Well",
+      "secondsAgo": 1770,
+      "sourceId": 1796315507
+    },
+    {
+      "monsterId": 570,
+      "pokemon": "Zorua",
+      "region": "Hoenn",
+      "location": "Route 101",
+      "secondsAgo": 1696,
+      "sourceId": 1796315581
     }
   ],
   "alpha": {
