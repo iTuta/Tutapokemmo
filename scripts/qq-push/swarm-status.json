@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-03T06:01:08.126Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-03T06:05:51.326Z",
+  "swarms": [
     {
-      "monsterId": 122,
-      "pokemon": "Mr. Mime",
+      "monsterId": 328,
+      "pokemon": "Trapinch",
       "region": "Kanto",
-      "location": "Route 21",
-      "secondsAgo": 4995,
-      "sourceId": 1796272673
-    },
+      "location": "Diglett&#x27;s Cave",
+      "sourceId": 1796279289,
+      "despawnTimestamp": 1796279289,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T06:28:09.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 102,
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 17869,
+      "secondsAgo": 18152,
       "sourceId": 1796259799
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Dragonite",
       "region": "Hoenn",
       "location": "Route 131",
-      "secondsAgo": 4555,
+      "secondsAgo": 4838,
       "sourceId": 1796273113
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 3181,
+      "secondsAgo": 3464,
       "sourceId": 1796274487
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 17701,
+      "secondsAgo": 17984,
       "sourceId": 1796259967
     }
   ],
