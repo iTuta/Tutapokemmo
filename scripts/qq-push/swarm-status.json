@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-03T23:20:52.343Z",
+  "fetchedAt": "2026-12-03T23:26:24.199Z",
   "swarms": [
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Johto",
-      "location": "Route 36",
-      "sourceId": 1796341006,
-      "despawnTimestamp": 1796341006,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-03T23:36:46.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 4,
+      "pokemon": "Charmander",
+      "region": "Kanto",
+      "location": "Route 3",
+      "secondsAgo": 1811,
+      "sourceId": 1796338573
+    },
+    {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Hoenn",
       "location": "Route 101",
-      "secondsAgo": 24471,
+      "secondsAgo": 24803,
       "sourceId": 1796315581
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Empoleon",
       "region": "Sinnoh",
       "location": "Lake Acuity",
-      "secondsAgo": 3915,
+      "secondsAgo": 4247,
       "sourceId": 1796336137
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Scizor",
       "region": "Unova",
       "location": "Route 14",
-      "secondsAgo": 5297,
+      "secondsAgo": 5629,
       "sourceId": 1796334755
     }
   ],
