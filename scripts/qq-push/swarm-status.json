@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-03T00:25:48.459Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-03T00:31:43.040Z",
+  "swarms": [
+    {
+      "monsterId": 424,
+      "pokemon": "Ambipom",
+      "region": "Sinnoh",
+      "location": "Route 216",
+      "sourceId": 1796259269,
+      "despawnTimestamp": 1796259269,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T00:54:29.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 370,
       "pokemon": "Luvdisc",
       "region": "Kanto",
       "location": "Route 19",
-      "secondsAgo": 1912,
-      "sourceId": 1796255636
+      "secondsAgo": 2266,
+      "sourceId": 1796255637
     },
     {
       "monsterId": 153,
       "pokemon": "Bayleef",
       "region": "Johto",
       "location": "National Park",
-      "secondsAgo": 8617,
+      "secondsAgo": 8972,
       "sourceId": 1796248931
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Corsola",
       "region": "Hoenn",
       "location": "Route 128",
-      "secondsAgo": 5548,
-      "sourceId": 1796252000
-    },
-    {
-      "monsterId": 340,
-      "pokemon": "Whiscash",
-      "region": "Sinnoh",
-      "location": "Ravaged Path",
-      "secondsAgo": 7857,
-      "sourceId": 1796249691
+      "secondsAgo": 5902,
+      "sourceId": 1796252001
     },
     {
       "monsterId": 373,
       "pokemon": "Salamence",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 6570,
+      "secondsAgo": 6925,
       "sourceId": 1796250978
     }
   ],
