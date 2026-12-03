@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-03T18:36:11.153Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-03T18:41:38.339Z",
+  "swarms": [
     {
-      "monsterId": 321,
-      "pokemon": "Wailord",
+      "monsterId": 311,
+      "pokemon": "Plusle",
       "region": "Kanto",
-      "location": "Green Path",
-      "secondsAgo": 4020,
-      "sourceId": 1796318951
-    },
+      "location": "Route 2",
+      "sourceId": 1796324479,
+      "despawnTimestamp": 1796324479,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T19:01:19.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 339,
       "pokemon": "Barboach",
       "region": "Johto",
       "location": "Slowpoke Well",
-      "secondsAgo": 7464,
+      "secondsAgo": 7791,
       "sourceId": 1796315507
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Zorua",
       "region": "Hoenn",
       "location": "Route 101",
-      "secondsAgo": 7390,
+      "secondsAgo": 7717,
       "sourceId": 1796315581
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Piplup",
       "region": "Sinnoh",
       "location": "Route 204",
-      "secondsAgo": 6217,
+      "secondsAgo": 6544,
       "sourceId": 1796316754
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Lumineon",
       "region": "Unova",
       "location": "Route 17",
-      "secondsAgo": 7959,
-      "sourceId": 1796315012
+      "secondsAgo": 8287,
+      "sourceId": 1796315011
     }
   ],
   "alpha": {
