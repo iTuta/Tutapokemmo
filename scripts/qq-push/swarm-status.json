@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-03T11:01:12.202Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-03T11:06:05.927Z",
+  "swarms": [
     {
-      "monsterId": 328,
-      "pokemon": "Trapinch",
+      "monsterId": 137,
+      "pokemon": "Porygon",
       "region": "Kanto",
-      "location": "Diglett&#x27;s Cave",
-      "secondsAgo": 17882,
-      "sourceId": 1796277790
-    },
+      "location": "Pokemon Mansion",
+      "sourceId": 1796297428,
+      "despawnTimestamp": 1796297427,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T11:30:28.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 241,
       "pokemon": "Miltank",
       "region": "Johto",
       "location": "Route 39",
-      "secondsAgo": 4169,
-      "sourceId": 1796291503
+      "secondsAgo": 4463,
+      "sourceId": 1796291502
     },
     {
       "monsterId": 425,
       "pokemon": "Drifloon",
       "region": "Hoenn",
       "location": "Route 105",
-      "secondsAgo": 6055,
+      "secondsAgo": 6348,
       "sourceId": 1796289617
     },
     {
@@ -31,16 +35,16 @@
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
-      "secondsAgo": 6359,
-      "sourceId": 1796289313
+      "secondsAgo": 6653,
+      "sourceId": 1796289312
     },
     {
       "monsterId": 229,
       "pokemon": "Houndoom",
       "region": "Unova",
       "location": "Route 15",
-      "secondsAgo": 8547,
-      "sourceId": 1796287125
+      "secondsAgo": 8841,
+      "sourceId": 1796287124
     }
   ],
   "alpha": {
