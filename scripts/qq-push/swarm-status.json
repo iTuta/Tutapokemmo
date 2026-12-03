@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-03T12:25:49.101Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-03T12:31:48.930Z",
+  "swarms": [
     {
-      "monsterId": 137,
-      "pokemon": "Porygon",
+      "monsterId": 370,
+      "pokemon": "Luvdisc",
       "region": "Kanto",
-      "location": "Pokemon Mansion",
-      "secondsAgo": 4820,
-      "sourceId": 1796295929
-    },
+      "location": "Route 19",
+      "sourceId": 1796302314,
+      "despawnTimestamp": 1796302313,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-03T12:51:54.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 241,
       "pokemon": "Miltank",
       "region": "Johto",
       "location": "Route 39",
-      "secondsAgo": 9246,
-      "sourceId": 1796291503
+      "secondsAgo": 9606,
+      "sourceId": 1796291502
     },
     {
       "monsterId": 425,
       "pokemon": "Drifloon",
       "region": "Hoenn",
       "location": "Route 105",
-      "secondsAgo": 11132,
+      "secondsAgo": 11491,
       "sourceId": 1796289617
     },
     {
@@ -31,16 +35,16 @@
       "pokemon": "Bonsly",
       "region": "Sinnoh",
       "location": "Eterna Forest",
-      "secondsAgo": 1727,
-      "sourceId": 1796299022
+      "secondsAgo": 2087,
+      "sourceId": 1796299021
     },
     {
       "monsterId": 148,
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 3515,
-      "sourceId": 1796297234
+      "secondsAgo": 3875,
+      "sourceId": 1796297233
     }
   ],
   "alpha": {
