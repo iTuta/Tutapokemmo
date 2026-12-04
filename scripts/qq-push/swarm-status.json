@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T07:10:52.340Z",
+  "fetchedAt": "2026-12-04T07:15:50.447Z",
   "swarms": [
     {
       "monsterId": 242,
@@ -11,26 +11,23 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-04T07:33:04.000Z",
       "publishedBy": ""
-    },
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 143,
       "pokemon": "Snorlax",
       "region": "Johto",
       "location": "Victory Road",
-      "sourceId": 1796368473,
-      "despawnTimestamp": 1796368473,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-04T07:14:33.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
+      "secondsAgo": 1576,
+      "sourceId": 1796366974
+    },
     {
       "monsterId": 330,
       "pokemon": "Flygon",
       "region": "Hoenn",
       "location": "Desert Underpass",
-      "secondsAgo": 8013,
+      "secondsAgo": 8311,
       "sourceId": 1796360239
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Croagunk",
       "region": "Sinnoh",
       "location": "Route 212",
-      "secondsAgo": 6316,
+      "secondsAgo": 6614,
       "sourceId": 1796361936
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Slakoth",
       "region": "Unova",
       "location": "Route 2",
-      "secondsAgo": 4718,
+      "secondsAgo": 5016,
       "sourceId": 1796363534
     }
   ],
