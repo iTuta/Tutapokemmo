@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-04T06:47:52.853Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-04T06:51:05.764Z",
+  "swarms": [
+    {
+      "monsterId": 143,
+      "pokemon": "Snorlax",
+      "region": "Johto",
+      "location": "Victory Road",
+      "sourceId": 1796368473,
+      "despawnTimestamp": 1796368473,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T07:14:33.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 313,
       "pokemon": "Volbeat",
       "region": "Kanto",
       "location": "Memorial Pillar",
-      "secondsAgo": 4839,
+      "secondsAgo": 5032,
       "sourceId": 1796362033
-    },
-    {
-      "monsterId": 319,
-      "pokemon": "Sharpedo",
-      "region": "Johto",
-      "location": "Route 41",
-      "secondsAgo": 4032,
-      "sourceId": 1796362840
     },
     {
       "monsterId": 330,
       "pokemon": "Flygon",
       "region": "Hoenn",
       "location": "Desert Underpass",
-      "secondsAgo": 6634,
+      "secondsAgo": 6827,
       "sourceId": 1796360238
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Croagunk",
       "region": "Sinnoh",
       "location": "Route 212",
-      "secondsAgo": 4936,
+      "secondsAgo": 5129,
       "sourceId": 1796361936
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Slakoth",
       "region": "Unova",
       "location": "Route 2",
-      "secondsAgo": 3339,
+      "secondsAgo": 3532,
       "sourceId": 1796363533
     }
   ],
