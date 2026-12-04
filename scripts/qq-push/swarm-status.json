@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-04T20:41:39.905Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-04T20:45:59.760Z",
+  "swarms": [
+    {
+      "monsterId": 247,
+      "pokemon": "Pupitar",
+      "region": "Unova",
+      "location": "Twist Mountain",
+      "sourceId": 1796418480,
+      "despawnTimestamp": 1796418479,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T21:08:00.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Kanto",
       "location": "Lost Cave",
-      "secondsAgo": 12964,
+      "secondsAgo": 13224,
       "sourceId": 1796403935
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Bonsly",
       "region": "Johto",
       "location": "Ilex Forest",
-      "secondsAgo": 19485,
+      "secondsAgo": 19745,
       "sourceId": 1796397414
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Skitty",
       "region": "Hoenn",
       "location": "Route 116",
-      "secondsAgo": 7771,
+      "secondsAgo": 8031,
       "sourceId": 1796409128
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Piplup",
       "region": "Sinnoh",
       "location": "Route 204",
-      "secondsAgo": 2312,
+      "secondsAgo": 2572,
       "sourceId": 1796414587
-    },
-    {
-      "monsterId": 637,
-      "pokemon": "Volcarona",
-      "region": "Unova",
-      "location": "Relic Castle",
-      "secondsAgo": 3881,
-      "sourceId": 1796413018
     }
   ],
   "alpha": {
