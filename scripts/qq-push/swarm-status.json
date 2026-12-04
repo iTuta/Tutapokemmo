@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-04T23:46:24.546Z",
+  "fetchedAt": "2026-12-04T23:51:37.990Z",
   "swarms": [
-    {
-      "monsterId": 451,
-      "pokemon": "Skorupi",
-      "region": "Kanto",
-      "location": "Route 9",
-      "sourceId": 1796428038,
-      "despawnTimestamp": 1796428037,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-04T23:47:18.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 441,
       "pokemon": "Chatot",
@@ -22,32 +11,43 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-05T00:04:10.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 312,
+      "pokemon": "Minun",
+      "region": "Unova",
+      "location": "Route 6",
+      "sourceId": 1796429767,
+      "despawnTimestamp": 1796429766,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T00:16:07.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
+    {
+      "monsterId": 451,
+      "pokemon": "Skorupi",
+      "region": "Kanto",
+      "location": "Route 9",
+      "secondsAgo": 1759,
+      "sourceId": 1796426538
+    },
     {
       "monsterId": 152,
       "pokemon": "Chikorita",
       "region": "Johto",
       "location": "Route 31",
-      "secondsAgo": 2711,
-      "sourceId": 1796425273
+      "secondsAgo": 3025,
+      "sourceId": 1796425272
     },
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 9973,
+      "secondsAgo": 10286,
       "sourceId": 1796418011
-    },
-    {
-      "monsterId": 162,
-      "pokemon": "Furret",
-      "region": "Unova",
-      "location": "Abundant Shrine",
-      "secondsAgo": 4737,
-      "sourceId": 1796423247
     }
   ],
   "alpha": {
