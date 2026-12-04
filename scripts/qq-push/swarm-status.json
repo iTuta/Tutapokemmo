@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-04T11:45:53.352Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-04T11:51:19.387Z",
+  "swarms": [
+    {
+      "monsterId": 156,
+      "pokemon": "Quilava",
+      "region": "Johto",
+      "location": "Route 42",
+      "sourceId": 1796386324,
+      "despawnTimestamp": 1796386324,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T12:12:04.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 16668,
+      "secondsAgo": 16994,
       "sourceId": 1796368085
-    },
-    {
-      "monsterId": 241,
-      "pokemon": "Miltank",
-      "region": "Johto",
-      "location": "Route 39",
-      "secondsAgo": 11163,
-      "sourceId": 1796373590
     },
     {
       "monsterId": 330,
       "pokemon": "Flygon",
       "region": "Hoenn",
       "location": "Desert Underpass",
-      "secondsAgo": 24514,
+      "secondsAgo": 24840,
       "sourceId": 1796360239
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Chatot",
       "region": "Sinnoh",
       "location": "Route 218",
-      "secondsAgo": 13104,
+      "secondsAgo": 13430,
       "sourceId": 1796371649
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Seviper",
       "region": "Unova",
       "location": "Route 1",
-      "secondsAgo": 8973,
-      "sourceId": 1796375780
+      "secondsAgo": 9300,
+      "sourceId": 1796375779
     }
   ],
   "alpha": {
