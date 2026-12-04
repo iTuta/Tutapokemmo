@@ -1,13 +1,36 @@
 {
-  "fetchedAt": "2026-12-04T22:25:50.379Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-04T22:31:07.346Z",
+  "swarms": [
+    {
+      "monsterId": 214,
+      "pokemon": "Heracross",
+      "region": "Sinnoh",
+      "location": "Route 206",
+      "sourceId": 1796424869,
+      "despawnTimestamp": 1796424869,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T22:54:29.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 162,
+      "pokemon": "Furret",
+      "region": "Unova",
+      "location": "Abundant Shrine",
+      "sourceId": 1796424746,
+      "despawnTimestamp": 1796424746,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T22:52:26.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 328,
       "pokemon": "Trapinch",
       "region": "Kanto",
       "location": "Diglett&#x27;s Cave",
-      "secondsAgo": 5152,
+      "secondsAgo": 5469,
       "sourceId": 1796417998
     },
     {
@@ -15,7 +38,7 @@
       "pokemon": "Bonsly",
       "region": "Johto",
       "location": "Ilex Forest",
-      "secondsAgo": 25736,
+      "secondsAgo": 26053,
       "sourceId": 1796397414
     },
     {
@@ -23,24 +46,8 @@
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 5139,
+      "secondsAgo": 5456,
       "sourceId": 1796418011
-    },
-    {
-      "monsterId": 393,
-      "pokemon": "Piplup",
-      "region": "Sinnoh",
-      "location": "Route 204",
-      "secondsAgo": 8562,
-      "sourceId": 1796414588
-    },
-    {
-      "monsterId": 247,
-      "pokemon": "Pupitar",
-      "region": "Unova",
-      "location": "Twist Mountain",
-      "secondsAgo": 6169,
-      "sourceId": 1796416981
     }
   ],
   "alpha": {
