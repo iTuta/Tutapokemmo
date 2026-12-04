@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T05:45:50.520Z",
+  "fetchedAt": "2026-12-04T05:50:49.059Z",
   "swarms": [
     {
       "monsterId": 313,
@@ -18,20 +18,9 @@
       "region": "Johto",
       "location": "Route 41",
       "sourceId": 1796364340,
-      "despawnTimestamp": 1796364339,
+      "despawnTimestamp": 1796364340,
       "hasValuable": false,
       "timestampUtc": "2026-12-04T06:05:40.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 453,
-      "pokemon": "Croagunk",
-      "region": "Sinnoh",
-      "location": "Route 212",
-      "sourceId": 1796363435,
-      "despawnTimestamp": 1796363435,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-04T05:50:35.000Z",
       "publishedBy": ""
     }
   ],
@@ -41,16 +30,24 @@
       "pokemon": "Flygon",
       "region": "Hoenn",
       "location": "Desert Underpass",
-      "secondsAgo": 2912,
-      "sourceId": 1796360238
+      "secondsAgo": 3210,
+      "sourceId": 1796360239
+    },
+    {
+      "monsterId": 453,
+      "pokemon": "Croagunk",
+      "region": "Sinnoh",
+      "location": "Route 212",
+      "secondsAgo": 1513,
+      "sourceId": 1796361936
     },
     {
       "monsterId": 430,
       "pokemon": "Honchkrow",
       "region": "Unova",
       "location": "Celestial Tower",
-      "secondsAgo": 17788,
-      "sourceId": 1796345362
+      "secondsAgo": 18086,
+      "sourceId": 1796345363
     }
   ],
   "alpha": {
