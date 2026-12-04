@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-04T15:16:18.720Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-04T15:21:00.457Z",
+  "swarms": [
+    {
+      "monsterId": 438,
+      "pokemon": "Bonsly",
+      "region": "Johto",
+      "location": "Ilex Forest",
+      "sourceId": 1796398914,
+      "despawnTimestamp": 1796398913,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T15:41:54.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 29294,
-      "sourceId": 1796368084
-    },
-    {
-      "monsterId": 156,
-      "pokemon": "Quilava",
-      "region": "Johto",
-      "location": "Route 42",
-      "secondsAgo": 12554,
-      "sourceId": 1796384824
+      "secondsAgo": 29575,
+      "sourceId": 1796368085
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Hoenn",
       "location": "Route 101",
-      "secondsAgo": 11626,
+      "secondsAgo": 11908,
       "sourceId": 1796385752
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
-      "secondsAgo": 4066,
+      "secondsAgo": 4348,
       "sourceId": 1796393312
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 11471,
-      "sourceId": 1796385907
+      "secondsAgo": 11752,
+      "sourceId": 1796385908
     }
   ],
   "alpha": {
