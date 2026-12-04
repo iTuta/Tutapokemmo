@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-04T20:02:05.865Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-04T20:06:00.768Z",
+  "swarms": [
+    {
+      "monsterId": 393,
+      "pokemon": "Piplup",
+      "region": "Sinnoh",
+      "location": "Route 204",
+      "sourceId": 1796416087,
+      "despawnTimestamp": 1796416086,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T20:28:07.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Kanto",
       "location": "Lost Cave",
-      "secondsAgo": 10590,
+      "secondsAgo": 10825,
       "sourceId": 1796403935
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Skitty",
       "region": "Hoenn",
       "location": "Route 116",
-      "secondsAgo": 5397,
+      "secondsAgo": 5632,
       "sourceId": 1796409128
-    },
-    {
-      "monsterId": 123,
-      "pokemon": "Scyther",
-      "region": "Sinnoh",
-      "location": "Route 210",
-      "secondsAgo": 12854,
-      "sourceId": 1796401671
     },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Unova",
       "location": "Relic Castle",
-      "secondsAgo": 1506,
+      "secondsAgo": 1741,
       "sourceId": 1796413019
     }
   ],
