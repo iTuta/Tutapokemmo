@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-04T08:36:06.374Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-04T08:41:07.762Z",
+  "swarms": [
+    {
+      "monsterId": 241,
+      "pokemon": "Miltank",
+      "region": "Johto",
+      "location": "Route 39",
+      "sourceId": 1796375089,
+      "despawnTimestamp": 1796375088,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T09:04:49.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 5281,
-      "sourceId": 1796368085
-    },
-    {
-      "monsterId": 143,
-      "pokemon": "Snorlax",
-      "region": "Johto",
-      "location": "Victory Road",
-      "secondsAgo": 6392,
-      "sourceId": 1796366974
+      "secondsAgo": 5583,
+      "sourceId": 1796368084
     },
     {
       "monsterId": 441,
       "pokemon": "Chatot",
       "region": "Sinnoh",
       "location": "Route 218",
-      "secondsAgo": 1717,
-      "sourceId": 1796371649
+      "secondsAgo": 2019,
+      "sourceId": 1796371648
     },
     {
       "monsterId": 287,
       "pokemon": "Slakoth",
       "region": "Unova",
       "location": "Route 2",
-      "secondsAgo": 9832,
+      "secondsAgo": 10133,
       "sourceId": 1796363534
     }
   ],
