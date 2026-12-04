@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T23:25:43.618Z",
+  "fetchedAt": "2026-12-04T23:31:06.518Z",
   "swarms": [
     {
       "monsterId": 451,
@@ -11,26 +11,23 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-04T23:47:18.000Z",
       "publishedBy": ""
-    },
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 152,
       "pokemon": "Chikorita",
       "region": "Johto",
       "location": "Route 31",
-      "sourceId": 1796426772,
-      "despawnTimestamp": 1796426772,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-04T23:26:12.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
+      "secondsAgo": 1793,
+      "sourceId": 1796425273
+    },
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 8732,
+      "secondsAgo": 9055,
       "sourceId": 1796418011
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Heracross",
       "region": "Sinnoh",
       "location": "Route 206",
-      "secondsAgo": 3373,
+      "secondsAgo": 3696,
       "sourceId": 1796423370
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Furret",
       "region": "Unova",
       "location": "Abundant Shrine",
-      "secondsAgo": 3497,
+      "secondsAgo": 3820,
       "sourceId": 1796423246
     }
   ],
