@@ -1,58 +1,54 @@
 {
-  "fetchedAt": "2026-12-04T08:06:13.457Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-04T08:10:51.739Z",
+  "swarms": [
+    {
+      "monsterId": 441,
+      "pokemon": "Chatot",
+      "region": "Sinnoh",
+      "location": "Route 218",
+      "sourceId": 1796373148,
+      "despawnTimestamp": 1796373147,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T08:32:28.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 3488,
-      "sourceId": 1796368085
+      "secondsAgo": 3767,
+      "sourceId": 1796368084
     },
     {
       "monsterId": 143,
       "pokemon": "Snorlax",
       "region": "Johto",
       "location": "Victory Road",
-      "secondsAgo": 4599,
+      "secondsAgo": 4877,
       "sourceId": 1796366974
-    },
-    {
-      "monsterId": 330,
-      "pokemon": "Flygon",
-      "region": "Hoenn",
-      "location": "Desert Underpass",
-      "secondsAgo": 11334,
-      "sourceId": 1796360239
-    },
-    {
-      "monsterId": 453,
-      "pokemon": "Croagunk",
-      "region": "Sinnoh",
-      "location": "Route 212",
-      "secondsAgo": 9637,
-      "sourceId": 1796361936
     },
     {
       "monsterId": 287,
       "pokemon": "Slakoth",
       "region": "Unova",
       "location": "Route 2",
-      "secondsAgo": 8039,
-      "sourceId": 1796363534
+      "secondsAgo": 8318,
+      "sourceId": 1796363533
     }
   ],
   "alpha": {
-    "monsterId": 546,
-    "pokemon": "Cottonee",
-    "region": "Unova",
-    "location": "Route 14",
-    "sourceId": 1796335057,
-    "despawnTimestamp": 1796352157,
+    "monsterId": 222,
+    "pokemon": "Corsola",
+    "region": "Hoenn",
+    "location": "Route 126",
+    "sourceId": 1796359072,
+    "despawnTimestamp": 1796376172,
     "hasValuable": false,
-    "timestampUtc": "2026-12-03T21:57:37.000Z",
-    "timestampRaw": "2026-12-03T21:57:37.000Z",
+    "timestampUtc": "2026-12-04T04:37:52.000Z",
+    "timestampRaw": "2026-12-04T04:37:52.000Z",
     "publishedBy": ""
   }
 }
