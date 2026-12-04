@@ -1,45 +1,52 @@
 {
-  "fetchedAt": "2026-12-04T00:25:55.353Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-04T00:31:29.773Z",
+  "swarms": [
+    {
+      "monsterId": 115,
+      "pokemon": "Kangaskhan",
+      "region": "Johto",
+      "location": "Dark Cave",
+      "sourceId": 1796345250,
+      "despawnTimestamp": 1796345250,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T00:47:30.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 103,
+      "pokemon": "Exeggutor",
+      "region": "Sinnoh",
+      "location": "Route 230",
+      "sourceId": 1796345493,
+      "despawnTimestamp": 1796345492,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T00:51:33.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 4,
       "pokemon": "Charmander",
       "region": "Kanto",
       "location": "Route 3",
-      "secondsAgo": 5382,
+      "secondsAgo": 5716,
       "sourceId": 1796338573
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Johto",
-      "location": "Route 36",
-      "secondsAgo": 4448,
-      "sourceId": 1796339507
     },
     {
       "monsterId": 316,
       "pokemon": "Gulpin",
       "region": "Hoenn",
       "location": "Route 110",
-      "secondsAgo": 2519,
+      "secondsAgo": 2853,
       "sourceId": 1796341436
-    },
-    {
-      "monsterId": 395,
-      "pokemon": "Empoleon",
-      "region": "Sinnoh",
-      "location": "Lake Acuity",
-      "secondsAgo": 7818,
-      "sourceId": 1796336137
     },
     {
       "monsterId": 83,
       "pokemon": "Farfetch&#x27;d",
       "region": "Unova",
       "location": "Route 1",
-      "secondsAgo": 2908,
+      "secondsAgo": 3242,
       "sourceId": 1796341047
     }
   ],
