@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-04T17:01:18.852Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-04T17:05:45.807Z",
+  "swarms": [
     {
-      "monsterId": 5,
-      "pokemon": "Charmeleon",
+      "monsterId": 442,
+      "pokemon": "Spiritomb",
       "region": "Kanto",
-      "location": "Rock Tunnel",
-      "secondsAgo": 5834,
-      "sourceId": 1796397844
-    },
+      "location": "Lost Cave",
+      "sourceId": 1796405434,
+      "despawnTimestamp": 1796405434,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T17:30:34.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 438,
       "pokemon": "Bonsly",
       "region": "Johto",
       "location": "Ilex Forest",
-      "secondsAgo": 6264,
+      "secondsAgo": 6531,
       "sourceId": 1796397414
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 5986,
+      "secondsAgo": 6253,
       "sourceId": 1796397692
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Scyther",
       "region": "Sinnoh",
       "location": "Route 210",
-      "secondsAgo": 2007,
+      "secondsAgo": 2274,
       "sourceId": 1796401671
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Volcarona",
       "region": "Unova",
       "location": "Relic Castle",
-      "secondsAgo": 1847,
+      "secondsAgo": 2114,
       "sourceId": 1796401831
     }
   ],
