@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-04T14:05:49.245Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-04T14:11:03.208Z",
+  "swarms": [
+    {
+      "monsterId": 227,
+      "pokemon": "Skarmory",
+      "region": "Sinnoh",
+      "location": "Route 227",
+      "sourceId": 1796394811,
+      "despawnTimestamp": 1796394811,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T14:33:31.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 25064,
+      "secondsAgo": 25378,
       "sourceId": 1796368085
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Quilava",
       "region": "Johto",
       "location": "Route 42",
-      "secondsAgo": 8324,
+      "secondsAgo": 8638,
       "sourceId": 1796384825
     },
     {
@@ -23,16 +35,8 @@
       "pokemon": "Zorua",
       "region": "Hoenn",
       "location": "Route 101",
-      "secondsAgo": 7397,
+      "secondsAgo": 7711,
       "sourceId": 1796385752
-    },
-    {
-      "monsterId": 441,
-      "pokemon": "Chatot",
-      "region": "Sinnoh",
-      "location": "Route 218",
-      "secondsAgo": 21500,
-      "sourceId": 1796371649
     }
   ],
   "alpha": {
