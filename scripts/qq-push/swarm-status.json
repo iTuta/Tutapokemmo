@@ -1,53 +1,53 @@
 {
-  "fetchedAt": "2026-12-04T05:50:49.059Z",
+  "fetchedAt": "2026-12-04T05:55:46.980Z",
   "swarms": [
-    {
-      "monsterId": 313,
-      "pokemon": "Volbeat",
-      "region": "Kanto",
-      "location": "Memorial Pillar",
-      "sourceId": 1796363533,
-      "despawnTimestamp": 1796363533,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-04T05:52:13.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 319,
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
       "sourceId": 1796364340,
-      "despawnTimestamp": 1796364340,
+      "despawnTimestamp": 1796364339,
       "hasValuable": false,
       "timestampUtc": "2026-12-04T06:05:40.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 287,
+      "pokemon": "Slakoth",
+      "region": "Unova",
+      "location": "Route 2",
+      "sourceId": 1796365033,
+      "despawnTimestamp": 1796365032,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T06:17:13.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
+      "monsterId": 313,
+      "pokemon": "Volbeat",
+      "region": "Kanto",
+      "location": "Memorial Pillar",
+      "secondsAgo": 1713,
+      "sourceId": 1796362033
+    },
+    {
       "monsterId": 330,
       "pokemon": "Flygon",
       "region": "Hoenn",
       "location": "Desert Underpass",
-      "secondsAgo": 3210,
-      "sourceId": 1796360239
+      "secondsAgo": 3508,
+      "sourceId": 1796360238
     },
     {
       "monsterId": 453,
       "pokemon": "Croagunk",
       "region": "Sinnoh",
       "location": "Route 212",
-      "secondsAgo": 1513,
-      "sourceId": 1796361936
-    },
-    {
-      "monsterId": 430,
-      "pokemon": "Honchkrow",
-      "region": "Unova",
-      "location": "Celestial Tower",
-      "secondsAgo": 18086,
-      "sourceId": 1796345363
+      "secondsAgo": 1811,
+      "sourceId": 1796361935
     }
   ],
   "alpha": {
