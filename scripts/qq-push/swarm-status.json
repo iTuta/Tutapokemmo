@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-04T04:55:47.219Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-04T05:01:09.255Z",
+  "swarms": [
+    {
+      "monsterId": 330,
+      "pokemon": "Flygon",
+      "region": "Hoenn",
+      "location": "Desert Underpass",
+      "sourceId": 1796361738,
+      "despawnTimestamp": 1796361738,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T05:22:18.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Kanto",
       "location": "Route 16",
-      "secondsAgo": 11894,
+      "secondsAgo": 12216,
       "sourceId": 1796348253
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Feebas",
       "region": "Johto",
       "location": "Lake of Rage",
-      "secondsAgo": 4850,
+      "secondsAgo": 5172,
       "sourceId": 1796355297
-    },
-    {
-      "monsterId": 456,
-      "pokemon": "Finneon",
-      "region": "Hoenn",
-      "location": "Route 107",
-      "secondsAgo": 9318,
-      "sourceId": 1796350829
     },
     {
       "monsterId": 241,
       "pokemon": "Miltank",
       "region": "Sinnoh",
       "location": "Route 214",
-      "secondsAgo": 4529,
+      "secondsAgo": 4851,
       "sourceId": 1796355618
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Honchkrow",
       "region": "Unova",
       "location": "Celestial Tower",
-      "secondsAgo": 14785,
+      "secondsAgo": 15107,
       "sourceId": 1796345362
     }
   ],
