@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-04T12:10:52.270Z",
+  "fetchedAt": "2026-12-04T12:15:50.333Z",
   "swarms": [
-    {
-      "monsterId": 156,
-      "pokemon": "Quilava",
-      "region": "Johto",
-      "location": "Route 42",
-      "sourceId": 1796386324,
-      "despawnTimestamp": 1796386324,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-04T12:12:04.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
@@ -41,15 +30,23 @@
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 18167,
+      "secondsAgo": 18465,
       "sourceId": 1796368085
+    },
+    {
+      "monsterId": 156,
+      "pokemon": "Quilava",
+      "region": "Johto",
+      "location": "Route 42",
+      "secondsAgo": 1725,
+      "sourceId": 1796384825
     },
     {
       "monsterId": 441,
       "pokemon": "Chatot",
       "region": "Sinnoh",
       "location": "Route 218",
-      "secondsAgo": 14603,
+      "secondsAgo": 14901,
       "sourceId": 1796371649
     }
   ],
