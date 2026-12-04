@@ -1,41 +1,47 @@
 {
-  "fetchedAt": "2026-12-04T15:21:00.457Z",
+  "fetchedAt": "2026-12-04T15:26:39.215Z",
   "swarms": [
+    {
+      "monsterId": 5,
+      "pokemon": "Charmeleon",
+      "region": "Kanto",
+      "location": "Rock Tunnel",
+      "sourceId": 1796399344,
+      "despawnTimestamp": 1796399344,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T15:49:04.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 438,
       "pokemon": "Bonsly",
       "region": "Johto",
       "location": "Ilex Forest",
       "sourceId": 1796398914,
-      "despawnTimestamp": 1796398913,
+      "despawnTimestamp": 1796398914,
       "hasValuable": false,
       "timestampUtc": "2026-12-04T15:41:54.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 376,
+      "pokemon": "Metagross",
+      "region": "Hoenn",
+      "location": "Meteor Falls",
+      "sourceId": 1796399191,
+      "despawnTimestamp": 1796399191,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T15:46:31.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 242,
-      "pokemon": "Blissey",
-      "region": "Kanto",
-      "location": "Three Island",
-      "secondsAgo": 29575,
-      "sourceId": 1796368085
-    },
-    {
-      "monsterId": 570,
-      "pokemon": "Zorua",
-      "region": "Hoenn",
-      "location": "Route 101",
-      "secondsAgo": 11908,
-      "sourceId": 1796385752
-    },
-    {
       "monsterId": 227,
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
-      "secondsAgo": 4348,
+      "secondsAgo": 4687,
       "sourceId": 1796393312
     },
     {
@@ -43,7 +49,7 @@
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 11752,
+      "secondsAgo": 12091,
       "sourceId": 1796385908
     }
   ],
