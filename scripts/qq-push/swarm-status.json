@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-04T02:15:55.018Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-04T02:21:14.443Z",
+  "swarms": [
+    {
+      "monsterId": 456,
+      "pokemon": "Finneon",
+      "region": "Hoenn",
+      "location": "Route 107",
+      "sourceId": 1796352328,
+      "despawnTimestamp": 1796352328,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-04T02:45:28.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Kanto",
       "location": "Route 16",
-      "secondsAgo": 2301,
+      "secondsAgo": 2621,
       "sourceId": 1796348253
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Luvdisc",
       "region": "Johto",
       "location": "Route 47",
-      "secondsAgo": 2247,
-      "sourceId": 1796348307
-    },
-    {
-      "monsterId": 316,
-      "pokemon": "Gulpin",
-      "region": "Hoenn",
-      "location": "Route 110",
-      "secondsAgo": 9119,
-      "sourceId": 1796341435
+      "secondsAgo": 2566,
+      "sourceId": 1796348308
     },
     {
       "monsterId": 103,
       "pokemon": "Exeggutor",
       "region": "Sinnoh",
       "location": "Route 230",
-      "secondsAgo": 6561,
+      "secondsAgo": 6881,
       "sourceId": 1796343993
     }
   ],
