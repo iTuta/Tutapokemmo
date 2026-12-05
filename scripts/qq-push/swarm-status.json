@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-05T02:01:01.352Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-05T02:05:45.328Z",
+  "swarms": [
+    {
+      "monsterId": 154,
+      "pokemon": "Meganium",
+      "region": "Johto",
+      "location": "Route 48",
+      "sourceId": 1796437683,
+      "despawnTimestamp": 1796437683,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T02:28:03.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 451,
       "pokemon": "Skorupi",
       "region": "Kanto",
       "location": "Route 9",
-      "secondsAgo": 9522,
+      "secondsAgo": 9806,
       "sourceId": 1796426539
-    },
-    {
-      "monsterId": 152,
-      "pokemon": "Chikorita",
-      "region": "Johto",
-      "location": "Route 31",
-      "secondsAgo": 10788,
-      "sourceId": 1796425273
     },
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Hoenn",
       "location": "Artisan Cave",
-      "secondsAgo": 5362,
+      "secondsAgo": 5646,
       "sourceId": 1796430699
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Skorupi",
       "region": "Unova",
       "location": "Desert Resort",
-      "secondsAgo": 1642,
+      "secondsAgo": 1926,
       "sourceId": 1796434419
     }
   ],
