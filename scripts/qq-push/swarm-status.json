@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-05T13:25:45.480Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-05T13:31:02.767Z",
+  "swarms": [
+    {
+      "monsterId": 160,
+      "pokemon": "Feraligatr",
+      "region": "Johto",
+      "location": "Tohjo Falls",
+      "sourceId": 1796478961,
+      "despawnTimestamp": 1796478960,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T13:56:01.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 7,
       "pokemon": "Squirtle",
       "region": "Kanto",
       "location": "Route 24",
-      "secondsAgo": 9951,
-      "sourceId": 1796467194
-    },
-    {
-      "monsterId": 637,
-      "pokemon": "Volcarona",
-      "region": "Johto",
-      "location": "Bell Tower",
-      "secondsAgo": 10115,
-      "sourceId": 1796467030
+      "secondsAgo": 10269,
+      "sourceId": 1796467193
     },
     {
       "monsterId": 252,
       "pokemon": "Treecko",
       "region": "Hoenn",
       "location": "Petalburg Woods",
-      "secondsAgo": 7720,
+      "secondsAgo": 8037,
       "sourceId": 1796469425
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Snorlax",
       "region": "Sinnoh",
       "location": "Victory Road",
-      "secondsAgo": 3761,
+      "secondsAgo": 4078,
       "sourceId": 1796473384
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Relicanth",
       "region": "Unova",
       "location": "Challenger&#x27;s Cave",
-      "secondsAgo": 6376,
+      "secondsAgo": 6693,
       "sourceId": 1796470769
     }
   ],
