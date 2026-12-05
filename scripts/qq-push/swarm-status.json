@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-05T03:20:51.553Z",
+  "fetchedAt": "2026-12-05T03:25:43.375Z",
   "swarms": [
-    {
-      "monsterId": 198,
-      "pokemon": "Murkrow",
-      "region": "Kanto",
-      "location": "Route 7",
-      "sourceId": 1796440900,
-      "despawnTimestamp": 1796440900,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-05T03:21:40.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 224,
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
       "sourceId": 1796441402,
-      "despawnTimestamp": 1796441401,
+      "despawnTimestamp": 1796441402,
       "hasValuable": false,
       "timestampUtc": "2026-12-05T03:30:02.000Z",
       "publishedBy": ""
@@ -26,19 +15,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 198,
+      "pokemon": "Murkrow",
+      "region": "Kanto",
+      "location": "Route 7",
+      "secondsAgo": 1742,
+      "sourceId": 1796439401
+    },
+    {
       "monsterId": 154,
       "pokemon": "Meganium",
       "region": "Johto",
       "location": "Route 48",
-      "secondsAgo": 4668,
-      "sourceId": 1796436183
+      "secondsAgo": 4959,
+      "sourceId": 1796436184
     },
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Hoenn",
       "location": "Artisan Cave",
-      "secondsAgo": 10152,
+      "secondsAgo": 10444,
       "sourceId": 1796430699
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Chatot",
       "region": "Sinnoh",
       "location": "Route 218",
-      "secondsAgo": 13301,
+      "secondsAgo": 13593,
       "sourceId": 1796427550
     }
   ],
