@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-05T23:10:45.884Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-05T23:15:48.944Z",
+  "swarms": [
     {
-      "monsterId": 328,
-      "pokemon": "Trapinch",
+      "monsterId": 9,
+      "pokemon": "Blastoise",
       "region": "Kanto",
-      "location": "Diglett&#x27;s Cave",
-      "secondsAgo": 10086,
-      "sourceId": 1796502159
-    },
+      "location": "Cape Brink",
+      "sourceId": 1796513852,
+      "despawnTimestamp": 1796513851,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T23:37:32.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 319,
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 2380,
+      "secondsAgo": 2683,
       "sourceId": 1796509865
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Yanma",
       "region": "Sinnoh",
       "location": "Route 205",
-      "secondsAgo": 7816,
+      "secondsAgo": 8119,
       "sourceId": 1796504429
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Pupitar",
       "region": "Unova",
       "location": "Twist Mountain",
-      "secondsAgo": 5583,
+      "secondsAgo": 5886,
       "sourceId": 1796506662
     }
   ],
