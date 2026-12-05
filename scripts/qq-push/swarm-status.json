@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-05T16:51:04.211Z",
+  "fetchedAt": "2026-12-05T16:55:47.602Z",
   "swarms": [
+    {
+      "monsterId": 290,
+      "pokemon": "Nincada",
+      "region": "Johto",
+      "location": "Route 46",
+      "sourceId": 1796491139,
+      "despawnTimestamp": 1796491139,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T17:18:59.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 255,
       "pokemon": "Torchic",
       "region": "Hoenn",
       "location": "Route 112",
       "sourceId": 1796489941,
-      "despawnTimestamp": 1796489941,
+      "despawnTimestamp": 1796489940,
       "hasValuable": false,
       "timestampUtc": "2026-12-05T16:59:01.000Z",
       "publishedBy": ""
@@ -19,32 +30,24 @@
       "pokemon": "Absol",
       "region": "Kanto",
       "location": "Canyon Entrance",
-      "secondsAgo": 6757,
+      "secondsAgo": 7040,
       "sourceId": 1796482707
-    },
-    {
-      "monsterId": 160,
-      "pokemon": "Feraligatr",
-      "region": "Johto",
-      "location": "Tohjo Falls",
-      "secondsAgo": 12002,
-      "sourceId": 1796477462
     },
     {
       "monsterId": 143,
       "pokemon": "Snorlax",
       "region": "Sinnoh",
       "location": "Victory Road",
-      "secondsAgo": 16079,
-      "sourceId": 1796473385
+      "secondsAgo": 16363,
+      "sourceId": 1796473384
     },
     {
       "monsterId": 106,
       "pokemon": "Hitmonlee",
       "region": "Unova",
       "location": "Victory Road",
-      "secondsAgo": 6884,
-      "sourceId": 1796482580
+      "secondsAgo": 7168,
+      "sourceId": 1796482579
     }
   ],
   "alpha": {
