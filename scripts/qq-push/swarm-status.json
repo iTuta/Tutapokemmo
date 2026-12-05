@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-05T05:15:54.415Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-05T05:20:58.653Z",
+  "swarms": [
+    {
+      "monsterId": 517,
+      "pokemon": "Munna",
+      "region": "Unova",
+      "location": "Dreamyard",
+      "sourceId": 1796449293,
+      "despawnTimestamp": 1796449293,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T05:41:33.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 149,
       "pokemon": "Dragonite",
       "region": "Kanto",
       "location": "Six Island",
-      "secondsAgo": 3930,
+      "secondsAgo": 4234,
       "sourceId": 1796443824
     },
     {
@@ -15,15 +27,15 @@
       "pokemon": "Meganium",
       "region": "Johto",
       "location": "Route 48",
-      "secondsAgo": 11570,
-      "sourceId": 1796436184
+      "secondsAgo": 11875,
+      "sourceId": 1796436183
     },
     {
       "monsterId": 254,
       "pokemon": "Sceptile",
       "region": "Hoenn",
       "location": "Route 119",
-      "secondsAgo": 6193,
+      "secondsAgo": 6497,
       "sourceId": 1796441561
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
-      "secondsAgo": 4948,
+      "secondsAgo": 5252,
       "sourceId": 1796442806
-    },
-    {
-      "monsterId": 224,
-      "pokemon": "Octillery",
-      "region": "Unova",
-      "location": "Route 13",
-      "secondsAgo": 7852,
-      "sourceId": 1796439902
     }
   ],
   "alpha": {
