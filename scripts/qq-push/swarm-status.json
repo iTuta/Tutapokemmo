@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-05T08:10:49.454Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-05T08:15:58.158Z",
+  "swarms": [
+    {
+      "monsterId": 369,
+      "pokemon": "Relicanth",
+      "region": "Hoenn",
+      "location": "Route 126",
+      "sourceId": 1796459893,
+      "despawnTimestamp": 1796459893,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T08:38:13.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 7588,
-      "sourceId": 1796450661
-    },
-    {
-      "monsterId": 254,
-      "pokemon": "Sceptile",
-      "region": "Hoenn",
-      "location": "Route 119",
-      "secondsAgo": 16688,
-      "sourceId": 1796441561
+      "secondsAgo": 7896,
+      "sourceId": 1796450662
     },
     {
       "monsterId": 448,
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
-      "secondsAgo": 1785,
-      "sourceId": 1796456464
+      "secondsAgo": 2093,
+      "sourceId": 1796456465
     },
     {
       "monsterId": 517,
       "pokemon": "Munna",
       "region": "Unova",
       "location": "Dreamyard",
-      "secondsAgo": 10455,
+      "secondsAgo": 10764,
       "sourceId": 1796447794
     }
   ],
