@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-05T17:10:51.931Z",
+  "fetchedAt": "2026-12-05T17:15:51.685Z",
   "swarms": [
+    {
+      "monsterId": 211,
+      "pokemon": "Qwilfish",
+      "region": "Kanto",
+      "location": "Route 20",
+      "sourceId": 1796492289,
+      "despawnTimestamp": 1796492289,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T17:38:09.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 290,
       "pokemon": "Nincada",
@@ -18,36 +29,31 @@
       "region": "Sinnoh",
       "location": "Route 220",
       "sourceId": 1796491354,
-      "despawnTimestamp": 1796491353,
+      "despawnTimestamp": 1796491354,
       "hasValuable": false,
       "timestampUtc": "2026-12-05T17:22:34.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 457,
+      "pokemon": "Lumineon",
+      "region": "Unova",
+      "location": "Route 17",
+      "sourceId": 1796492260,
+      "despawnTimestamp": 1796492259,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T17:37:40.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 359,
-      "pokemon": "Absol",
-      "region": "Kanto",
-      "location": "Canyon Entrance",
-      "secondsAgo": 7944,
-      "sourceId": 1796482707
-    },
-    {
       "monsterId": 255,
       "pokemon": "Torchic",
       "region": "Hoenn",
       "location": "Route 112",
-      "secondsAgo": 2210,
+      "secondsAgo": 2510,
       "sourceId": 1796488441
-    },
-    {
-      "monsterId": 106,
-      "pokemon": "Hitmonlee",
-      "region": "Unova",
-      "location": "Victory Road",
-      "secondsAgo": 8072,
-      "sourceId": 1796482579
     }
   ],
   "alpha": {
