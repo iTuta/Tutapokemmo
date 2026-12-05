@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-05T16:31:02.617Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-05T16:35:52.830Z",
+  "swarms": [
+    {
+      "monsterId": 255,
+      "pokemon": "Torchic",
+      "region": "Hoenn",
+      "location": "Route 112",
+      "sourceId": 1796489941,
+      "despawnTimestamp": 1796489940,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T16:59:01.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Kanto",
       "location": "Canyon Entrance",
-      "secondsAgo": 5555,
+      "secondsAgo": 5845,
       "sourceId": 1796482707
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Feraligatr",
       "region": "Johto",
       "location": "Tohjo Falls",
-      "secondsAgo": 10801,
+      "secondsAgo": 11091,
       "sourceId": 1796477461
-    },
-    {
-      "monsterId": 252,
-      "pokemon": "Treecko",
-      "region": "Hoenn",
-      "location": "Petalburg Woods",
-      "secondsAgo": 18837,
-      "sourceId": 1796469425
     },
     {
       "monsterId": 143,
       "pokemon": "Snorlax",
       "region": "Sinnoh",
       "location": "Victory Road",
-      "secondsAgo": 14878,
+      "secondsAgo": 15168,
       "sourceId": 1796473384
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Hitmonlee",
       "region": "Unova",
       "location": "Victory Road",
-      "secondsAgo": 5683,
+      "secondsAgo": 5973,
       "sourceId": 1796482579
     }
   ],
