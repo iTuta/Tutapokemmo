@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-05T04:05:50.919Z",
+  "fetchedAt": "2026-12-05T04:10:52.174Z",
   "swarms": [
+    {
+      "monsterId": 149,
+      "pokemon": "Dragonite",
+      "region": "Kanto",
+      "location": "Six Island",
+      "sourceId": 1796445324,
+      "despawnTimestamp": 1796445324,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T04:35:24.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 448,
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
       "sourceId": 1796444306,
-      "despawnTimestamp": 1796444305,
+      "despawnTimestamp": 1796444306,
       "hasValuable": false,
       "timestampUtc": "2026-12-05T04:18:26.000Z",
       "publishedBy": ""
@@ -15,36 +26,28 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 198,
-      "pokemon": "Murkrow",
-      "region": "Kanto",
-      "location": "Route 7",
-      "secondsAgo": 4150,
-      "sourceId": 1796439400
-    },
-    {
       "monsterId": 154,
       "pokemon": "Meganium",
       "region": "Johto",
       "location": "Route 48",
-      "secondsAgo": 7367,
-      "sourceId": 1796436183
+      "secondsAgo": 7668,
+      "sourceId": 1796436184
     },
     {
       "monsterId": 254,
       "pokemon": "Sceptile",
       "region": "Hoenn",
       "location": "Route 119",
-      "secondsAgo": 1989,
-      "sourceId": 1796441561
+      "secondsAgo": 2290,
+      "sourceId": 1796441562
     },
     {
       "monsterId": 224,
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 3648,
-      "sourceId": 1796439902
+      "secondsAgo": 3949,
+      "sourceId": 1796439903
     }
   ],
   "alpha": {
