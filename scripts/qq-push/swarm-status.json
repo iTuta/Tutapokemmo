@@ -1,46 +1,53 @@
 {
-  "fetchedAt": "2026-12-05T10:35:58.952Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-05T10:40:53.065Z",
+  "swarms": [
     {
-      "monsterId": 317,
-      "pokemon": "Swalot",
+      "monsterId": 7,
+      "pokemon": "Squirtle",
       "region": "Kanto",
-      "location": "Route 18",
-      "secondsAgo": 2865,
-      "sourceId": 1796464093
+      "location": "Route 24",
+      "sourceId": 1796468693,
+      "despawnTimestamp": 1796468693,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T11:04:53.000Z",
+      "publishedBy": ""
     },
     {
-      "monsterId": 204,
-      "pokemon": "Pineco",
+      "monsterId": 637,
+      "pokemon": "Volcarona",
       "region": "Johto",
-      "location": "Route 36",
-      "secondsAgo": 16826,
-      "sourceId": 1796450132
-    },
+      "location": "Bell Tower",
+      "sourceId": 1796468529,
+      "despawnTimestamp": 1796468529,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T11:02:09.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 369,
       "pokemon": "Relicanth",
       "region": "Hoenn",
       "location": "Route 126",
-      "secondsAgo": 8565,
-      "sourceId": 1796458393
+      "secondsAgo": 8859,
+      "sourceId": 1796458394
     },
     {
       "monsterId": 448,
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
-      "secondsAgo": 10494,
-      "sourceId": 1796456464
+      "secondsAgo": 10788,
+      "sourceId": 1796456465
     },
     {
       "monsterId": 373,
       "pokemon": "Salamence",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 8094,
-      "sourceId": 1796458864
+      "secondsAgo": 8388,
+      "sourceId": 1796458865
     }
   ],
   "alpha": {
