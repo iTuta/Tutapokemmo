@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T17:15:51.685Z",
+  "fetchedAt": "2026-12-05T17:20:54.116Z",
   "swarms": [
     {
       "monsterId": 211,
@@ -7,20 +7,9 @@
       "region": "Kanto",
       "location": "Route 20",
       "sourceId": 1796492289,
-      "despawnTimestamp": 1796492289,
+      "despawnTimestamp": 1796492290,
       "hasValuable": false,
       "timestampUtc": "2026-12-05T17:38:09.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 290,
-      "pokemon": "Nincada",
-      "region": "Johto",
-      "location": "Route 46",
-      "sourceId": 1796491139,
-      "despawnTimestamp": 1796491139,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-05T17:18:59.000Z",
       "publishedBy": ""
     },
     {
@@ -40,7 +29,7 @@
       "region": "Unova",
       "location": "Route 17",
       "sourceId": 1796492260,
-      "despawnTimestamp": 1796492259,
+      "despawnTimestamp": 1796492260,
       "hasValuable": false,
       "timestampUtc": "2026-12-05T17:37:40.000Z",
       "publishedBy": ""
@@ -48,12 +37,20 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 290,
+      "pokemon": "Nincada",
+      "region": "Johto",
+      "location": "Route 46",
+      "secondsAgo": 1613,
+      "sourceId": 1796489641
+    },
+    {
       "monsterId": 255,
       "pokemon": "Torchic",
       "region": "Hoenn",
       "location": "Route 112",
-      "secondsAgo": 2510,
-      "sourceId": 1796488441
+      "secondsAgo": 2812,
+      "sourceId": 1796488442
     }
   ],
   "alpha": {
