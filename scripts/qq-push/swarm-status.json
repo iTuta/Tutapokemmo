@@ -1,36 +1,21 @@
 {
-  "fetchedAt": "2026-12-05T17:36:20.289Z",
-  "swarms": [
+  "fetchedAt": "2026-12-05T17:40:58.138Z",
+  "swarms": [],
+  "lastSeen": [
     {
       "monsterId": 211,
       "pokemon": "Qwilfish",
       "region": "Kanto",
       "location": "Route 20",
-      "sourceId": 1796492289,
-      "despawnTimestamp": 1796492289,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-05T17:38:09.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1668,
+      "sourceId": 1796490790
     },
-    {
-      "monsterId": 457,
-      "pokemon": "Lumineon",
-      "region": "Unova",
-      "location": "Route 17",
-      "sourceId": 1796492260,
-      "despawnTimestamp": 1796492260,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-05T17:37:40.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
     {
       "monsterId": 290,
       "pokemon": "Nincada",
       "region": "Johto",
       "location": "Route 46",
-      "secondsAgo": 2540,
+      "secondsAgo": 2818,
       "sourceId": 1796489640
     },
     {
@@ -38,7 +23,7 @@
       "pokemon": "Torchic",
       "region": "Hoenn",
       "location": "Route 112",
-      "secondsAgo": 3738,
+      "secondsAgo": 4016,
       "sourceId": 1796488442
     },
     {
@@ -46,8 +31,16 @@
       "pokemon": "Prinplup",
       "region": "Sinnoh",
       "location": "Route 220",
-      "secondsAgo": 2325,
+      "secondsAgo": 2603,
       "sourceId": 1796489855
+    },
+    {
+      "monsterId": 457,
+      "pokemon": "Lumineon",
+      "region": "Unova",
+      "location": "Route 17",
+      "secondsAgo": 1697,
+      "sourceId": 1796490761
     }
   ],
   "alpha": {
