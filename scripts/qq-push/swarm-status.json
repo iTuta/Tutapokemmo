@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-05T18:45:49.886Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-05T18:51:11.521Z",
+  "swarms": [
+    {
+      "monsterId": 376,
+      "pokemon": "Metagross",
+      "region": "Unova",
+      "location": "Giant Chasm",
+      "sourceId": 1796497907,
+      "despawnTimestamp": 1796497906,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T19:11:47.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 211,
       "pokemon": "Qwilfish",
       "region": "Kanto",
       "location": "Route 20",
-      "secondsAgo": 5559,
+      "secondsAgo": 5881,
       "sourceId": 1796490790
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Nincada",
       "region": "Johto",
       "location": "Route 46",
-      "secondsAgo": 6709,
+      "secondsAgo": 7031,
       "sourceId": 1796489640
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Torchic",
       "region": "Hoenn",
       "location": "Route 112",
-      "secondsAgo": 7908,
+      "secondsAgo": 8230,
       "sourceId": 1796488441
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Prinplup",
       "region": "Sinnoh",
       "location": "Route 220",
-      "secondsAgo": 6495,
-      "sourceId": 1796489854
-    },
-    {
-      "monsterId": 457,
-      "pokemon": "Lumineon",
-      "region": "Unova",
-      "location": "Route 17",
-      "secondsAgo": 5589,
-      "sourceId": 1796490760
+      "secondsAgo": 6816,
+      "sourceId": 1796489855
     }
   ],
   "alpha": {
