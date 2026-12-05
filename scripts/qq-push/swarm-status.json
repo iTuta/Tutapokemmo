@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-05T23:35:45.570Z",
+  "fetchedAt": "2026-12-05T23:40:47.161Z",
   "swarms": [
-    {
-      "monsterId": 9,
-      "pokemon": "Blastoise",
-      "region": "Kanto",
-      "location": "Cape Brink",
-      "sourceId": 1796513852,
-      "despawnTimestamp": 1796513852,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-05T23:37:32.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 387,
       "pokemon": "Turtwig",
@@ -26,20 +15,28 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 9,
+      "pokemon": "Blastoise",
+      "region": "Kanto",
+      "location": "Cape Brink",
+      "secondsAgo": 1694,
+      "sourceId": 1796512353
+    },
+    {
       "monsterId": 319,
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 3880,
-      "sourceId": 1796509865
+      "secondsAgo": 4181,
+      "sourceId": 1796509866
     },
     {
       "monsterId": 247,
       "pokemon": "Pupitar",
       "region": "Unova",
       "location": "Twist Mountain",
-      "secondsAgo": 7083,
-      "sourceId": 1796506662
+      "secondsAgo": 7384,
+      "sourceId": 1796506663
     }
   ],
   "alpha": {
