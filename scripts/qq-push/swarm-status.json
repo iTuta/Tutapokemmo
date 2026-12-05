@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T06:10:54.208Z",
+  "fetchedAt": "2026-12-05T06:15:56.062Z",
   "swarms": [
     {
       "monsterId": 336,
@@ -22,17 +22,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-05T06:20:32.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 143,
-      "pokemon": "Snorlax",
-      "region": "Sinnoh",
-      "location": "Victory Road",
-      "sourceId": 1796451223,
-      "despawnTimestamp": 1796451222,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-05T06:13:43.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -41,16 +30,24 @@
       "pokemon": "Sceptile",
       "region": "Hoenn",
       "location": "Route 119",
-      "secondsAgo": 9492,
+      "secondsAgo": 9794,
       "sourceId": 1796441562
+    },
+    {
+      "monsterId": 143,
+      "pokemon": "Snorlax",
+      "region": "Sinnoh",
+      "location": "Victory Road",
+      "secondsAgo": 1032,
+      "sourceId": 1796450324
     },
     {
       "monsterId": 517,
       "pokemon": "Munna",
       "region": "Unova",
       "location": "Dreamyard",
-      "secondsAgo": 3260,
-      "sourceId": 1796447794
+      "secondsAgo": 3561,
+      "sourceId": 1796447795
     }
   ],
   "alpha": {
