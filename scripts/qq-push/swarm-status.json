@@ -1,13 +1,35 @@
 {
-  "fetchedAt": "2026-12-05T18:55:51.125Z",
+  "fetchedAt": "2026-12-05T19:01:28.605Z",
   "swarms": [
+    {
+      "monsterId": 161,
+      "pokemon": "Sentret",
+      "region": "Kanto",
+      "location": "Route 1",
+      "sourceId": 1796498731,
+      "despawnTimestamp": 1796498730,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T19:25:31.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 252,
+      "pokemon": "Treecko",
+      "region": "Hoenn",
+      "location": "Petalburg Woods",
+      "sourceId": 1796498608,
+      "despawnTimestamp": 1796498607,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T19:23:28.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
       "sourceId": 1796497907,
-      "despawnTimestamp": 1796497907,
+      "despawnTimestamp": 1796497906,
       "hasValuable": false,
       "timestampUtc": "2026-12-05T19:11:47.000Z",
       "publishedBy": ""
@@ -15,35 +37,19 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 211,
-      "pokemon": "Qwilfish",
-      "region": "Kanto",
-      "location": "Route 20",
-      "secondsAgo": 6161,
-      "sourceId": 1796490790
-    },
-    {
       "monsterId": 290,
       "pokemon": "Nincada",
       "region": "Johto",
       "location": "Route 46",
-      "secondsAgo": 7311,
+      "secondsAgo": 7648,
       "sourceId": 1796489640
-    },
-    {
-      "monsterId": 255,
-      "pokemon": "Torchic",
-      "region": "Hoenn",
-      "location": "Route 112",
-      "secondsAgo": 8509,
-      "sourceId": 1796488442
     },
     {
       "monsterId": 394,
       "pokemon": "Prinplup",
       "region": "Sinnoh",
       "location": "Route 220",
-      "secondsAgo": 7096,
+      "secondsAgo": 7433,
       "sourceId": 1796489855
     }
   ],
