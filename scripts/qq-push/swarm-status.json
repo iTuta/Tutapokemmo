@@ -1,21 +1,36 @@
 {
-  "fetchedAt": "2026-12-05T14:55:45.779Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-05T15:01:14.480Z",
+  "swarms": [
     {
-      "monsterId": 313,
-      "pokemon": "Volbeat",
+      "monsterId": 359,
+      "pokemon": "Absol",
       "region": "Kanto",
-      "location": "Memorial Pillar",
-      "secondsAgo": 4177,
-      "sourceId": 1796478368
+      "location": "Canyon Entrance",
+      "sourceId": 1796483906,
+      "despawnTimestamp": 1796483906,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T15:18:26.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 106,
+      "pokemon": "Hitmonlee",
+      "region": "Unova",
+      "location": "Victory Road",
+      "sourceId": 1796484079,
+      "despawnTimestamp": 1796484078,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T15:21:19.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 160,
       "pokemon": "Feraligatr",
       "region": "Johto",
       "location": "Tohjo Falls",
-      "secondsAgo": 5084,
+      "secondsAgo": 5413,
       "sourceId": 1796477461
     },
     {
@@ -23,16 +38,8 @@
       "pokemon": "Treecko",
       "region": "Hoenn",
       "location": "Petalburg Woods",
-      "secondsAgo": 13120,
+      "secondsAgo": 13449,
       "sourceId": 1796469425
-    },
-    {
-      "monsterId": 369,
-      "pokemon": "Relicanth",
-      "region": "Unova",
-      "location": "Challenger&#x27;s Cave",
-      "secondsAgo": 11776,
-      "sourceId": 1796470769
     }
   ],
   "alpha": {
