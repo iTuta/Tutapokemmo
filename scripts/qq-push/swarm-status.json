@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-05T02:55:56.238Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-05T03:01:10.822Z",
+  "swarms": [
     {
-      "monsterId": 348,
-      "pokemon": "Armaldo",
+      "monsterId": 198,
+      "pokemon": "Murkrow",
       "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "secondsAgo": 2713,
-      "sourceId": 1796436643
-    },
+      "location": "Route 7",
+      "sourceId": 1796440900,
+      "despawnTimestamp": 1796440899,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-05T03:21:40.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 154,
       "pokemon": "Meganium",
       "region": "Johto",
       "location": "Route 48",
-      "secondsAgo": 3172,
-      "sourceId": 1796436184
+      "secondsAgo": 3487,
+      "sourceId": 1796436183
     },
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Hoenn",
       "location": "Artisan Cave",
-      "secondsAgo": 8657,
-      "sourceId": 1796430699
+      "secondsAgo": 8972,
+      "sourceId": 1796430698
     },
     {
       "monsterId": 441,
       "pokemon": "Chatot",
       "region": "Sinnoh",
       "location": "Route 218",
-      "secondsAgo": 11806,
+      "secondsAgo": 12120,
       "sourceId": 1796427550
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Skorupi",
       "region": "Unova",
       "location": "Desert Resort",
-      "secondsAgo": 4937,
+      "secondsAgo": 5251,
       "sourceId": 1796434419
     }
   ],
