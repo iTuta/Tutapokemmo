@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T20:01:20.887Z",
+  "fetchedAt": "2026-12-06T20:05:48.330Z",
   "swarms": [
     {
       "monsterId": 211,
@@ -13,23 +13,12 @@
       "publishedBy": ""
     },
     {
-      "monsterId": 469,
-      "pokemon": "Yanmega",
-      "region": "Johto",
-      "location": "Route 44",
-      "sourceId": 1796587321,
-      "despawnTimestamp": 1796587320,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-06T20:02:01.000Z",
-      "publishedBy": ""
-    },
-    {
       "monsterId": 190,
       "pokemon": "Aipom",
       "region": "Unova",
       "location": "Cold Storage",
       "sourceId": 1796588626,
-      "despawnTimestamp": 1796588625,
+      "despawnTimestamp": 1796588626,
       "hasValuable": false,
       "timestampUtc": "2026-12-06T20:23:46.000Z",
       "publishedBy": ""
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 469,
+      "pokemon": "Yanmega",
+      "region": "Johto",
+      "location": "Route 44",
+      "secondsAgo": 1726,
+      "sourceId": 1796585822
+    },
+    {
       "monsterId": 259,
       "pokemon": "Marshtomp",
       "region": "Hoenn",
       "location": "Route 124",
-      "secondsAgo": 5229,
+      "secondsAgo": 5497,
       "sourceId": 1796582051
     },
     {
@@ -49,8 +46,8 @@
       "pokemon": "Ambipom",
       "region": "Sinnoh",
       "location": "Route 216",
-      "secondsAgo": 3236,
-      "sourceId": 1796584044
+      "secondsAgo": 3503,
+      "sourceId": 1796584045
     }
   ],
   "alpha": {
