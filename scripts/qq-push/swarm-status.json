@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-06T04:45:55.045Z",
+  "fetchedAt": "2026-12-06T04:50:53.849Z",
   "swarms": [
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Johto",
-      "location": "Route 36",
-      "sourceId": 1796532593,
-      "despawnTimestamp": 1796532593,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-06T04:49:53.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
       "sourceId": 1796533262,
-      "despawnTimestamp": 1796533262,
+      "despawnTimestamp": 1796533261,
       "hasValuable": false,
       "timestampUtc": "2026-12-06T05:01:02.000Z",
       "publishedBy": ""
@@ -30,16 +19,24 @@
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 5861,
+      "secondsAgo": 6159,
       "sourceId": 1796526494
+    },
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Johto",
+      "location": "Route 36",
+      "secondsAgo": 1560,
+      "sourceId": 1796531093
     },
     {
       "monsterId": 352,
       "pokemon": "Kecleon",
       "region": "Sinnoh",
       "location": "Route 229",
-      "secondsAgo": 5535,
-      "sourceId": 1796526820
+      "secondsAgo": 5834,
+      "sourceId": 1796526819
     }
   ],
   "alpha": {
