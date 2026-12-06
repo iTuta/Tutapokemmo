@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-06T18:31:08.190Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-06T18:36:26.006Z",
+  "swarms": [
+    {
+      "monsterId": 259,
+      "pokemon": "Marshtomp",
+      "region": "Hoenn",
+      "location": "Route 124",
+      "sourceId": 1796583551,
+      "despawnTimestamp": 1796583550,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-06T18:59:11.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Kanto",
       "location": "Route 2",
-      "secondsAgo": 8167,
+      "secondsAgo": 8484,
       "sourceId": 1796573701
     },
     {
@@ -15,31 +27,23 @@
       "pokemon": "Kangaskhan",
       "region": "Johto",
       "location": "Dark Cave",
-      "secondsAgo": 8123,
-      "sourceId": 1796573745
-    },
-    {
-      "monsterId": 358,
-      "pokemon": "Chimecho",
-      "region": "Hoenn",
-      "location": "Mt. Pyre",
-      "secondsAgo": 11130,
-      "sourceId": 1796570738
+      "secondsAgo": 8441,
+      "sourceId": 1796573744
     },
     {
       "monsterId": 388,
       "pokemon": "Grotle",
       "region": "Sinnoh",
       "location": "Sendoff Spring",
-      "secondsAgo": 10017,
-      "sourceId": 1796571851
+      "secondsAgo": 10335,
+      "sourceId": 1796571850
     },
     {
       "monsterId": 455,
       "pokemon": "Carnivine",
       "region": "Unova",
       "location": "Route 18",
-      "secondsAgo": 3826,
+      "secondsAgo": 4143,
       "sourceId": 1796578042
     }
   ],
