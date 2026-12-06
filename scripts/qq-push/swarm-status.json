@@ -1,29 +1,36 @@
 {
-  "fetchedAt": "2026-12-06T00:16:04.412Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-06T00:20:47.014Z",
+  "swarms": [
     {
-      "monsterId": 9,
-      "pokemon": "Blastoise",
+      "monsterId": 2,
+      "pokemon": "Ivysaur",
       "region": "Kanto",
-      "location": "Cape Brink",
-      "secondsAgo": 3811,
-      "sourceId": 1796512353
+      "location": "Route 5",
+      "sourceId": 1796517801,
+      "despawnTimestamp": 1796517800,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-06T00:43:21.000Z",
+      "publishedBy": ""
     },
     {
-      "monsterId": 319,
-      "pokemon": "Sharpedo",
+      "monsterId": 237,
+      "pokemon": "Hitmontop",
       "region": "Johto",
-      "location": "Route 41",
-      "secondsAgo": 6299,
-      "sourceId": 1796509865
-    },
+      "location": "Mt. Mortar",
+      "sourceId": 1796517883,
+      "despawnTimestamp": 1796517882,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-06T00:44:43.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 425,
       "pokemon": "Drifloon",
       "region": "Hoenn",
       "location": "Route 105",
-      "secondsAgo": 6478,
+      "secondsAgo": 6760,
       "sourceId": 1796509686
     },
     {
@@ -31,15 +38,15 @@
       "pokemon": "Turtwig",
       "region": "Sinnoh",
       "location": "Route 203",
-      "secondsAgo": 3246,
-      "sourceId": 1796512918
+      "secondsAgo": 3529,
+      "sourceId": 1796512917
     },
     {
       "monsterId": 247,
       "pokemon": "Pupitar",
       "region": "Unova",
       "location": "Twist Mountain",
-      "secondsAgo": 9502,
+      "secondsAgo": 9784,
       "sourceId": 1796506662
     }
   ],
