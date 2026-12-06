@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-06T15:20:50.702Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-06T15:25:47.753Z",
+  "swarms": [
+    {
+      "monsterId": 358,
+      "pokemon": "Chimecho",
+      "region": "Hoenn",
+      "location": "Mt. Pyre",
+      "sourceId": 1796571937,
+      "despawnTimestamp": 1796571936,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-06T15:45:37.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 137,
       "pokemon": "Porygon",
       "region": "Kanto",
       "location": "Pokemon Mansion",
-      "secondsAgo": 2629,
+      "secondsAgo": 2926,
       "sourceId": 1796567821
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 6530,
+      "secondsAgo": 6827,
       "sourceId": 1796563920
-    },
-    {
-      "monsterId": 252,
-      "pokemon": "Treecko",
-      "region": "Hoenn",
-      "location": "Petalburg Woods",
-      "secondsAgo": 7023,
-      "sourceId": 1796563427
     },
     {
       "monsterId": 471,
       "pokemon": "Glaceon",
       "region": "Sinnoh",
       "location": "Route 217",
-      "secondsAgo": 3066,
+      "secondsAgo": 3363,
       "sourceId": 1796567384
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Furret",
       "region": "Unova",
       "location": "Abundant Shrine",
-      "secondsAgo": 7723,
+      "secondsAgo": 8020,
       "sourceId": 1796562727
     }
   ],
