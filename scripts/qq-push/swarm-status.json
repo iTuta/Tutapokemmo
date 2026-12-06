@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-06T03:31:04.064Z",
+  "fetchedAt": "2026-12-06T03:35:47.137Z",
   "swarms": [
-    {
-      "monsterId": 336,
-      "pokemon": "Seviper",
-      "region": "Kanto",
-      "location": "Route 15",
-      "sourceId": 1796527873,
-      "despawnTimestamp": 1796527873,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-06T03:31:13.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 441,
       "pokemon": "Chatot",
@@ -24,33 +13,41 @@
       "publishedBy": ""
     },
     {
-      "monsterId": 352,
-      "pokemon": "Kecleon",
-      "region": "Sinnoh",
-      "location": "Route 229",
-      "sourceId": 1796528318,
-      "despawnTimestamp": 1796528319,
+      "monsterId": 457,
+      "pokemon": "Lumineon",
+      "region": "Unova",
+      "location": "Route 17",
+      "sourceId": 1796529380,
+      "despawnTimestamp": 1796529380,
       "hasValuable": false,
-      "timestampUtc": "2026-12-06T03:38:38.000Z",
+      "timestampUtc": "2026-12-06T03:56:20.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
+      "monsterId": 336,
+      "pokemon": "Seviper",
+      "region": "Kanto",
+      "location": "Route 15",
+      "secondsAgo": 1653,
+      "sourceId": 1796526494
+    },
+    {
       "monsterId": 190,
       "pokemon": "Aipom",
       "region": "Johto",
       "location": "Route 29",
-      "secondsAgo": 4806,
+      "secondsAgo": 5089,
       "sourceId": 1796523058
     },
     {
-      "monsterId": 457,
-      "pokemon": "Lumineon",
-      "region": "Unova",
-      "location": "Route 17",
-      "secondsAgo": 8775,
-      "sourceId": 1796519089
+      "monsterId": 352,
+      "pokemon": "Kecleon",
+      "region": "Sinnoh",
+      "location": "Route 229",
+      "secondsAgo": 1328,
+      "sourceId": 1796526819
     }
   ],
   "alpha": {
