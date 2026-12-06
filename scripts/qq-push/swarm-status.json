@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-06T07:20:49.397Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-06T07:25:47.695Z",
+  "swarms": [
+    {
+      "monsterId": 213,
+      "pokemon": "Shuckle",
+      "region": "Hoenn",
+      "location": "Seafloor Cavern",
+      "sourceId": 1796543443,
+      "despawnTimestamp": 1796543443,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-06T07:50:43.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 15155,
+      "secondsAgo": 15453,
       "sourceId": 1796526494
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Pineco",
       "region": "Johto",
       "location": "Route 36",
-      "secondsAgo": 10555,
+      "secondsAgo": 10853,
       "sourceId": 1796531094
-    },
-    {
-      "monsterId": 453,
-      "pokemon": "Croagunk",
-      "region": "Hoenn",
-      "location": "Route 121",
-      "secondsAgo": 10177,
-      "sourceId": 1796531472
     },
     {
       "monsterId": 352,
       "pokemon": "Kecleon",
       "region": "Sinnoh",
       "location": "Route 229",
-      "secondsAgo": 14830,
+      "secondsAgo": 15128,
       "sourceId": 1796526819
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 9886,
-      "sourceId": 1796531763
+      "secondsAgo": 10185,
+      "sourceId": 1796531762
     }
   ],
   "alpha": {
