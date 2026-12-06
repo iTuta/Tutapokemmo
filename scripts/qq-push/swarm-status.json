@@ -1,46 +1,50 @@
 {
-  "fetchedAt": "2026-12-06T03:05:42.229Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-06T03:10:48.835Z",
+  "swarms": [
     {
-      "monsterId": 2,
-      "pokemon": "Ivysaur",
+      "monsterId": 336,
+      "pokemon": "Seviper",
       "region": "Kanto",
-      "location": "Route 5",
-      "secondsAgo": 10040,
-      "sourceId": 1796516302
-    },
+      "location": "Route 15",
+      "sourceId": 1796527873,
+      "despawnTimestamp": 1796527873,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-06T03:31:13.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 190,
       "pokemon": "Aipom",
       "region": "Johto",
       "location": "Route 29",
-      "secondsAgo": 3284,
-      "sourceId": 1796523058
+      "secondsAgo": 3591,
+      "sourceId": 1796523057
     },
     {
       "monsterId": 425,
       "pokemon": "Drifloon",
       "region": "Hoenn",
       "location": "Route 105",
-      "secondsAgo": 16655,
-      "sourceId": 1796509687
+      "secondsAgo": 16962,
+      "sourceId": 1796509686
     },
     {
       "monsterId": 126,
       "pokemon": "Magmar",
       "region": "Sinnoh",
       "location": "Fuego Ironworks",
-      "secondsAgo": 4725,
-      "sourceId": 1796521617
+      "secondsAgo": 5032,
+      "sourceId": 1796521616
     },
     {
       "monsterId": 457,
       "pokemon": "Lumineon",
       "region": "Unova",
       "location": "Route 17",
-      "secondsAgo": 7253,
-      "sourceId": 1796519089
+      "secondsAgo": 7560,
+      "sourceId": 1796519088
     }
   ],
   "alpha": {
