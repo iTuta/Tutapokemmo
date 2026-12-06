@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T14:51:18.351Z",
+  "fetchedAt": "2026-12-06T14:55:57.127Z",
   "swarms": [
     {
       "monsterId": 137,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-06T15:02:01.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Sinnoh",
-      "location": "Route 217",
-      "sourceId": 1796568883,
-      "despawnTimestamp": 1796568883,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-06T14:54:43.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,23 +19,31 @@
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 4758,
-      "sourceId": 1796563920
+      "secondsAgo": 5036,
+      "sourceId": 1796563921
     },
     {
       "monsterId": 252,
       "pokemon": "Treecko",
       "region": "Hoenn",
       "location": "Petalburg Woods",
-      "secondsAgo": 5250,
+      "secondsAgo": 5529,
       "sourceId": 1796563428
+    },
+    {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Sinnoh",
+      "location": "Route 217",
+      "secondsAgo": 1573,
+      "sourceId": 1796567384
     },
     {
       "monsterId": 162,
       "pokemon": "Furret",
       "region": "Unova",
       "location": "Abundant Shrine",
-      "secondsAgo": 5950,
+      "secondsAgo": 6229,
       "sourceId": 1796562728
     }
   ],
