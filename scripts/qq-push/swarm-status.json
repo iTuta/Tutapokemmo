@@ -1,13 +1,36 @@
 {
-  "fetchedAt": "2026-12-06T23:31:02.788Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-06T23:35:52.081Z",
+  "swarms": [
+    {
+      "monsterId": 390,
+      "pokemon": "Chimchar",
+      "region": "Sinnoh",
+      "location": "Route 211",
+      "sourceId": 1796601539,
+      "despawnTimestamp": 1796601539,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-06T23:58:59.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 83,
+      "pokemon": "Farfetch&#x27;d",
+      "region": "Unova",
+      "location": "Route 1",
+      "sourceId": 1796601118,
+      "despawnTimestamp": 1796601118,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-06T23:51:58.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 211,
       "pokemon": "Qwilfish",
       "region": "Kanto",
       "location": "Route 20",
-      "secondsAgo": 12770,
+      "secondsAgo": 13060,
       "sourceId": 1796587092
     },
     {
@@ -15,32 +38,16 @@
       "pokemon": "Chimecho",
       "region": "Johto",
       "location": "Bellchime Trail",
-      "secondsAgo": 9937,
-      "sourceId": 1796589925
+      "secondsAgo": 10226,
+      "sourceId": 1796589926
     },
     {
       "monsterId": 185,
       "pokemon": "Sudowoodo",
       "region": "Hoenn",
       "location": "Battle Frontier",
-      "secondsAgo": 5477,
-      "sourceId": 1796594385
-    },
-    {
-      "monsterId": 328,
-      "pokemon": "Trapinch",
-      "region": "Sinnoh",
-      "location": "Oreburgh Mine",
-      "secondsAgo": 2411,
-      "sourceId": 1796597451
-    },
-    {
-      "monsterId": 190,
-      "pokemon": "Aipom",
-      "region": "Unova",
-      "location": "Cold Storage",
-      "secondsAgo": 12736,
-      "sourceId": 1796587126
+      "secondsAgo": 5766,
+      "sourceId": 1796594386
     }
   ],
   "alpha": {
