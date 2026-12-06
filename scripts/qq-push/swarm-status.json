@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-06T17:25:56.396Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-06T17:31:12.531Z",
+  "swarms": [
+    {
+      "monsterId": 455,
+      "pokemon": "Carnivine",
+      "region": "Unova",
+      "location": "Route 18",
+      "sourceId": 1796579542,
+      "despawnTimestamp": 1796579541,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-06T17:52:22.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 115,
       "pokemon": "Kangaskhan",
       "region": "Johto",
       "location": "Dark Cave",
-      "secondsAgo": 4212,
+      "secondsAgo": 4528,
       "sourceId": 1796573744
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Chimecho",
       "region": "Hoenn",
       "location": "Mt. Pyre",
-      "secondsAgo": 7218,
+      "secondsAgo": 7534,
       "sourceId": 1796570738
     },
     {
@@ -23,16 +35,8 @@
       "pokemon": "Grotle",
       "region": "Sinnoh",
       "location": "Sendoff Spring",
-      "secondsAgo": 6105,
+      "secondsAgo": 6421,
       "sourceId": 1796571851
-    },
-    {
-      "monsterId": 148,
-      "pokemon": "Dragonair",
-      "region": "Unova",
-      "location": "Dragonspiral Tower",
-      "secondsAgo": 4257,
-      "sourceId": 1796573699
     }
   ],
   "alpha": {
