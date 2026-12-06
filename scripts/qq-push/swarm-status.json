@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-06T12:45:53.381Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-06T12:50:44.604Z",
+  "swarms": [
     {
-      "monsterId": 453,
-      "pokemon": "Croagunk",
+      "monsterId": 141,
+      "pokemon": "Kabutops",
       "region": "Kanto",
-      "location": "Route 6",
-      "secondsAgo": 4971,
-      "sourceId": 1796556182
-    },
+      "location": "Dilford Chamber",
+      "sourceId": 1796562809,
+      "despawnTimestamp": 1796562809,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-06T13:13:29.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 227,
       "pokemon": "Skarmory",
       "region": "Johto",
       "location": "Route 26",
-      "secondsAgo": 6794,
-      "sourceId": 1796554359
+      "secondsAgo": 7086,
+      "sourceId": 1796554358
     },
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 19209,
+      "secondsAgo": 19500,
       "sourceId": 1796541944
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Glaceon",
       "region": "Sinnoh",
       "location": "Route 217",
-      "secondsAgo": 5883,
+      "secondsAgo": 6174,
       "sourceId": 1796555270
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Relicanth",
       "region": "Unova",
       "location": "Challenger&#x27;s Cave",
-      "secondsAgo": 6414,
-      "sourceId": 1796554739
+      "secondsAgo": 6706,
+      "sourceId": 1796554738
     }
   ],
   "alpha": {
