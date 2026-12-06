@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-06T07:50:48.720Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-06T07:56:09.539Z",
+  "swarms": [
+    {
+      "monsterId": 237,
+      "pokemon": "Hitmontop",
+      "region": "Johto",
+      "location": "Mt. Mortar",
+      "sourceId": 1796544955,
+      "despawnTimestamp": 1796544954,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-06T08:15:55.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 16954,
+      "secondsAgo": 17275,
       "sourceId": 1796526494
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Johto",
-      "location": "Route 36",
-      "secondsAgo": 12355,
-      "sourceId": 1796531093
     },
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 1504,
+      "secondsAgo": 1825,
       "sourceId": 1796541944
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Kecleon",
       "region": "Sinnoh",
       "location": "Route 229",
-      "secondsAgo": 16629,
+      "secondsAgo": 16950,
       "sourceId": 1796526819
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 11686,
+      "secondsAgo": 12007,
       "sourceId": 1796531762
     }
   ],
