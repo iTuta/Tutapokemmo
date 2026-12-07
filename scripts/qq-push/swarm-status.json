@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-07T04:55:45.749Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-07T05:01:18.600Z",
+  "swarms": [
+    {
+      "monsterId": 349,
+      "pokemon": "Feebas",
+      "region": "Johto",
+      "location": "Lake of Rage",
+      "sourceId": 1796621155,
+      "despawnTimestamp": 1796621154,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T05:25:55.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 211,
       "pokemon": "Qwilfish",
       "region": "Kanto",
       "location": "Route 20",
-      "secondsAgo": 32253,
+      "secondsAgo": 32586,
       "sourceId": 1796587092
-    },
-    {
-      "monsterId": 128,
-      "pokemon": "Tauros",
-      "region": "Johto",
-      "location": "Route 38",
-      "secondsAgo": 2152,
-      "sourceId": 1796617193
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 15112,
+      "secondsAgo": 15445,
       "sourceId": 1796604233
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "Route 207",
-      "secondsAgo": 11737,
+      "secondsAgo": 12070,
       "sourceId": 1796607608
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Heracross",
       "region": "Unova",
       "location": "Route 10",
-      "secondsAgo": 6567,
+      "secondsAgo": 6900,
       "sourceId": 1796612778
     }
   ],
