@@ -1,21 +1,47 @@
 {
-  "fetchedAt": "2026-12-07T05:30:59.083Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-07T05:36:25.536Z",
+  "swarms": [
     {
-      "monsterId": 211,
-      "pokemon": "Qwilfish",
+      "monsterId": 1,
+      "pokemon": "Bulbasaur",
       "region": "Kanto",
-      "location": "Route 20",
-      "secondsAgo": 34367,
-      "sourceId": 1796587092
+      "location": "Viridian Forest",
+      "sourceId": 1796623197,
+      "despawnTimestamp": 1796623197,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T05:59:57.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 388,
+      "pokemon": "Grotle",
+      "region": "Sinnoh",
+      "location": "Sendoff Spring",
+      "sourceId": 1796623000,
+      "despawnTimestamp": 1796622999,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T05:56:40.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 311,
+      "pokemon": "Plusle",
+      "region": "Unova",
+      "location": "Route 5",
+      "sourceId": 1796623263,
+      "despawnTimestamp": 1796623262,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T06:01:03.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 349,
       "pokemon": "Feebas",
       "region": "Johto",
       "location": "Lake of Rage",
-      "secondsAgo": 1803,
+      "secondsAgo": 2129,
       "sourceId": 1796619656
     },
     {
@@ -23,24 +49,8 @@
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 17225,
-      "sourceId": 1796604234
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Sinnoh",
-      "location": "Route 207",
-      "secondsAgo": 13850,
-      "sourceId": 1796607609
-    },
-    {
-      "monsterId": 214,
-      "pokemon": "Heracross",
-      "region": "Unova",
-      "location": "Route 10",
-      "secondsAgo": 8680,
-      "sourceId": 1796612779
+      "secondsAgo": 17552,
+      "sourceId": 1796604233
     }
   ],
   "alpha": {
