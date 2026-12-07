@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-07T01:35:50.857Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-07T01:40:52.725Z",
+  "swarms": [
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Sinnoh",
+      "location": "Route 207",
+      "sourceId": 1796609108,
+      "despawnTimestamp": 1796609107,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T02:05:08.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 211,
       "pokemon": "Qwilfish",
       "region": "Kanto",
       "location": "Route 20",
-      "secondsAgo": 20258,
+      "secondsAgo": 20560,
       "sourceId": 1796587092
     },
     {
@@ -15,31 +27,23 @@
       "pokemon": "Togetic",
       "region": "Johto",
       "location": "Route 27",
-      "secondsAgo": 4531,
-      "sourceId": 1796602819
+      "secondsAgo": 4832,
+      "sourceId": 1796602820
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 3117,
+      "secondsAgo": 3419,
       "sourceId": 1796604233
-    },
-    {
-      "monsterId": 390,
-      "pokemon": "Chimchar",
-      "region": "Sinnoh",
-      "location": "Route 211",
-      "secondsAgo": 7311,
-      "sourceId": 1796600039
     },
     {
       "monsterId": 83,
       "pokemon": "Farfetch&#x27;d",
       "region": "Unova",
       "location": "Route 1",
-      "secondsAgo": 7372,
+      "secondsAgo": 7674,
       "sourceId": 1796599978
     }
   ],
