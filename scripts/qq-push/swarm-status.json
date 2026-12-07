@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-07T23:26:02.420Z",
+  "fetchedAt": "2026-12-07T23:31:21.042Z",
   "swarms": [
-    {
-      "monsterId": 143,
-      "pokemon": "Snorlax",
-      "region": "Kanto",
-      "location": "Cerulean Cave",
-      "sourceId": 1796686180,
-      "despawnTimestamp": 1796686179,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-07T23:29:40.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 157,
       "pokemon": "Typhlosion",
       "region": "Johto",
       "location": "Route 45",
       "sourceId": 1796686531,
-      "despawnTimestamp": 1796686530,
+      "despawnTimestamp": 1796686531,
       "hasValuable": false,
       "timestampUtc": "2026-12-07T23:35:31.000Z",
       "publishedBy": ""
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 143,
+      "pokemon": "Snorlax",
+      "region": "Kanto",
+      "location": "Cerulean Cave",
+      "secondsAgo": 1600,
+      "sourceId": 1796684681
+    },
+    {
       "monsterId": 415,
       "pokemon": "Combee",
       "region": "Hoenn",
       "location": "Route 117",
-      "secondsAgo": 5530,
+      "secondsAgo": 5849,
       "sourceId": 1796680432
     },
     {
@@ -49,7 +46,7 @@
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
-      "secondsAgo": 8391,
+      "secondsAgo": 8710,
       "sourceId": 1796677571
     }
   ],
