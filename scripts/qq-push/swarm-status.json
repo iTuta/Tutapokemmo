@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-07T13:46:12.134Z",
+  "fetchedAt": "2026-12-07T13:50:52.628Z",
   "swarms": [
+    {
+      "monsterId": 346,
+      "pokemon": "Cradily",
+      "region": "Kanto",
+      "location": "Tanoby Ruins",
+      "sourceId": 1796652716,
+      "despawnTimestamp": 1796652715,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T14:11:56.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 258,
       "pokemon": "Mudkip",
       "region": "Hoenn",
       "location": "Route 104",
       "sourceId": 1796651567,
-      "despawnTimestamp": 1796651567,
+      "despawnTimestamp": 1796651566,
       "hasValuable": false,
       "timestampUtc": "2026-12-07T13:52:47.000Z",
       "publishedBy": ""
@@ -15,19 +26,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 198,
-      "pokemon": "Murkrow",
-      "region": "Kanto",
-      "location": "Route 7",
-      "secondsAgo": 5478,
-      "sourceId": 1796645694
-    },
-    {
       "monsterId": 441,
       "pokemon": "Chatot",
       "region": "Sinnoh",
       "location": "Route 218",
-      "secondsAgo": 5497,
+      "secondsAgo": 5777,
       "sourceId": 1796645675
     },
     {
@@ -35,8 +38,8 @@
       "pokemon": "Munna",
       "region": "Unova",
       "location": "Dreamyard",
-      "secondsAgo": 3674,
-      "sourceId": 1796647498
+      "secondsAgo": 3955,
+      "sourceId": 1796647497
     }
   ],
   "alpha": {
