@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-07T06:20:57.202Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-07T06:25:47.298Z",
+  "swarms": [
+    {
+      "monsterId": 359,
+      "pokemon": "Absol",
+      "region": "Johto",
+      "location": "Route 28",
+      "sourceId": 1796626164,
+      "despawnTimestamp": 1796626163,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T06:49:24.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 1,
       "pokemon": "Bulbasaur",
       "region": "Kanto",
       "location": "Viridian Forest",
-      "secondsAgo": 2759,
+      "secondsAgo": 3049,
       "sourceId": 1796621698
-    },
-    {
-      "monsterId": 349,
-      "pokemon": "Feebas",
-      "region": "Johto",
-      "location": "Lake of Rage",
-      "secondsAgo": 4801,
-      "sourceId": 1796619656
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 20224,
+      "secondsAgo": 20514,
       "sourceId": 1796604233
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Grotle",
       "region": "Sinnoh",
       "location": "Sendoff Spring",
-      "secondsAgo": 2956,
+      "secondsAgo": 3246,
       "sourceId": 1796621501
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 2694,
+      "secondsAgo": 2984,
       "sourceId": 1796621763
     }
   ],
