@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-07T13:26:25.822Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-07T13:31:01.944Z",
+  "swarms": [
+    {
+      "monsterId": 258,
+      "pokemon": "Mudkip",
+      "region": "Hoenn",
+      "location": "Route 104",
+      "sourceId": 1796651567,
+      "despawnTimestamp": 1796651566,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T13:52:47.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
       "region": "Kanto",
       "location": "Route 7",
-      "secondsAgo": 4291,
+      "secondsAgo": 4567,
       "sourceId": 1796645694
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Hoenn",
-      "location": "Route 103",
-      "secondsAgo": 20390,
-      "sourceId": 1796629595
     },
     {
       "monsterId": 441,
       "pokemon": "Chatot",
       "region": "Sinnoh",
       "location": "Route 218",
-      "secondsAgo": 4310,
+      "secondsAgo": 4586,
       "sourceId": 1796645675
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Munna",
       "region": "Unova",
       "location": "Dreamyard",
-      "secondsAgo": 2488,
+      "secondsAgo": 2764,
       "sourceId": 1796647497
     }
   ],
