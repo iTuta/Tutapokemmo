@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-07T16:26:24.590Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-07T16:34:16.195Z",
+  "swarms": [
+    {
+      "monsterId": 237,
+      "pokemon": "Hitmontop",
+      "region": "Johto",
+      "location": "Mt. Mortar",
+      "sourceId": 1796662699,
+      "despawnTimestamp": 1796662699,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T16:58:19.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 346,
       "pokemon": "Cradily",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 9568,
-      "sourceId": 1796651216
-    },
-    {
-      "monsterId": 375,
-      "pokemon": "Metang",
-      "region": "Johto",
-      "location": "Ice Path",
-      "secondsAgo": 16121,
-      "sourceId": 1796644663
+      "secondsAgo": 10039,
+      "sourceId": 1796651217
     },
     {
       "monsterId": 256,
       "pokemon": "Combusken",
       "region": "Hoenn",
       "location": "Route 114",
-      "secondsAgo": 2923,
+      "secondsAgo": 3395,
       "sourceId": 1796657861
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Castform",
       "region": "Sinnoh",
       "location": "Route 210",
-      "secondsAgo": 3108,
+      "secondsAgo": 3580,
       "sourceId": 1796657676
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Porygon2",
       "region": "Unova",
       "location": "P2 Laboratory",
-      "secondsAgo": 2694,
+      "secondsAgo": 3166,
       "sourceId": 1796658090
     }
   ],
