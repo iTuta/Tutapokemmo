@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-07T21:51:00.398Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-07T21:55:45.152Z",
+  "swarms": [
+    {
+      "monsterId": 415,
+      "pokemon": "Combee",
+      "region": "Hoenn",
+      "location": "Route 117",
+      "sourceId": 1796681631,
+      "despawnTimestamp": 1796681631,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T22:13:51.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 3,
       "pokemon": "Venusaur",
       "region": "Kanto",
       "location": "Berry Forest",
-      "secondsAgo": 2814,
+      "secondsAgo": 3099,
       "sourceId": 1796677446
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Shelgon",
       "region": "Johto",
       "location": "Dragon&#x27;s Den",
-      "secondsAgo": 8188,
+      "secondsAgo": 8473,
       "sourceId": 1796672072
-    },
-    {
-      "monsterId": 316,
-      "pokemon": "Gulpin",
-      "region": "Hoenn",
-      "location": "Route 110",
-      "secondsAgo": 6655,
-      "sourceId": 1796673605
     },
     {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Sinnoh",
       "location": "Mt. Coronet",
-      "secondsAgo": 2662,
+      "secondsAgo": 2947,
       "sourceId": 1796677598
     }
   ],
