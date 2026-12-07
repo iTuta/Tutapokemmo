@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-07T08:05:58.427Z",
+  "fetchedAt": "2026-12-07T08:10:50.814Z",
   "swarms": [
+    {
+      "monsterId": 83,
+      "pokemon": "Farfetch&#x27;d",
+      "region": "Kanto",
+      "location": "Route 13",
+      "sourceId": 1796632474,
+      "despawnTimestamp": 1796632473,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T08:34:34.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
@@ -11,42 +22,31 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-07T08:11:35.000Z",
       "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
+      "monsterId": 359,
+      "pokemon": "Absol",
+      "region": "Johto",
+      "location": "Route 28",
+      "secondsAgo": 6386,
+      "sourceId": 1796624664
     },
     {
       "monsterId": 448,
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
-      "sourceId": 1796630859,
-      "despawnTimestamp": 1796630859,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-07T08:07:39.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 1,
-      "pokemon": "Bulbasaur",
-      "region": "Kanto",
-      "location": "Viridian Forest",
-      "secondsAgo": 9060,
-      "sourceId": 1796621698
-    },
-    {
-      "monsterId": 359,
-      "pokemon": "Absol",
-      "region": "Johto",
-      "location": "Route 28",
-      "secondsAgo": 6094,
-      "sourceId": 1796624664
+      "secondsAgo": 1690,
+      "sourceId": 1796629360
     },
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 8995,
+      "secondsAgo": 9287,
       "sourceId": 1796621763
     }
   ],
