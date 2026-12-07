@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-07T23:01:13.482Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-07T23:06:07.171Z",
+  "swarms": [
     {
-      "monsterId": 3,
-      "pokemon": "Venusaur",
+      "monsterId": 143,
+      "pokemon": "Snorlax",
       "region": "Kanto",
-      "location": "Berry Forest",
-      "secondsAgo": 7027,
-      "sourceId": 1796677446
-    },
+      "location": "Cerulean Cave",
+      "sourceId": 1796686180,
+      "despawnTimestamp": 1796686180,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T23:29:40.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 372,
       "pokemon": "Shelgon",
       "region": "Johto",
       "location": "Dragon&#x27;s Den",
-      "secondsAgo": 12401,
+      "secondsAgo": 12695,
       "sourceId": 1796672072
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Combee",
       "region": "Hoenn",
       "location": "Route 117",
-      "secondsAgo": 4041,
+      "secondsAgo": 4335,
       "sourceId": 1796680432
     },
     {
@@ -31,15 +35,15 @@
       "pokemon": "Absol",
       "region": "Sinnoh",
       "location": "Mt. Coronet",
-      "secondsAgo": 6875,
-      "sourceId": 1796677598
+      "secondsAgo": 7168,
+      "sourceId": 1796677599
     },
     {
       "monsterId": 420,
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
-      "secondsAgo": 6902,
+      "secondsAgo": 7196,
       "sourceId": 1796677571
     }
   ],
