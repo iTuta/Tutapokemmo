@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-07T15:31:38.926Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-07T15:35:48.595Z",
+  "swarms": [
+    {
+      "monsterId": 351,
+      "pokemon": "Castform",
+      "region": "Sinnoh",
+      "location": "Route 210",
+      "sourceId": 1796659175,
+      "despawnTimestamp": 1796659175,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T15:59:35.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 346,
       "pokemon": "Cradily",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 6282,
+      "secondsAgo": 6532,
       "sourceId": 1796651216
     },
     {
@@ -15,31 +27,23 @@
       "pokemon": "Metang",
       "region": "Johto",
       "location": "Ice Path",
-      "secondsAgo": 12836,
-      "sourceId": 1796644662
+      "secondsAgo": 13085,
+      "sourceId": 1796644663
     },
     {
       "monsterId": 149,
       "pokemon": "Dragonite",
       "region": "Hoenn",
       "location": "Route 131",
-      "secondsAgo": 3196,
+      "secondsAgo": 3446,
       "sourceId": 1796654302
-    },
-    {
-      "monsterId": 441,
-      "pokemon": "Chatot",
-      "region": "Sinnoh",
-      "location": "Route 218",
-      "secondsAgo": 11823,
-      "sourceId": 1796645675
     },
     {
       "monsterId": 517,
       "pokemon": "Munna",
       "region": "Unova",
       "location": "Dreamyard",
-      "secondsAgo": 10001,
+      "secondsAgo": 10251,
       "sourceId": 1796647497
     }
   ],
