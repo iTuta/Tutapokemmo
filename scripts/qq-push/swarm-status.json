@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T23:06:07.171Z",
+  "fetchedAt": "2026-12-07T23:10:47.840Z",
   "swarms": [
     {
       "monsterId": 143,
@@ -7,27 +7,30 @@
       "region": "Kanto",
       "location": "Cerulean Cave",
       "sourceId": 1796686180,
-      "despawnTimestamp": 1796686180,
+      "despawnTimestamp": 1796686179,
       "hasValuable": false,
       "timestampUtc": "2026-12-07T23:29:40.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 157,
+      "pokemon": "Typhlosion",
+      "region": "Johto",
+      "location": "Route 45",
+      "sourceId": 1796686531,
+      "despawnTimestamp": 1796686530,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T23:35:31.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 372,
-      "pokemon": "Shelgon",
-      "region": "Johto",
-      "location": "Dragon&#x27;s Den",
-      "secondsAgo": 12695,
-      "sourceId": 1796672072
-    },
-    {
       "monsterId": 415,
       "pokemon": "Combee",
       "region": "Hoenn",
       "location": "Route 117",
-      "secondsAgo": 4335,
+      "secondsAgo": 4615,
       "sourceId": 1796680432
     },
     {
@@ -35,15 +38,15 @@
       "pokemon": "Absol",
       "region": "Sinnoh",
       "location": "Mt. Coronet",
-      "secondsAgo": 7168,
-      "sourceId": 1796677599
+      "secondsAgo": 7449,
+      "sourceId": 1796677598
     },
     {
       "monsterId": 420,
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
-      "secondsAgo": 7196,
+      "secondsAgo": 7476,
       "sourceId": 1796677571
     }
   ],
