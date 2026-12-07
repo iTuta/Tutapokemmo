@@ -1,47 +1,21 @@
 {
-  "fetchedAt": "2026-12-07T05:56:16.458Z",
-  "swarms": [
+  "fetchedAt": "2026-12-07T06:01:03.427Z",
+  "swarms": [],
+  "lastSeen": [
     {
       "monsterId": 1,
       "pokemon": "Bulbasaur",
       "region": "Kanto",
       "location": "Viridian Forest",
-      "sourceId": 1796623197,
-      "despawnTimestamp": 1796623197,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-07T05:59:57.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1565,
+      "sourceId": 1796621698
     },
-    {
-      "monsterId": 388,
-      "pokemon": "Grotle",
-      "region": "Sinnoh",
-      "location": "Sendoff Spring",
-      "sourceId": 1796623000,
-      "despawnTimestamp": 1796622999,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-07T05:56:40.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 311,
-      "pokemon": "Plusle",
-      "region": "Unova",
-      "location": "Route 5",
-      "sourceId": 1796623263,
-      "despawnTimestamp": 1796623262,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-07T06:01:03.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
     {
       "monsterId": 349,
       "pokemon": "Feebas",
       "region": "Johto",
       "location": "Lake of Rage",
-      "secondsAgo": 3320,
+      "secondsAgo": 3607,
       "sourceId": 1796619656
     },
     {
@@ -49,8 +23,24 @@
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 18743,
+      "secondsAgo": 19030,
       "sourceId": 1796604233
+    },
+    {
+      "monsterId": 388,
+      "pokemon": "Grotle",
+      "region": "Sinnoh",
+      "location": "Sendoff Spring",
+      "secondsAgo": 1763,
+      "sourceId": 1796621500
+    },
+    {
+      "monsterId": 311,
+      "pokemon": "Plusle",
+      "region": "Unova",
+      "location": "Route 5",
+      "secondsAgo": 1500,
+      "sourceId": 1796621763
     }
   ],
   "alpha": {
