@@ -1,45 +1,55 @@
 {
-  "fetchedAt": "2026-12-07T19:10:56.396Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-07T19:35:08.745Z",
+  "swarms": [
     {
-      "monsterId": 211,
-      "pokemon": "Qwilfish",
+      "monsterId": 128,
+      "pokemon": "Tauros",
       "region": "Kanto",
-      "location": "Route 20",
-      "secondsAgo": 7637,
-      "sourceId": 1796663019
+      "location": "Route 17",
+      "sourceId": 1796672531,
+      "despawnTimestamp": 1796672530,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T19:42:11.000Z",
+      "publishedBy": ""
     },
     {
-      "monsterId": 237,
-      "pokemon": "Hitmontop",
+      "monsterId": 372,
+      "pokemon": "Shelgon",
       "region": "Johto",
-      "location": "Mt. Mortar",
-      "secondsAgo": 9457,
-      "sourceId": 1796661199
+      "location": "Dragon&#x27;s Den",
+      "sourceId": 1796673571,
+      "despawnTimestamp": 1796673570,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T19:59:31.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 351,
+      "pokemon": "Castform",
+      "region": "Sinnoh",
+      "location": "Route 210",
+      "sourceId": 1796672517,
+      "despawnTimestamp": 1796672517,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T19:41:57.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 258,
       "pokemon": "Mudkip",
       "region": "Hoenn",
       "location": "Route 104",
-      "secondsAgo": 7375,
+      "secondsAgo": 8827,
       "sourceId": 1796663281
-    },
-    {
-      "monsterId": 162,
-      "pokemon": "Furret",
-      "region": "Sinnoh",
-      "location": "Route 208",
-      "secondsAgo": 8739,
-      "sourceId": 1796661917
     },
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 6966,
+      "secondsAgo": 8418,
       "sourceId": 1796663690
     }
   ],
