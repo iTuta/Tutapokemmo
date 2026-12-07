@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T12:21:08.450Z",
+  "fetchedAt": "2026-12-07T12:25:48.989Z",
   "swarms": [
     {
       "monsterId": 198,
@@ -7,20 +7,9 @@
       "region": "Kanto",
       "location": "Route 7",
       "sourceId": 1796647193,
-      "despawnTimestamp": 1796647193,
+      "despawnTimestamp": 1796647192,
       "hasValuable": false,
       "timestampUtc": "2026-12-07T12:39:53.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 375,
-      "pokemon": "Metang",
-      "region": "Johto",
-      "location": "Ice Path",
-      "sourceId": 1796646162,
-      "despawnTimestamp": 1796646162,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-07T12:22:42.000Z",
       "publishedBy": ""
     },
     {
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 375,
+      "pokemon": "Metang",
+      "region": "Johto",
+      "location": "Ice Path",
+      "secondsAgo": 1686,
+      "sourceId": 1796644662
+    },
+    {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Hoenn",
       "location": "Route 103",
-      "secondsAgo": 16473,
+      "secondsAgo": 16753,
       "sourceId": 1796629595
     },
     {
@@ -49,8 +46,8 @@
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
-      "secondsAgo": 11414,
-      "sourceId": 1796634654
+      "secondsAgo": 11695,
+      "sourceId": 1796634653
     }
   ],
   "alpha": {
