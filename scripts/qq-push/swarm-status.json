@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-07T11:55:54.318Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-07T12:01:12.061Z",
+  "swarms": [
+    {
+      "monsterId": 375,
+      "pokemon": "Metang",
+      "region": "Johto",
+      "location": "Ice Path",
+      "sourceId": 1796646162,
+      "despawnTimestamp": 1796646162,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-07T12:22:42.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 83,
       "pokemon": "Farfetch&#x27;d",
       "region": "Kanto",
       "location": "Route 13",
-      "secondsAgo": 13579,
+      "secondsAgo": 13897,
       "sourceId": 1796630975
-    },
-    {
-      "monsterId": 300,
-      "pokemon": "Skitty",
-      "region": "Johto",
-      "location": "Route 35",
-      "secondsAgo": 9595,
-      "sourceId": 1796634959
     },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Hoenn",
       "location": "Route 103",
-      "secondsAgo": 14958,
+      "secondsAgo": 15276,
       "sourceId": 1796629596
     },
     {
@@ -31,15 +35,15 @@
       "pokemon": "Skitty",
       "region": "Sinnoh",
       "location": "Route 204",
-      "secondsAgo": 9572,
-      "sourceId": 1796634982
+      "secondsAgo": 9889,
+      "sourceId": 1796634983
     },
     {
       "monsterId": 420,
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
-      "secondsAgo": 9900,
+      "secondsAgo": 10218,
       "sourceId": 1796634654
     }
   ],
