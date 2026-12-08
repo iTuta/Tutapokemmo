@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-08T21:51:00.221Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-08T21:55:54.718Z",
+  "swarms": [
     {
-      "monsterId": 139,
-      "pokemon": "Omastar",
+      "monsterId": 5,
+      "pokemon": "Charmeleon",
       "region": "Kanto",
-      "location": "Liptoo Chamber",
-      "secondsAgo": 3811,
-      "sourceId": 1796762849
-    },
+      "location": "Rock Tunnel",
+      "sourceId": 1796768169,
+      "despawnTimestamp": 1796768169,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T22:16:09.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 227,
       "pokemon": "Skarmory",
       "region": "Johto",
       "location": "Route 26",
-      "secondsAgo": 9382,
+      "secondsAgo": 9676,
       "sourceId": 1796757278
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Feebas",
       "region": "Hoenn",
       "location": "Route 130",
-      "secondsAgo": 6627,
+      "secondsAgo": 6921,
       "sourceId": 1796760033
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Trapinch",
       "region": "Sinnoh",
       "location": "Oreburgh Mine",
-      "secondsAgo": 14471,
+      "secondsAgo": 14765,
       "sourceId": 1796752189
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Slakoth",
       "region": "Unova",
       "location": "Route 2",
-      "secondsAgo": 7396,
+      "secondsAgo": 7690,
       "sourceId": 1796759264
     }
   ],
