@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-08T13:10:52.783Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-08T13:16:04.892Z",
+  "swarms": [
+    {
+      "monsterId": 256,
+      "pokemon": "Combusken",
+      "region": "Hoenn",
+      "location": "Route 114",
+      "sourceId": 1796737183,
+      "despawnTimestamp": 1796737182,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T13:39:43.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 350,
       "pokemon": "Milotic",
       "region": "Kanto",
       "location": "Resort Gorgeous",
-      "secondsAgo": 2058,
+      "secondsAgo": 2370,
       "sourceId": 1796733394
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Snorlax",
       "region": "Johto",
       "location": "Victory Road",
-      "secondsAgo": 2076,
+      "secondsAgo": 2388,
       "sourceId": 1796733376
-    },
-    {
-      "monsterId": 351,
-      "pokemon": "Castform",
-      "region": "Hoenn",
-      "location": "Aqua Hideout",
-      "secondsAgo": 23294,
-      "sourceId": 1796712158
     },
     {
       "monsterId": 122,
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 6506,
+      "secondsAgo": 6818,
       "sourceId": 1796728946
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Kangaskhan",
       "region": "Unova",
       "location": "Wellspring Cave",
-      "secondsAgo": 9705,
+      "secondsAgo": 10017,
       "sourceId": 1796725747
     }
   ],
