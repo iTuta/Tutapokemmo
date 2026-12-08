@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-08T19:10:55.589Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-08T19:16:37.953Z",
+  "swarms": [
+    {
+      "monsterId": 227,
+      "pokemon": "Skarmory",
+      "region": "Johto",
+      "location": "Route 26",
+      "sourceId": 1796758777,
+      "despawnTimestamp": 1796758777,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T19:39:37.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 7,
       "pokemon": "Squirtle",
       "region": "Kanto",
       "location": "Route 24",
-      "secondsAgo": 4943,
+      "secondsAgo": 5285,
       "sourceId": 1796752112
-    },
-    {
-      "monsterId": 290,
-      "pokemon": "Nincada",
-      "region": "Johto",
-      "location": "Route 46",
-      "secondsAgo": 7241,
-      "sourceId": 1796749814
     },
     {
       "monsterId": 330,
       "pokemon": "Flygon",
       "region": "Hoenn",
       "location": "Desert Underpass",
-      "secondsAgo": 17855,
+      "secondsAgo": 18197,
       "sourceId": 1796739200
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Trapinch",
       "region": "Sinnoh",
       "location": "Oreburgh Mine",
-      "secondsAgo": 4866,
+      "secondsAgo": 5208,
       "sourceId": 1796752189
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 8666,
-      "sourceId": 1796748389
+      "secondsAgo": 9009,
+      "sourceId": 1796748388
     }
   ],
   "alpha": {
