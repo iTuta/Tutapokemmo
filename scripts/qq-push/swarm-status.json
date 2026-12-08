@@ -1,21 +1,36 @@
 {
-  "fetchedAt": "2026-12-08T17:46:13.420Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-08T17:51:06.233Z",
+  "swarms": [
     {
-      "monsterId": 479,
-      "pokemon": "Rotom",
+      "monsterId": 7,
+      "pokemon": "Squirtle",
       "region": "Kanto",
-      "location": "Power Plant",
-      "secondsAgo": 7499,
-      "sourceId": 1796744474
+      "location": "Route 24",
+      "sourceId": 1796753611,
+      "despawnTimestamp": 1796753611,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T18:13:31.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 328,
+      "pokemon": "Trapinch",
+      "region": "Sinnoh",
+      "location": "Oreburgh Mine",
+      "sourceId": 1796753688,
+      "despawnTimestamp": 1796753688,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T18:14:48.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 290,
       "pokemon": "Nincada",
       "region": "Johto",
       "location": "Route 46",
-      "secondsAgo": 2158,
+      "secondsAgo": 2451,
       "sourceId": 1796749815
     },
     {
@@ -23,23 +38,15 @@
       "pokemon": "Flygon",
       "region": "Hoenn",
       "location": "Desert Underpass",
-      "secondsAgo": 12773,
+      "secondsAgo": 13066,
       "sourceId": 1796739200
-    },
-    {
-      "monsterId": 285,
-      "pokemon": "Shroomish",
-      "region": "Sinnoh",
-      "location": "Route 201",
-      "secondsAgo": 4575,
-      "sourceId": 1796747398
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 3584,
+      "secondsAgo": 3877,
       "sourceId": 1796748389
     }
   ],
