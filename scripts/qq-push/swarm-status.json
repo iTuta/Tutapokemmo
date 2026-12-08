@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-08T07:40:53.111Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-08T07:46:10.417Z",
+  "swarms": [
     {
-      "monsterId": 211,
-      "pokemon": "Qwilfish",
+      "monsterId": 127,
+      "pokemon": "Pinsir",
       "region": "Kanto",
-      "location": "Route 20",
-      "secondsAgo": 9149,
-      "sourceId": 1796706504
-    },
+      "location": "Route 11",
+      "sourceId": 1796717469,
+      "despawnTimestamp": 1796717469,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T08:11:09.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 288,
       "pokemon": "Vigoroth",
       "region": "Johto",
       "location": "Ruins of Alph",
-      "secondsAgo": 11184,
+      "secondsAgo": 11501,
       "sourceId": 1796704469
     },
     {
@@ -23,15 +27,15 @@
       "pokemon": "Castform",
       "region": "Hoenn",
       "location": "Aqua Hideout",
-      "secondsAgo": 3494,
-      "sourceId": 1796712159
+      "secondsAgo": 3812,
+      "sourceId": 1796712158
     },
     {
       "monsterId": 441,
       "pokemon": "Chatot",
       "region": "Sinnoh",
       "location": "Route 218",
-      "secondsAgo": 12528,
+      "secondsAgo": 12845,
       "sourceId": 1796703125
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Salamence",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 3182,
-      "sourceId": 1796712471
+      "secondsAgo": 3500,
+      "sourceId": 1796712470
     }
   ],
   "alpha": {
