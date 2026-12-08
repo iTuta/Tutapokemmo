@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T14:11:10.466Z",
+  "fetchedAt": "2026-12-08T14:16:20.920Z",
   "swarms": [
     {
       "monsterId": 359,
@@ -11,6 +11,17 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-08T14:26:14.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 330,
+      "pokemon": "Flygon",
+      "region": "Hoenn",
+      "location": "Desert Underpass",
+      "sourceId": 1796740700,
+      "despawnTimestamp": 1796740699,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T14:38:20.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -19,31 +30,23 @@
       "pokemon": "Milotic",
       "region": "Kanto",
       "location": "Resort Gorgeous",
-      "secondsAgo": 5676,
+      "secondsAgo": 5986,
       "sourceId": 1796733394
-    },
-    {
-      "monsterId": 256,
-      "pokemon": "Combusken",
-      "region": "Hoenn",
-      "location": "Route 114",
-      "secondsAgo": 3386,
-      "sourceId": 1796735684
     },
     {
       "monsterId": 300,
       "pokemon": "Skitty",
       "region": "Sinnoh",
       "location": "Route 204",
-      "secondsAgo": 2334,
-      "sourceId": 1796736736
+      "secondsAgo": 2645,
+      "sourceId": 1796736735
     },
     {
       "monsterId": 115,
       "pokemon": "Kangaskhan",
       "region": "Unova",
       "location": "Wellspring Cave",
-      "secondsAgo": 13323,
+      "secondsAgo": 13633,
       "sourceId": 1796725747
     }
   ],
