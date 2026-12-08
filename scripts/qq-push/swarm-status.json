@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-08T22:50:51.795Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-08T22:56:36.097Z",
+  "swarms": [
+    {
+      "monsterId": 288,
+      "pokemon": "Vigoroth",
+      "region": "Sinnoh",
+      "location": "Route 215",
+      "sourceId": 1796772031,
+      "despawnTimestamp": 1796772031,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T23:20:31.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 139,
       "pokemon": "Omastar",
       "region": "Kanto",
       "location": "Liptoo Chamber",
-      "secondsAgo": 7402,
+      "secondsAgo": 7747,
       "sourceId": 1796762849
     },
     {
@@ -15,24 +27,16 @@
       "pokemon": "Feebas",
       "region": "Hoenn",
       "location": "Route 130",
-      "secondsAgo": 10218,
+      "secondsAgo": 10563,
       "sourceId": 1796760033
-    },
-    {
-      "monsterId": 328,
-      "pokemon": "Trapinch",
-      "region": "Sinnoh",
-      "location": "Oreburgh Mine",
-      "secondsAgo": 18062,
-      "sourceId": 1796752189
     },
     {
       "monsterId": 287,
       "pokemon": "Slakoth",
       "region": "Unova",
       "location": "Route 2",
-      "secondsAgo": 10988,
-      "sourceId": 1796759263
+      "secondsAgo": 11332,
+      "sourceId": 1796759264
     }
   ],
   "alpha": {
