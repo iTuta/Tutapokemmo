@@ -1,29 +1,36 @@
 {
-  "fetchedAt": "2026-12-08T01:25:50.285Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-08T01:30:58.384Z",
+  "swarms": [
     {
-      "monsterId": 143,
-      "pokemon": "Snorlax",
+      "monsterId": 313,
+      "pokemon": "Volbeat",
       "region": "Kanto",
-      "location": "Cerulean Cave",
-      "secondsAgo": 8469,
-      "sourceId": 1796684681
+      "location": "Memorial Pillar",
+      "sourceId": 1796694903,
+      "despawnTimestamp": 1796694903,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T01:55:03.000Z",
+      "publishedBy": ""
     },
     {
-      "monsterId": 157,
-      "pokemon": "Typhlosion",
+      "monsterId": 128,
+      "pokemon": "Tauros",
       "region": "Johto",
-      "location": "Route 45",
-      "secondsAgo": 8118,
-      "sourceId": 1796685032
-    },
+      "location": "Route 38",
+      "sourceId": 1796694835,
+      "despawnTimestamp": 1796694835,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T01:53:55.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 222,
       "pokemon": "Corsola",
       "region": "Hoenn",
       "location": "Route 128",
-      "secondsAgo": 5598,
+      "secondsAgo": 5906,
       "sourceId": 1796687552
     },
     {
@@ -31,15 +38,15 @@
       "pokemon": "Chatot",
       "region": "Sinnoh",
       "location": "Route 218",
-      "secondsAgo": 2978,
-      "sourceId": 1796690172
+      "secondsAgo": 3287,
+      "sourceId": 1796690171
     },
     {
       "monsterId": 420,
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
-      "secondsAgo": 15579,
+      "secondsAgo": 15887,
       "sourceId": 1796677571
     }
   ],
