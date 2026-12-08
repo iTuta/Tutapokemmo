@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-08T11:16:13.565Z",
+  "fetchedAt": "2026-12-08T11:21:03.608Z",
   "swarms": [
+    {
+      "monsterId": 348,
+      "pokemon": "Armaldo",
+      "region": "Kanto",
+      "location": "Tanoby Ruins",
+      "sourceId": 1796730206,
+      "despawnTimestamp": 1796730206,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T11:43:26.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 319,
       "pokemon": "Sharpedo",
@@ -15,19 +26,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 127,
-      "pokemon": "Pinsir",
-      "region": "Kanto",
-      "location": "Route 11",
-      "secondsAgo": 12603,
-      "sourceId": 1796715970
-    },
-    {
       "monsterId": 351,
       "pokemon": "Castform",
       "region": "Hoenn",
       "location": "Aqua Hideout",
-      "secondsAgo": 16415,
+      "secondsAgo": 16705,
       "sourceId": 1796712158
     },
     {
@@ -35,7 +38,7 @@
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 2772,
+      "secondsAgo": 3062,
       "sourceId": 1796725801
     },
     {
@@ -43,7 +46,7 @@
       "pokemon": "Kangaskhan",
       "region": "Unova",
       "location": "Wellspring Cave",
-      "secondsAgo": 2826,
+      "secondsAgo": 3116,
       "sourceId": 1796725747
     }
   ],
