@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-08T11:40:54.902Z",
+  "fetchedAt": "2026-12-08T11:45:54.335Z",
   "swarms": [
-    {
-      "monsterId": 348,
-      "pokemon": "Armaldo",
-      "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "sourceId": 1796730206,
-      "despawnTimestamp": 1796730206,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-08T11:43:26.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 122,
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
       "sourceId": 1796730446,
-      "despawnTimestamp": 1796730445,
+      "despawnTimestamp": 1796730446,
       "hasValuable": false,
       "timestampUtc": "2026-12-08T11:47:26.000Z",
       "publishedBy": ""
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 348,
+      "pokemon": "Armaldo",
+      "region": "Kanto",
+      "location": "Tanoby Ruins",
+      "secondsAgo": 1647,
+      "sourceId": 1796728707
+    },
+    {
       "monsterId": 319,
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 2267,
+      "secondsAgo": 2567,
       "sourceId": 1796727787
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Castform",
       "region": "Hoenn",
       "location": "Aqua Hideout",
-      "secondsAgo": 17896,
+      "secondsAgo": 18196,
       "sourceId": 1796712158
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Kangaskhan",
       "region": "Unova",
       "location": "Wellspring Cave",
-      "secondsAgo": 4307,
+      "secondsAgo": 4607,
       "sourceId": 1796725747
     }
   ],
