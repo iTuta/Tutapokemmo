@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-08T16:25:53.449Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-08T16:35:47.248Z",
+  "swarms": [
+    {
+      "monsterId": 285,
+      "pokemon": "Shroomish",
+      "region": "Sinnoh",
+      "location": "Route 201",
+      "sourceId": 1796748897,
+      "despawnTimestamp": 1796748897,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T16:54:57.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 479,
       "pokemon": "Rotom",
       "region": "Kanto",
       "location": "Power Plant",
-      "secondsAgo": 2679,
+      "secondsAgo": 3273,
       "sourceId": 1796744474
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Absol",
       "region": "Johto",
       "location": "Route 28",
-      "secondsAgo": 8678,
+      "secondsAgo": 9272,
       "sourceId": 1796738475
-    },
-    {
-      "monsterId": 300,
-      "pokemon": "Skitty",
-      "region": "Sinnoh",
-      "location": "Route 204",
-      "secondsAgo": 10417,
-      "sourceId": 1796736736
     },
     {
       "monsterId": 420,
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
-      "secondsAgo": 1674,
+      "secondsAgo": 2268,
       "sourceId": 1796745479
     }
   ],
