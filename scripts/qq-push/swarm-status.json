@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-08T20:35:58.151Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-08T20:40:59.924Z",
+  "swarms": [
+    {
+      "monsterId": 358,
+      "pokemon": "Chimecho",
+      "region": "Sinnoh",
+      "location": "Acuity Lakefront",
+      "sourceId": 1796763452,
+      "despawnTimestamp": 1796763451,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T20:57:32.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 7,
       "pokemon": "Squirtle",
       "region": "Kanto",
       "location": "Route 24",
-      "secondsAgo": 10045,
-      "sourceId": 1796752113
+      "secondsAgo": 10347,
+      "sourceId": 1796752112
     },
     {
       "monsterId": 227,
       "pokemon": "Skarmory",
       "region": "Johto",
       "location": "Route 26",
-      "secondsAgo": 4880,
+      "secondsAgo": 5181,
       "sourceId": 1796757278
     },
     {
@@ -23,24 +35,16 @@
       "pokemon": "Feebas",
       "region": "Hoenn",
       "location": "Route 130",
-      "secondsAgo": 2125,
+      "secondsAgo": 2426,
       "sourceId": 1796760033
-    },
-    {
-      "monsterId": 328,
-      "pokemon": "Trapinch",
-      "region": "Sinnoh",
-      "location": "Oreburgh Mine",
-      "secondsAgo": 9969,
-      "sourceId": 1796752189
     },
     {
       "monsterId": 287,
       "pokemon": "Slakoth",
       "region": "Unova",
       "location": "Route 2",
-      "secondsAgo": 2894,
-      "sourceId": 1796759264
+      "secondsAgo": 3196,
+      "sourceId": 1796759263
     }
   ],
   "alpha": {
