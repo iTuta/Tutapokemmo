@@ -1,58 +1,54 @@
 {
-  "fetchedAt": "2026-12-08T15:57:50.302Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-08T16:05:50.780Z",
+  "swarms": [
+    {
+      "monsterId": 420,
+      "pokemon": "Cherubi",
+      "region": "Unova",
+      "location": "Route 16",
+      "sourceId": 1796746978,
+      "despawnTimestamp": 1796746978,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T16:22:58.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 479,
       "pokemon": "Rotom",
       "region": "Kanto",
       "location": "Power Plant",
-      "secondsAgo": 996,
-      "sourceId": 1796744474
+      "secondsAgo": 1477,
+      "sourceId": 1796744473
     },
     {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Johto",
       "location": "Route 28",
-      "secondsAgo": 6995,
+      "secondsAgo": 7475,
       "sourceId": 1796738475
-    },
-    {
-      "monsterId": 330,
-      "pokemon": "Flygon",
-      "region": "Hoenn",
-      "location": "Desert Underpass",
-      "secondsAgo": 6270,
-      "sourceId": 1796739200
     },
     {
       "monsterId": 300,
       "pokemon": "Skitty",
       "region": "Sinnoh",
       "location": "Route 204",
-      "secondsAgo": 8734,
-      "sourceId": 1796736736
-    },
-    {
-      "monsterId": 115,
-      "pokemon": "Kangaskhan",
-      "region": "Unova",
-      "location": "Wellspring Cave",
-      "secondsAgo": 19723,
-      "sourceId": 1796725747
+      "secondsAgo": 9215,
+      "sourceId": 1796736735
     }
   ],
   "alpha": {
-    "monsterId": 87,
-    "pokemon": "Dewgong",
-    "region": "Kanto",
-    "location": "Four Island",
-    "sourceId": 1796703681,
-    "despawnTimestamp": 1796720781,
+    "monsterId": 354,
+    "pokemon": "Banette",
+    "region": "Hoenn",
+    "location": "Mt. Pyre",
+    "sourceId": 1796733319,
+    "despawnTimestamp": 1796750419,
     "hasValuable": false,
-    "timestampUtc": "2026-12-08T04:21:21.000Z",
-    "timestampRaw": "2026-12-08T04:21:21.000Z",
-    "publishedBy": "wewoo"
+    "timestampUtc": "2026-12-08T12:35:19.000Z",
+    "timestampRaw": "2026-12-08T12:35:19.000Z",
+    "publishedBy": ""
   }
 }
