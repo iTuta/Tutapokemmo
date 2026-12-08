@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-08T00:35:54.405Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-08T00:40:50.596Z",
+  "swarms": [
+    {
+      "monsterId": 441,
+      "pokemon": "Chatot",
+      "region": "Sinnoh",
+      "location": "Route 218",
+      "sourceId": 1796691491,
+      "despawnTimestamp": 1796691490,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T00:58:11.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 143,
       "pokemon": "Snorlax",
       "region": "Kanto",
       "location": "Cerulean Cave",
-      "secondsAgo": 5474,
+      "secondsAgo": 5770,
       "sourceId": 1796684680
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Typhlosion",
       "region": "Johto",
       "location": "Route 45",
-      "secondsAgo": 5123,
+      "secondsAgo": 5419,
       "sourceId": 1796685031
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Corsola",
       "region": "Hoenn",
       "location": "Route 128",
-      "secondsAgo": 2602,
+      "secondsAgo": 2898,
       "sourceId": 1796687552
-    },
-    {
-      "monsterId": 455,
-      "pokemon": "Carnivine",
-      "region": "Sinnoh",
-      "location": "Route 225",
-      "secondsAgo": 4363,
-      "sourceId": 1796685791
     },
     {
       "monsterId": 420,
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
-      "secondsAgo": 12583,
+      "secondsAgo": 12879,
       "sourceId": 1796677571
     }
   ],
