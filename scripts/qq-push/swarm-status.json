@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T11:25:49.029Z",
+  "fetchedAt": "2026-12-08T11:31:07.038Z",
   "swarms": [
     {
       "monsterId": 348,
@@ -10,17 +10,6 @@
       "despawnTimestamp": 1796730207,
       "hasValuable": false,
       "timestampUtc": "2026-12-08T11:43:26.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 319,
-      "pokemon": "Sharpedo",
-      "region": "Johto",
-      "location": "Route 41",
-      "sourceId": 1796729286,
-      "despawnTimestamp": 1796729286,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-08T11:28:06.000Z",
       "publishedBy": ""
     },
     {
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 319,
+      "pokemon": "Sharpedo",
+      "region": "Johto",
+      "location": "Route 41",
+      "secondsAgo": 1680,
+      "sourceId": 1796727787
+    },
+    {
       "monsterId": 351,
       "pokemon": "Castform",
       "region": "Hoenn",
       "location": "Aqua Hideout",
-      "secondsAgo": 16990,
+      "secondsAgo": 17308,
       "sourceId": 1796712159
     },
     {
@@ -49,7 +46,7 @@
       "pokemon": "Kangaskhan",
       "region": "Unova",
       "location": "Wellspring Cave",
-      "secondsAgo": 3401,
+      "secondsAgo": 3719,
       "sourceId": 1796725748
     }
   ],
