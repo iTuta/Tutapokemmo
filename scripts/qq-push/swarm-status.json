@@ -1,44 +1,21 @@
 {
-  "fetchedAt": "2026-12-08T10:50:48.658Z",
-  "swarms": [
-    {
-      "monsterId": 442,
-      "pokemon": "Spiritomb",
-      "region": "Sinnoh",
-      "location": "Turnback Cave",
-      "sourceId": 1796727301,
-      "despawnTimestamp": 1796727300,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-08T10:55:01.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 115,
-      "pokemon": "Kangaskhan",
-      "region": "Unova",
-      "location": "Wellspring Cave",
-      "sourceId": 1796727247,
-      "despawnTimestamp": 1796727246,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-08T10:54:07.000Z",
-      "publishedBy": ""
-    }
-  ],
+  "fetchedAt": "2026-12-08T10:56:18.485Z",
+  "swarms": [],
   "lastSeen": [
     {
       "monsterId": 127,
       "pokemon": "Pinsir",
       "region": "Kanto",
       "location": "Route 11",
-      "secondsAgo": 11079,
-      "sourceId": 1796715969
+      "secondsAgo": 11408,
+      "sourceId": 1796715970
     },
     {
       "monsterId": 156,
       "pokemon": "Quilava",
       "region": "Johto",
       "location": "Route 42",
-      "secondsAgo": 9226,
+      "secondsAgo": 9556,
       "sourceId": 1796717822
     },
     {
@@ -46,8 +23,24 @@
       "pokemon": "Castform",
       "region": "Hoenn",
       "location": "Aqua Hideout",
-      "secondsAgo": 14890,
+      "secondsAgo": 15220,
       "sourceId": 1796712158
+    },
+    {
+      "monsterId": 442,
+      "pokemon": "Spiritomb",
+      "region": "Sinnoh",
+      "location": "Turnback Cave",
+      "secondsAgo": 1577,
+      "sourceId": 1796725801
+    },
+    {
+      "monsterId": 115,
+      "pokemon": "Kangaskhan",
+      "region": "Unova",
+      "location": "Wellspring Cave",
+      "secondsAgo": 1631,
+      "sourceId": 1796725747
     }
   ],
   "alpha": {
