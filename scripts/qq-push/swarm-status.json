@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T13:31:10.499Z",
+  "fetchedAt": "2026-12-08T13:35:53.808Z",
   "swarms": [
     {
       "monsterId": 256,
@@ -11,6 +11,17 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-08T13:39:43.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 300,
+      "pokemon": "Skitty",
+      "region": "Sinnoh",
+      "location": "Route 204",
+      "sourceId": 1796738235,
+      "despawnTimestamp": 1796738234,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-08T13:57:15.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -19,7 +30,7 @@
       "pokemon": "Milotic",
       "region": "Kanto",
       "location": "Resort Gorgeous",
-      "secondsAgo": 3276,
+      "secondsAgo": 3559,
       "sourceId": 1796733394
     },
     {
@@ -27,23 +38,15 @@
       "pokemon": "Snorlax",
       "region": "Johto",
       "location": "Victory Road",
-      "secondsAgo": 3294,
+      "secondsAgo": 3577,
       "sourceId": 1796733376
-    },
-    {
-      "monsterId": 122,
-      "pokemon": "Mr. Mime",
-      "region": "Sinnoh",
-      "location": "Route 224",
-      "secondsAgo": 7723,
-      "sourceId": 1796728947
     },
     {
       "monsterId": 115,
       "pokemon": "Kangaskhan",
       "region": "Unova",
       "location": "Wellspring Cave",
-      "secondsAgo": 10923,
+      "secondsAgo": 11206,
       "sourceId": 1796725747
     }
   ],
