@@ -1,36 +1,21 @@
 {
-  "fetchedAt": "2026-12-08T05:31:09.671Z",
-  "swarms": [
+  "fetchedAt": "2026-12-08T05:35:44.926Z",
+  "swarms": [],
+  "lastSeen": [
     {
       "monsterId": 211,
       "pokemon": "Qwilfish",
       "region": "Kanto",
       "location": "Route 20",
-      "sourceId": 1796708003,
-      "despawnTimestamp": 1796708002,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-08T05:33:23.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1641,
+      "sourceId": 1796706503
     },
-    {
-      "monsterId": 317,
-      "pokemon": "Swalot",
-      "region": "Unova",
-      "location": "Route 9",
-      "sourceId": 1796707884,
-      "despawnTimestamp": 1796707883,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-08T05:31:24.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
     {
       "monsterId": 288,
       "pokemon": "Vigoroth",
       "region": "Johto",
       "location": "Ruins of Alph",
-      "secondsAgo": 3401,
+      "secondsAgo": 3676,
       "sourceId": 1796704468
     },
     {
@@ -38,7 +23,7 @@
       "pokemon": "Corsola",
       "region": "Hoenn",
       "location": "Route 128",
-      "secondsAgo": 20317,
+      "secondsAgo": 20592,
       "sourceId": 1796687552
     },
     {
@@ -46,8 +31,16 @@
       "pokemon": "Chatot",
       "region": "Sinnoh",
       "location": "Route 218",
-      "secondsAgo": 4745,
+      "secondsAgo": 5020,
       "sourceId": 1796703124
+    },
+    {
+      "monsterId": 317,
+      "pokemon": "Swalot",
+      "region": "Unova",
+      "location": "Route 9",
+      "secondsAgo": 1760,
+      "sourceId": 1796706384
     }
   ],
   "alpha": {
