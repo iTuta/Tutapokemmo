@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T09:06:01.942Z",
+  "fetchedAt": "2026-12-08T09:12:45.510Z",
   "swarms": [
     {
       "monsterId": 83,
@@ -15,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 127,
+      "pokemon": "Pinsir",
+      "region": "Kanto",
+      "location": "Route 11",
+      "secondsAgo": 5195,
+      "sourceId": 1796715970
+    },
+    {
       "monsterId": 156,
       "pokemon": "Quilava",
       "region": "Johto",
       "location": "Route 42",
-      "secondsAgo": 2939,
+      "secondsAgo": 3343,
       "sourceId": 1796717822
     },
     {
@@ -27,7 +35,7 @@
       "pokemon": "Castform",
       "region": "Hoenn",
       "location": "Aqua Hideout",
-      "secondsAgo": 8603,
+      "secondsAgo": 9007,
       "sourceId": 1796712158
     },
     {
@@ -35,7 +43,7 @@
       "pokemon": "Salamence",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 8291,
+      "secondsAgo": 8695,
       "sourceId": 1796712470
     }
   ],
@@ -49,6 +57,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-08T04:21:21.000Z",
     "timestampRaw": "2026-12-08T04:21:21.000Z",
-    "publishedBy": ""
+    "publishedBy": "wewoo"
   }
 }
