@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-09T22:10:49.847Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-09T22:16:15.450Z",
+  "swarms": [
+    {
+      "monsterId": 121,
+      "pokemon": "Starmie",
+      "region": "Johto",
+      "location": "Cliff Edge Gate",
+      "sourceId": 1796855965,
+      "despawnTimestamp": 1796855965,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T22:39:25.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 4,
       "pokemon": "Charmander",
       "region": "Kanto",
       "location": "Route 3",
-      "secondsAgo": 1600,
-      "sourceId": 1796852649
-    },
-    {
-      "monsterId": 469,
-      "pokemon": "Yanmega",
-      "region": "Johto",
-      "location": "Route 44",
-      "secondsAgo": 12812,
-      "sourceId": 1796841437
+      "secondsAgo": 1925,
+      "sourceId": 1796852650
     },
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 4651,
+      "secondsAgo": 4977,
       "sourceId": 1796849598
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Turtwig",
       "region": "Sinnoh",
       "location": "Route 203",
-      "secondsAgo": 4828,
+      "secondsAgo": 5154,
       "sourceId": 1796849421
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 2966,
+      "secondsAgo": 3292,
       "sourceId": 1796851283
     }
   ],
