@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T06:50:50.901Z",
+  "fetchedAt": "2026-12-09T06:55:47.032Z",
   "swarms": [
     {
       "monsterId": 457,
@@ -7,20 +7,9 @@
       "region": "Kanto",
       "location": "Route 12",
       "sourceId": 1796800295,
-      "despawnTimestamp": 1796800294,
+      "despawnTimestamp": 1796800295,
       "hasValuable": false,
       "timestampUtc": "2026-12-09T07:11:35.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 358,
-      "pokemon": "Chimecho",
-      "region": "Johto",
-      "location": "Bellchime Trail",
-      "sourceId": 1796799228,
-      "despawnTimestamp": 1796799228,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-09T06:53:48.000Z",
       "publishedBy": ""
     },
     {
@@ -29,7 +18,7 @@
       "region": "Hoenn",
       "location": "Artisan Cave",
       "sourceId": 1796800468,
-      "despawnTimestamp": 1796800467,
+      "despawnTimestamp": 1796800468,
       "hasValuable": false,
       "timestampUtc": "2026-12-09T07:14:28.000Z",
       "publishedBy": ""
@@ -37,19 +26,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 358,
+      "pokemon": "Chimecho",
+      "region": "Johto",
+      "location": "Bellchime Trail",
+      "secondsAgo": 1618,
+      "sourceId": 1796797729
+    },
+    {
       "monsterId": 394,
       "pokemon": "Prinplup",
       "region": "Sinnoh",
       "location": "Route 220",
-      "secondsAgo": 4097,
-      "sourceId": 1796794953
+      "secondsAgo": 4393,
+      "sourceId": 1796794954
     },
     {
       "monsterId": 451,
       "pokemon": "Skorupi",
       "region": "Unova",
       "location": "Desert Resort",
-      "secondsAgo": 7395,
+      "secondsAgo": 7692,
       "sourceId": 1796791655
     }
   ],
