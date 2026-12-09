@@ -1,50 +1,53 @@
 {
-  "fetchedAt": "2026-12-09T18:05:55.993Z",
+  "fetchedAt": "2026-12-09T18:11:16.090Z",
   "swarms": [
     {
-      "monsterId": 421,
-      "pokemon": "Cherrim",
-      "region": "Sinnoh",
-      "location": "Lake Verity",
-      "sourceId": 1796839678,
-      "despawnTimestamp": 1796839678,
+      "monsterId": 3,
+      "pokemon": "Venusaur",
+      "region": "Kanto",
+      "location": "Berry Forest",
+      "sourceId": 1796841338,
+      "despawnTimestamp": 1796841338,
       "hasValuable": false,
-      "timestampUtc": "2026-12-09T18:07:58.000Z",
+      "timestampUtc": "2026-12-09T18:35:38.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 349,
+      "pokemon": "Feebas",
+      "region": "Hoenn",
+      "location": "Route 130",
+      "sourceId": 1796841102,
+      "despawnTimestamp": 1796841102,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T18:31:42.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 103,
-      "pokemon": "Exeggutor",
-      "region": "Kanto",
-      "location": "Route 23",
-      "secondsAgo": 26296,
-      "sourceId": 1796813259
-    },
-    {
       "monsterId": 159,
       "pokemon": "Croconaw",
       "region": "Johto",
       "location": "Whirl Islands",
-      "secondsAgo": 9828,
+      "secondsAgo": 10149,
       "sourceId": 1796829727
     },
     {
-      "monsterId": 570,
-      "pokemon": "Zorua",
-      "region": "Hoenn",
-      "location": "Route 101",
-      "secondsAgo": 11664,
-      "sourceId": 1796827891
+      "monsterId": 421,
+      "pokemon": "Cherrim",
+      "region": "Sinnoh",
+      "location": "Lake Verity",
+      "secondsAgo": 1696,
+      "sourceId": 1796838180
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 13259,
-      "sourceId": 1796826296
+      "secondsAgo": 13579,
+      "sourceId": 1796826297
     }
   ],
   "alpha": {
