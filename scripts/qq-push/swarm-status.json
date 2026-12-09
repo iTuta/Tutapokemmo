@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T13:46:18.165Z",
+  "fetchedAt": "2026-12-09T13:50:54.121Z",
   "swarms": [
     {
       "monsterId": 288,
@@ -7,7 +7,7 @@
       "region": "Sinnoh",
       "location": "Route 215",
       "sourceId": 1796824983,
-      "despawnTimestamp": 1796824983,
+      "despawnTimestamp": 1796824984,
       "hasValuable": false,
       "timestampUtc": "2026-12-09T14:03:03.000Z",
       "publishedBy": ""
@@ -15,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 103,
+      "pokemon": "Exeggutor",
+      "region": "Kanto",
+      "location": "Route 23",
+      "secondsAgo": 10994,
+      "sourceId": 1796813260
+    },
+    {
       "monsterId": 319,
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 5576,
+      "secondsAgo": 5852,
       "sourceId": 1796818402
     },
     {
@@ -27,7 +35,7 @@
       "pokemon": "Kecleon",
       "region": "Hoenn",
       "location": "Route 120",
-      "secondsAgo": 4606,
+      "secondsAgo": 4882,
       "sourceId": 1796819372
     },
     {
@@ -35,7 +43,7 @@
       "pokemon": "Carnivine",
       "region": "Unova",
       "location": "Route 18",
-      "secondsAgo": 6739,
+      "secondsAgo": 7015,
       "sourceId": 1796817239
     }
   ],
@@ -49,6 +57,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-09T09:04:14.000Z",
     "timestampRaw": "2026-12-09T09:04:14.000Z",
-    "publishedBy": ""
+    "publishedBy": "Guanabacha"
   }
 }
