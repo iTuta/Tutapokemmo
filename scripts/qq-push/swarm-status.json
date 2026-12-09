@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-09T10:46:07.221Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-09T10:50:53.298Z",
+  "swarms": [
     {
-      "monsterId": 457,
-      "pokemon": "Lumineon",
+      "monsterId": 103,
+      "pokemon": "Exeggutor",
       "region": "Kanto",
-      "location": "Route 12",
-      "secondsAgo": 7200,
-      "sourceId": 1796805967
-    },
+      "location": "Route 23",
+      "sourceId": 1796814759,
+      "despawnTimestamp": 1796814759,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T11:12:39.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 358,
       "pokemon": "Chimecho",
       "region": "Johto",
       "location": "Bellchime Trail",
-      "secondsAgo": 15438,
+      "secondsAgo": 15724,
       "sourceId": 1796797729
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Lapras",
       "region": "Hoenn",
       "location": "Shoal Cave",
-      "secondsAgo": 6678,
+      "secondsAgo": 6964,
       "sourceId": 1796806489
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Cloyster",
       "region": "Sinnoh",
       "location": "Route 223",
-      "secondsAgo": 8306,
+      "secondsAgo": 8592,
       "sourceId": 1796804861
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 11759,
+      "secondsAgo": 12045,
       "sourceId": 1796801408
     }
   ],
