@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-08T23:55:46.056Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-09T00:01:14.598Z",
+  "swarms": [
     {
-      "monsterId": 139,
-      "pokemon": "Omastar",
+      "monsterId": 142,
+      "pokemon": "Aerodactyl",
       "region": "Kanto",
-      "location": "Liptoo Chamber",
-      "secondsAgo": 11296,
-      "sourceId": 1796762850
-    },
+      "location": "Rixy Chamber",
+      "sourceId": 1796775319,
+      "despawnTimestamp": 1796775318,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T00:15:19.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 375,
       "pokemon": "Metang",
       "region": "Johto",
       "location": "Ice Path",
-      "secondsAgo": 6254,
-      "sourceId": 1796767892
+      "secondsAgo": 6583,
+      "sourceId": 1796767891
     },
     {
       "monsterId": 349,
       "pokemon": "Feebas",
       "region": "Hoenn",
       "location": "Route 130",
-      "secondsAgo": 14113,
+      "secondsAgo": 14441,
       "sourceId": 1796760033
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Vigoroth",
       "region": "Sinnoh",
       "location": "Route 215",
-      "secondsAgo": 3614,
+      "secondsAgo": 3942,
       "sourceId": 1796770532
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Slakoth",
       "region": "Unova",
       "location": "Route 2",
-      "secondsAgo": 14882,
+      "secondsAgo": 15210,
       "sourceId": 1796759264
     }
   ],
