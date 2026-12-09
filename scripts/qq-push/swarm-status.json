@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-09T06:45:54.739Z",
+  "fetchedAt": "2026-12-09T06:50:50.901Z",
   "swarms": [
+    {
+      "monsterId": 457,
+      "pokemon": "Lumineon",
+      "region": "Kanto",
+      "location": "Route 12",
+      "sourceId": 1796800295,
+      "despawnTimestamp": 1796800294,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T07:11:35.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 358,
       "pokemon": "Chimecho",
@@ -11,31 +22,26 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-09T06:53:48.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 242,
+      "pokemon": "Blissey",
+      "region": "Hoenn",
+      "location": "Artisan Cave",
+      "sourceId": 1796800468,
+      "despawnTimestamp": 1796800467,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T07:14:28.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
-    {
-      "monsterId": 142,
-      "pokemon": "Aerodactyl",
-      "region": "Kanto",
-      "location": "Rixy Chamber",
-      "secondsAgo": 24335,
-      "sourceId": 1796774419
-    },
-    {
-      "monsterId": 200,
-      "pokemon": "Misdreavus",
-      "region": "Hoenn",
-      "location": "Route 122",
-      "secondsAgo": 12254,
-      "sourceId": 1796786500
-    },
     {
       "monsterId": 394,
       "pokemon": "Prinplup",
       "region": "Sinnoh",
       "location": "Route 220",
-      "secondsAgo": 3801,
+      "secondsAgo": 4097,
       "sourceId": 1796794953
     },
     {
@@ -43,7 +49,7 @@
       "pokemon": "Skorupi",
       "region": "Unova",
       "location": "Desert Resort",
-      "secondsAgo": 7099,
+      "secondsAgo": 7395,
       "sourceId": 1796791655
     }
   ],
