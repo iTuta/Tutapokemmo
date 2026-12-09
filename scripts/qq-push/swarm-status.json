@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-09T06:20:57.825Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-09T06:30:55.631Z",
+  "swarms": [
+    {
+      "monsterId": 358,
+      "pokemon": "Chimecho",
+      "region": "Johto",
+      "location": "Bellchime Trail",
+      "sourceId": 1796799228,
+      "despawnTimestamp": 1796799228,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T06:53:48.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 142,
       "pokemon": "Aerodactyl",
       "region": "Kanto",
       "location": "Rixy Chamber",
-      "secondsAgo": 22838,
+      "secondsAgo": 23436,
       "sourceId": 1796774419
-    },
-    {
-      "monsterId": 319,
-      "pokemon": "Sharpedo",
-      "region": "Johto",
-      "location": "Route 41",
-      "secondsAgo": 4232,
-      "sourceId": 1796793025
     },
     {
       "monsterId": 200,
       "pokemon": "Misdreavus",
       "region": "Hoenn",
       "location": "Route 122",
-      "secondsAgo": 10757,
+      "secondsAgo": 11355,
       "sourceId": 1796786500
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Prinplup",
       "region": "Sinnoh",
       "location": "Route 220",
-      "secondsAgo": 2304,
+      "secondsAgo": 2902,
       "sourceId": 1796794953
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Skorupi",
       "region": "Unova",
       "location": "Desert Resort",
-      "secondsAgo": 5602,
+      "secondsAgo": 6200,
       "sourceId": 1796791655
     }
   ],
