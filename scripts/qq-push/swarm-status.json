@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-09T11:11:30.669Z",
+  "fetchedAt": "2026-12-09T11:15:52.430Z",
   "swarms": [
-    {
-      "monsterId": 103,
-      "pokemon": "Exeggutor",
-      "region": "Kanto",
-      "location": "Route 23",
-      "sourceId": 1796814759,
-      "despawnTimestamp": 1796814758,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-09T11:12:39.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Sinnoh",
       "location": "Mt. Coronet",
       "sourceId": 1796815598,
-      "despawnTimestamp": 1796815597,
+      "despawnTimestamp": 1796815598,
       "hasValuable": false,
       "timestampUtc": "2026-12-09T11:26:38.000Z",
       "publishedBy": ""
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 103,
+      "pokemon": "Exeggutor",
+      "region": "Kanto",
+      "location": "Route 23",
+      "secondsAgo": 1693,
+      "sourceId": 1796813259
+    },
+    {
       "monsterId": 358,
       "pokemon": "Chimecho",
       "region": "Johto",
       "location": "Bellchime Trail",
-      "secondsAgo": 16961,
+      "secondsAgo": 17223,
       "sourceId": 1796797729
     },
     {
@@ -49,7 +46,7 @@
       "pokemon": "Lapras",
       "region": "Hoenn",
       "location": "Shoal Cave",
-      "secondsAgo": 8201,
+      "secondsAgo": 8463,
       "sourceId": 1796806489
     }
   ],
