@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T08:51:02.989Z",
+  "fetchedAt": "2026-12-09T08:55:53.041Z",
   "swarms": [
     {
       "monsterId": 457,
@@ -7,39 +7,47 @@
       "region": "Kanto",
       "location": "Route 12",
       "sourceId": 1796807466,
-      "despawnTimestamp": 1796807465,
+      "despawnTimestamp": 1796807466,
       "hasValuable": false,
       "timestampUtc": "2026-12-09T09:11:06.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Hoenn",
+      "location": "Shoal Cave",
+      "sourceId": 1796807988,
+      "despawnTimestamp": 1796807989,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T09:19:48.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
+      "monsterId": 358,
+      "pokemon": "Chimecho",
+      "region": "Johto",
+      "location": "Bellchime Trail",
+      "secondsAgo": 8824,
+      "sourceId": 1796797729
     },
     {
       "monsterId": 91,
       "pokemon": "Cloyster",
       "region": "Sinnoh",
       "location": "Route 223",
-      "sourceId": 1796806360,
-      "despawnTimestamp": 1796806359,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-09T08:52:40.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 242,
-      "pokemon": "Blissey",
-      "region": "Hoenn",
-      "location": "Artisan Cave",
-      "secondsAgo": 7294,
-      "sourceId": 1796798968
+      "secondsAgo": 1692,
+      "sourceId": 1796804861
     },
     {
       "monsterId": 285,
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 4854,
-      "sourceId": 1796801408
+      "secondsAgo": 5144,
+      "sourceId": 1796801409
     }
   ],
   "alpha": {
@@ -52,6 +60,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-09T04:08:26.000Z",
     "timestampRaw": "2026-12-09T04:08:26.000Z",
-    "publishedBy": ""
+    "publishedBy": "Drdevilplayz"
   }
 }
