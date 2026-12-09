@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-09T07:25:50.410Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-09T07:31:03.309Z",
+  "swarms": [
+    {
+      "monsterId": 285,
+      "pokemon": "Shroomish",
+      "region": "Unova",
+      "location": "Pinwheel Forest",
+      "sourceId": 1796802907,
+      "despawnTimestamp": 1796802907,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T07:55:07.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 457,
       "pokemon": "Lumineon",
       "region": "Kanto",
       "location": "Route 12",
-      "secondsAgo": 2355,
+      "secondsAgo": 2668,
       "sourceId": 1796798795
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Chimecho",
       "region": "Johto",
       "location": "Bellchime Trail",
-      "secondsAgo": 3421,
+      "secondsAgo": 3734,
       "sourceId": 1796797729
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Blissey",
       "region": "Hoenn",
       "location": "Artisan Cave",
-      "secondsAgo": 2181,
+      "secondsAgo": 2494,
       "sourceId": 1796798969
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Prinplup",
       "region": "Sinnoh",
       "location": "Route 220",
-      "secondsAgo": 6196,
+      "secondsAgo": 6509,
       "sourceId": 1796794954
-    },
-    {
-      "monsterId": 451,
-      "pokemon": "Skorupi",
-      "region": "Unova",
-      "location": "Desert Resort",
-      "secondsAgo": 9495,
-      "sourceId": 1796791655
     }
   ],
   "alpha": {
