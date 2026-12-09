@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-09T11:50:59.458Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-09T11:55:51.346Z",
+  "swarms": [
+    {
+      "monsterId": 455,
+      "pokemon": "Carnivine",
+      "region": "Unova",
+      "location": "Route 18",
+      "sourceId": 1796818738,
+      "despawnTimestamp": 1796818738,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T12:18:58.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 103,
       "pokemon": "Exeggutor",
       "region": "Kanto",
       "location": "Route 23",
-      "secondsAgo": 3800,
-      "sourceId": 1796813259
+      "secondsAgo": 4091,
+      "sourceId": 1796813260
     },
     {
       "monsterId": 358,
       "pokemon": "Chimecho",
       "region": "Johto",
       "location": "Bellchime Trail",
-      "secondsAgo": 19330,
+      "secondsAgo": 19622,
       "sourceId": 1796797729
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Lapras",
       "region": "Hoenn",
       "location": "Shoal Cave",
-      "secondsAgo": 10570,
+      "secondsAgo": 10862,
       "sourceId": 1796806489
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Absol",
       "region": "Sinnoh",
       "location": "Mt. Coronet",
-      "secondsAgo": 2960,
+      "secondsAgo": 3252,
       "sourceId": 1796814099
-    },
-    {
-      "monsterId": 162,
-      "pokemon": "Furret",
-      "region": "Unova",
-      "location": "Abundant Shrine",
-      "secondsAgo": 3119,
-      "sourceId": 1796813940
     }
   ],
   "alpha": {
