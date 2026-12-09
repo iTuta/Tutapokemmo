@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-09T12:26:16.760Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-09T12:31:09.766Z",
+  "swarms": [
+    {
+      "monsterId": 352,
+      "pokemon": "Kecleon",
+      "region": "Hoenn",
+      "location": "Route 120",
+      "sourceId": 1796820871,
+      "despawnTimestamp": 1796820871,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T12:54:31.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 103,
       "pokemon": "Exeggutor",
       "region": "Kanto",
       "location": "Route 23",
-      "secondsAgo": 5917,
+      "secondsAgo": 6210,
       "sourceId": 1796813259
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 775,
+      "secondsAgo": 1068,
       "sourceId": 1796818401
-    },
-    {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Hoenn",
-      "location": "Shoal Cave",
-      "secondsAgo": 12687,
-      "sourceId": 1796806489
     },
     {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Sinnoh",
       "location": "Mt. Coronet",
-      "secondsAgo": 5078,
+      "secondsAgo": 5371,
       "sourceId": 1796814098
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Carnivine",
       "region": "Unova",
       "location": "Route 18",
-      "secondsAgo": 1937,
+      "secondsAgo": 2230,
       "sourceId": 1796817239
     }
   ],
