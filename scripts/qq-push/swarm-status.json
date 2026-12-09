@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-09T13:56:10.204Z",
+  "fetchedAt": "2026-12-09T14:01:24.033Z",
   "swarms": [
+    {
+      "monsterId": 211,
+      "pokemon": "Qwilfish",
+      "region": "Hoenn",
+      "location": "Route 125",
+      "sourceId": 1796826264,
+      "despawnTimestamp": 1796826264,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T14:24:24.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 288,
       "pokemon": "Vigoroth",
       "region": "Sinnoh",
       "location": "Route 215",
       "sourceId": 1796824983,
-      "despawnTimestamp": 1796824983,
+      "despawnTimestamp": 1796824984,
       "hasValuable": false,
       "timestampUtc": "2026-12-09T14:03:03.000Z",
       "publishedBy": ""
@@ -19,7 +30,7 @@
       "pokemon": "Exeggutor",
       "region": "Kanto",
       "location": "Route 23",
-      "secondsAgo": 11310,
+      "secondsAgo": 11624,
       "sourceId": 1796813260
     },
     {
@@ -27,24 +38,16 @@
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 6168,
+      "secondsAgo": 6482,
       "sourceId": 1796818402
-    },
-    {
-      "monsterId": 352,
-      "pokemon": "Kecleon",
-      "region": "Hoenn",
-      "location": "Route 120",
-      "secondsAgo": 5198,
-      "sourceId": 1796819372
     },
     {
       "monsterId": 455,
       "pokemon": "Carnivine",
       "region": "Unova",
       "location": "Route 18",
-      "secondsAgo": 7331,
-      "sourceId": 1796817239
+      "secondsAgo": 7644,
+      "sourceId": 1796817240
     }
   ],
   "alpha": {
