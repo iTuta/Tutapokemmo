@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-09T20:46:18.050Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-09T20:51:16.678Z",
+  "swarms": [
+    {
+      "monsterId": 387,
+      "pokemon": "Turtwig",
+      "region": "Sinnoh",
+      "location": "Route 203",
+      "sourceId": 1796850920,
+      "despawnTimestamp": 1796850920,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T21:15:20.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 3,
       "pokemon": "Venusaur",
       "region": "Kanto",
       "location": "Berry Forest",
-      "secondsAgo": 9339,
-      "sourceId": 1796839839
+      "secondsAgo": 9638,
+      "sourceId": 1796839838
     },
     {
       "monsterId": 469,
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 7741,
+      "secondsAgo": 8039,
       "sourceId": 1796841437
     },
     {
@@ -23,24 +35,16 @@
       "pokemon": "Feebas",
       "region": "Hoenn",
       "location": "Route 130",
-      "secondsAgo": 9575,
+      "secondsAgo": 9873,
       "sourceId": 1796839603
-    },
-    {
-      "monsterId": 441,
-      "pokemon": "Chatot",
-      "region": "Sinnoh",
-      "location": "Route 218",
-      "secondsAgo": 6377,
-      "sourceId": 1796842801
     },
     {
       "monsterId": 313,
       "pokemon": "Volbeat",
       "region": "Unova",
       "location": "Route 8",
-      "secondsAgo": 2101,
-      "sourceId": 1796847077
+      "secondsAgo": 2400,
+      "sourceId": 1796847076
     }
   ],
   "alpha": {
