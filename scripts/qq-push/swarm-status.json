@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-09T08:46:03.083Z",
+  "fetchedAt": "2026-12-09T08:51:02.989Z",
   "swarms": [
+    {
+      "monsterId": 457,
+      "pokemon": "Lumineon",
+      "region": "Kanto",
+      "location": "Route 12",
+      "sourceId": 1796807466,
+      "despawnTimestamp": 1796807465,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T09:11:06.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 91,
       "pokemon": "Cloyster",
       "region": "Sinnoh",
       "location": "Route 223",
       "sourceId": 1796806360,
-      "despawnTimestamp": 1796806360,
+      "despawnTimestamp": 1796806359,
       "hasValuable": false,
       "timestampUtc": "2026-12-09T08:52:40.000Z",
       "publishedBy": ""
@@ -15,27 +26,19 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 457,
-      "pokemon": "Lumineon",
-      "region": "Kanto",
-      "location": "Route 12",
-      "secondsAgo": 7167,
-      "sourceId": 1796798796
-    },
-    {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Hoenn",
       "location": "Artisan Cave",
-      "secondsAgo": 6994,
-      "sourceId": 1796798969
+      "secondsAgo": 7294,
+      "sourceId": 1796798968
     },
     {
       "monsterId": 285,
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 4555,
+      "secondsAgo": 4854,
       "sourceId": 1796801408
     }
   ],
