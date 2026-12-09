@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-09T03:20:55.408Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-09T03:25:44.826Z",
+  "swarms": [
+    {
+      "monsterId": 200,
+      "pokemon": "Misdreavus",
+      "region": "Hoenn",
+      "location": "Route 122",
+      "sourceId": 1796787999,
+      "despawnTimestamp": 1796787999,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T03:46:39.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 142,
       "pokemon": "Aerodactyl",
       "region": "Kanto",
       "location": "Rixy Chamber",
-      "secondsAgo": 12036,
+      "secondsAgo": 12325,
       "sourceId": 1796774419
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Metang",
       "region": "Johto",
       "location": "Ice Path",
-      "secondsAgo": 18564,
+      "secondsAgo": 18853,
       "sourceId": 1796767891
-    },
-    {
-      "monsterId": 349,
-      "pokemon": "Feebas",
-      "region": "Hoenn",
-      "location": "Route 130",
-      "secondsAgo": 26422,
-      "sourceId": 1796760033
     },
     {
       "monsterId": 122,
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 9566,
+      "secondsAgo": 9855,
       "sourceId": 1796776889
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Swalot",
       "region": "Unova",
       "location": "Route 9",
-      "secondsAgo": 2770,
+      "secondsAgo": 3059,
       "sourceId": 1796783685
     }
   ],
