@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-09T21:20:57.184Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-09T21:29:47.797Z",
+  "swarms": [
+    {
+      "monsterId": 285,
+      "pokemon": "Shroomish",
+      "region": "Unova",
+      "location": "Pinwheel Forest",
+      "sourceId": 1796852783,
+      "despawnTimestamp": 1796852782,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T21:46:23.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 3,
       "pokemon": "Venusaur",
       "region": "Kanto",
       "location": "Berry Forest",
-      "secondsAgo": 11418,
-      "sourceId": 1796839839
+      "secondsAgo": 11949,
+      "sourceId": 1796839838
     },
     {
       "monsterId": 469,
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 9820,
+      "secondsAgo": 10350,
       "sourceId": 1796841437
     },
     {
@@ -23,24 +35,16 @@
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 1658,
-      "sourceId": 1796849599
+      "secondsAgo": 2189,
+      "sourceId": 1796849598
     },
     {
       "monsterId": 387,
       "pokemon": "Turtwig",
       "region": "Sinnoh",
       "location": "Route 203",
-      "secondsAgo": 1836,
+      "secondsAgo": 2366,
       "sourceId": 1796849421
-    },
-    {
-      "monsterId": 313,
-      "pokemon": "Volbeat",
-      "region": "Unova",
-      "location": "Route 8",
-      "secondsAgo": 4180,
-      "sourceId": 1796847077
     }
   ],
   "alpha": {
