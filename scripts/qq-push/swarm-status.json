@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T21:11:14.012Z",
+  "fetchedAt": "2026-12-09T21:16:20.692Z",
   "swarms": [
     {
       "monsterId": 213,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-09T21:18:18.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 387,
-      "pokemon": "Turtwig",
-      "region": "Sinnoh",
-      "location": "Route 203",
-      "sourceId": 1796850920,
-      "despawnTimestamp": 1796850920,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-09T21:15:20.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,7 +19,7 @@
       "pokemon": "Venusaur",
       "region": "Kanto",
       "location": "Berry Forest",
-      "secondsAgo": 10835,
+      "secondsAgo": 11142,
       "sourceId": 1796839838
     },
     {
@@ -38,15 +27,23 @@
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 9236,
+      "secondsAgo": 9543,
       "sourceId": 1796841437
+    },
+    {
+      "monsterId": 387,
+      "pokemon": "Turtwig",
+      "region": "Sinnoh",
+      "location": "Route 203",
+      "secondsAgo": 1559,
+      "sourceId": 1796849421
     },
     {
       "monsterId": 313,
       "pokemon": "Volbeat",
       "region": "Unova",
       "location": "Route 8",
-      "secondsAgo": 3597,
+      "secondsAgo": 3904,
       "sourceId": 1796847076
     }
   ],
