@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-09T14:50:58.158Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-09T14:56:55.148Z",
+  "swarms": [
+    {
+      "monsterId": 570,
+      "pokemon": "Zorua",
+      "region": "Hoenn",
+      "location": "Route 101",
+      "sourceId": 1796829090,
+      "despawnTimestamp": 1796829090,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-09T15:11:30.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 103,
       "pokemon": "Exeggutor",
       "region": "Kanto",
       "location": "Route 23",
-      "secondsAgo": 14598,
+      "secondsAgo": 14955,
       "sourceId": 1796813260
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 9456,
+      "secondsAgo": 9813,
       "sourceId": 1796818402
-    },
-    {
-      "monsterId": 211,
-      "pokemon": "Qwilfish",
-      "region": "Hoenn",
-      "location": "Route 125",
-      "secondsAgo": 3093,
-      "sourceId": 1796824765
     },
     {
       "monsterId": 288,
       "pokemon": "Vigoroth",
       "region": "Sinnoh",
       "location": "Route 215",
-      "secondsAgo": 4374,
+      "secondsAgo": 4731,
       "sourceId": 1796823484
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 1561,
+      "secondsAgo": 1918,
       "sourceId": 1796826297
     }
   ],
