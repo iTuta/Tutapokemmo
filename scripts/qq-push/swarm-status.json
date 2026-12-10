@@ -1,29 +1,36 @@
 {
-  "fetchedAt": "2026-12-10T15:55:55.378Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-10T16:01:40.505Z",
+  "swarms": [
     {
-      "monsterId": 2,
-      "pokemon": "Ivysaur",
+      "monsterId": 139,
+      "pokemon": "Omastar",
       "region": "Kanto",
-      "location": "Route 5",
-      "secondsAgo": 13033,
-      "sourceId": 1796905122
+      "location": "Liptoo Chamber",
+      "sourceId": 1796919514,
+      "despawnTimestamp": 1796919513,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T16:18:34.000Z",
+      "publishedBy": ""
     },
     {
-      "monsterId": 153,
-      "pokemon": "Bayleef",
+      "monsterId": 131,
+      "pokemon": "Lapras",
       "region": "Johto",
-      "location": "National Park",
-      "secondsAgo": 4791,
-      "sourceId": 1796913364
-    },
+      "location": "Union Cave",
+      "sourceId": 1796919425,
+      "despawnTimestamp": 1796919425,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T16:17:05.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Hoenn",
       "location": "Route 106",
-      "secondsAgo": 6560,
+      "secondsAgo": 6905,
       "sourceId": 1796911595
     },
     {
@@ -31,7 +38,7 @@
       "pokemon": "Heracross",
       "region": "Sinnoh",
       "location": "Route 206",
-      "secondsAgo": 10725,
+      "secondsAgo": 11070,
       "sourceId": 1796907430
     },
     {
@@ -39,7 +46,7 @@
       "pokemon": "Carnivine",
       "region": "Unova",
       "location": "Route 18",
-      "secondsAgo": 1808,
+      "secondsAgo": 2153,
       "sourceId": 1796916347
     }
   ],
