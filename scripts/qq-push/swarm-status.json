@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-10T14:05:52.544Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-10T14:11:06.865Z",
+  "swarms": [
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Hoenn",
+      "location": "Route 106",
+      "sourceId": 1796912494,
+      "despawnTimestamp": 1796912494,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T14:21:34.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 2,
       "pokemon": "Ivysaur",
       "region": "Kanto",
       "location": "Route 5",
-      "secondsAgo": 6431,
+      "secondsAgo": 6745,
       "sourceId": 1796905121
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Croconaw",
       "region": "Johto",
       "location": "Whirl Islands",
-      "secondsAgo": 21892,
+      "secondsAgo": 22206,
       "sourceId": 1796889660
-    },
-    {
-      "monsterId": 351,
-      "pokemon": "Castform",
-      "region": "Hoenn",
-      "location": "Aqua Hideout",
-      "secondsAgo": 3710,
-      "sourceId": 1796907842
     },
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Sinnoh",
       "location": "Route 206",
-      "secondsAgo": 4122,
+      "secondsAgo": 4436,
       "sourceId": 1796907430
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Electabuzz",
       "region": "Unova",
       "location": "Chargestone Cave",
-      "secondsAgo": 6098,
+      "secondsAgo": 6412,
       "sourceId": 1796905454
     }
   ],
