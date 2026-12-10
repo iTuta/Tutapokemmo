@@ -1,21 +1,36 @@
 {
-  "fetchedAt": "2026-12-10T01:01:06.797Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-10T01:05:58.509Z",
+  "swarms": [
     {
-      "monsterId": 4,
-      "pokemon": "Charmander",
+      "monsterId": 6,
+      "pokemon": "Charizard",
       "region": "Kanto",
-      "location": "Route 3",
-      "secondsAgo": 11817,
-      "sourceId": 1796852649
+      "location": "Mt. Ember",
+      "sourceId": 1796866028,
+      "despawnTimestamp": 1796866028,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T01:27:08.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 358,
+      "pokemon": "Chimecho",
+      "region": "Sinnoh",
+      "location": "Acuity Lakefront",
+      "sourceId": 1796866078,
+      "despawnTimestamp": 1796866078,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T01:27:58.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 237,
       "pokemon": "Hitmontop",
       "region": "Johto",
       "location": "Mt. Mortar",
-      "secondsAgo": 4021,
+      "secondsAgo": 4313,
       "sourceId": 1796860445
     },
     {
@@ -23,36 +38,20 @@
       "pokemon": "Dragonite",
       "region": "Hoenn",
       "location": "Route 131",
-      "secondsAgo": 5348,
+      "secondsAgo": 5640,
       "sourceId": 1796859118
-    },
-    {
-      "monsterId": 389,
-      "pokemon": "Torterra",
-      "region": "Sinnoh",
-      "location": "Route 212",
-      "secondsAgo": 7852,
-      "sourceId": 1796856614
-    },
-    {
-      "monsterId": 285,
-      "pokemon": "Shroomish",
-      "region": "Unova",
-      "location": "Pinwheel Forest",
-      "secondsAgo": 13183,
-      "sourceId": 1796851283
     }
   ],
   "alpha": {
-    "monsterId": 546,
-    "pokemon": "Cottonee",
+    "monsterId": 211,
+    "pokemon": "Qwilfish",
     "region": "Unova",
-    "location": "Lostlorn Forest",
-    "sourceId": 1796841980,
-    "despawnTimestamp": 1796859080,
+    "location": "Route 18",
+    "sourceId": 1796852003,
+    "despawnTimestamp": 1796869103,
     "hasValuable": false,
-    "timestampUtc": "2026-12-09T18:46:20.000Z",
-    "timestampRaw": "2026-12-09T18:46:20.000Z",
-    "publishedBy": "Lorenzo"
+    "timestampUtc": "2026-12-09T21:33:23.000Z",
+    "timestampRaw": "2026-12-09T21:33:23.000Z",
+    "publishedBy": ""
   }
 }
