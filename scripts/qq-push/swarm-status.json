@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-10T06:10:52.205Z",
+  "fetchedAt": "2026-12-10T06:15:49.146Z",
   "swarms": [
-    {
-      "monsterId": 122,
-      "pokemon": "Mr. Mime",
-      "region": "Kanto",
-      "location": "Route 21",
-      "sourceId": 1796883140,
-      "despawnTimestamp": 1796883140,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-10T06:12:20.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Johto",
       "location": "Route 36",
       "sourceId": 1796884106,
-      "despawnTimestamp": 1796884105,
+      "despawnTimestamp": 1796884106,
       "hasValuable": false,
       "timestampUtc": "2026-12-10T06:28:26.000Z",
       "publishedBy": ""
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 122,
+      "pokemon": "Mr. Mime",
+      "region": "Kanto",
+      "location": "Route 21",
+      "secondsAgo": 1708,
+      "sourceId": 1796881641
+    },
+    {
       "monsterId": 455,
       "pokemon": "Carnivine",
       "region": "Hoenn",
       "location": "Route 123",
-      "secondsAgo": 1889,
+      "secondsAgo": 2186,
       "sourceId": 1796881163
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Farfetch&#x27;d",
       "region": "Sinnoh",
       "location": "Route 209",
-      "secondsAgo": 3620,
+      "secondsAgo": 3917,
       "sourceId": 1796879432
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Seviper",
       "region": "Unova",
       "location": "Route 1",
-      "secondsAgo": 6403,
+      "secondsAgo": 6700,
       "sourceId": 1796876649
     }
   ],
