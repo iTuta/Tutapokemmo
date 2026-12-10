@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T20:11:06.355Z",
+  "fetchedAt": "2026-12-10T20:15:59.139Z",
   "swarms": [
     {
       "monsterId": 155,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-10T20:21:42.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 128,
-      "pokemon": "Tauros",
-      "region": "Sinnoh",
-      "location": "Valor Lakefront",
-      "sourceId": 1796933474,
-      "despawnTimestamp": 1796933474,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-10T20:11:14.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,7 +19,7 @@
       "pokemon": "Farfetch&#x27;d",
       "region": "Kanto",
       "location": "Route 13",
-      "secondsAgo": 4940,
+      "secondsAgo": 5233,
       "sourceId": 1796928526
     },
     {
@@ -38,15 +27,23 @@
       "pokemon": "Murkrow",
       "region": "Hoenn",
       "location": "Jagged Pass",
-      "secondsAgo": 2129,
-      "sourceId": 1796931337
+      "secondsAgo": 2421,
+      "sourceId": 1796931338
+    },
+    {
+      "monsterId": 128,
+      "pokemon": "Tauros",
+      "region": "Sinnoh",
+      "location": "Valor Lakefront",
+      "secondsAgo": 1784,
+      "sourceId": 1796931975
     },
     {
       "monsterId": 369,
       "pokemon": "Relicanth",
       "region": "Unova",
       "location": "Challenger&#x27;s Cave",
-      "secondsAgo": 7678,
+      "secondsAgo": 7971,
       "sourceId": 1796925788
     }
   ],
