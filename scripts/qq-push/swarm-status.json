@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T08:40:49.121Z",
+  "fetchedAt": "2026-12-10T08:45:52.156Z",
   "swarms": [
     {
       "monsterId": 321,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-10T08:49:25.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 91,
-      "pokemon": "Cloyster",
-      "region": "Hoenn",
-      "location": "Route 133",
-      "sourceId": 1796892318,
-      "despawnTimestamp": 1796892318,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-10T08:45:18.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,15 +19,23 @@
       "pokemon": "Croconaw",
       "region": "Johto",
       "location": "Whirl Islands",
-      "secondsAgo": 2389,
+      "secondsAgo": 2692,
       "sourceId": 1796889660
+    },
+    {
+      "monsterId": 91,
+      "pokemon": "Cloyster",
+      "region": "Hoenn",
+      "location": "Route 133",
+      "secondsAgo": 1533,
+      "sourceId": 1796890819
     },
     {
       "monsterId": 449,
       "pokemon": "Hippopotas",
       "region": "Sinnoh",
       "location": "Maniac Tunnel",
-      "secondsAgo": 2657,
+      "secondsAgo": 2960,
       "sourceId": 1796889392
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Togetic",
       "region": "Unova",
       "location": "Dreamyard",
-      "secondsAgo": 2348,
+      "secondsAgo": 2651,
       "sourceId": 1796889701
     }
   ],
