@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-10T17:01:29.863Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-10T17:06:07.838Z",
+  "swarms": [
+    {
+      "monsterId": 358,
+      "pokemon": "Chimecho",
+      "region": "Hoenn",
+      "location": "Mt. Pyre",
+      "sourceId": 1796923866,
+      "despawnTimestamp": 1796923866,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T17:31:06.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 139,
       "pokemon": "Omastar",
       "region": "Kanto",
       "location": "Liptoo Chamber",
-      "secondsAgo": 3775,
+      "secondsAgo": 4053,
       "sourceId": 1796918314
-    },
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Hoenn",
-      "location": "Route 106",
-      "secondsAgo": 10494,
-      "sourceId": 1796911595
     },
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Sinnoh",
       "location": "Route 206",
-      "secondsAgo": 14659,
+      "secondsAgo": 14937,
       "sourceId": 1796907430
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Carnivine",
       "region": "Unova",
       "location": "Route 18",
-      "secondsAgo": 5743,
+      "secondsAgo": 6021,
       "sourceId": 1796916346
     }
   ],
