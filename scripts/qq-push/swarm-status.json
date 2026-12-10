@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-10T05:05:49.694Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-10T05:10:56.384Z",
+  "swarms": [
+    {
+      "monsterId": 83,
+      "pokemon": "Farfetch&#x27;d",
+      "region": "Sinnoh",
+      "location": "Route 209",
+      "sourceId": 1796880931,
+      "despawnTimestamp": 1796880931,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T05:35:31.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 83,
       "pokemon": "Farfetch&#x27;d",
       "region": "Kanto",
       "location": "Route 13",
-      "secondsAgo": 6596,
+      "secondsAgo": 6903,
       "sourceId": 1796872553
     },
     {
@@ -15,32 +27,24 @@
       "pokemon": "Vigoroth",
       "region": "Johto",
       "location": "Ruins of Alph",
-      "secondsAgo": 7579,
-      "sourceId": 1796871570
+      "secondsAgo": 7885,
+      "sourceId": 1796871571
     },
     {
       "monsterId": 223,
       "pokemon": "Remoraid",
       "region": "Hoenn",
       "location": "Route 108",
-      "secondsAgo": 6730,
-      "sourceId": 1796872419
-    },
-    {
-      "monsterId": 248,
-      "pokemon": "Tyranitar",
-      "region": "Sinnoh",
-      "location": "Stark Mountain",
-      "secondsAgo": 10839,
-      "sourceId": 1796868310
+      "secondsAgo": 7036,
+      "sourceId": 1796872420
     },
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Unova",
       "location": "Route 1",
-      "secondsAgo": 2501,
-      "sourceId": 1796876648
+      "secondsAgo": 2807,
+      "sourceId": 1796876649
     }
   ],
   "alpha": {
