@@ -1,36 +1,21 @@
 {
-  "fetchedAt": "2026-12-10T01:25:53.319Z",
-  "swarms": [
+  "fetchedAt": "2026-12-10T01:31:26.268Z",
+  "swarms": [],
+  "lastSeen": [
     {
       "monsterId": 6,
       "pokemon": "Charizard",
       "region": "Kanto",
       "location": "Mt. Ember",
-      "sourceId": 1796866028,
-      "despawnTimestamp": 1796866028,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-10T01:27:08.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1757,
+      "sourceId": 1796864529
     },
-    {
-      "monsterId": 358,
-      "pokemon": "Chimecho",
-      "region": "Sinnoh",
-      "location": "Acuity Lakefront",
-      "sourceId": 1796866078,
-      "despawnTimestamp": 1796866078,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-10T01:27:58.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
     {
       "monsterId": 237,
       "pokemon": "Hitmontop",
       "region": "Johto",
       "location": "Mt. Mortar",
-      "secondsAgo": 5507,
+      "secondsAgo": 5840,
       "sourceId": 1796860446
     },
     {
@@ -38,8 +23,16 @@
       "pokemon": "Dragonite",
       "region": "Hoenn",
       "location": "Route 131",
-      "secondsAgo": 6835,
+      "secondsAgo": 7168,
       "sourceId": 1796859118
+    },
+    {
+      "monsterId": 358,
+      "pokemon": "Chimecho",
+      "region": "Sinnoh",
+      "location": "Acuity Lakefront",
+      "secondsAgo": 1707,
+      "sourceId": 1796864579
     }
   ],
   "alpha": {
