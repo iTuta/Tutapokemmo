@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-10T19:55:54.771Z",
+  "fetchedAt": "2026-12-10T20:01:58.357Z",
   "swarms": [
+    {
+      "monsterId": 155,
+      "pokemon": "Cyndaquil",
+      "region": "Johto",
+      "location": "Route 33",
+      "sourceId": 1796934102,
+      "despawnTimestamp": 1796934102,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T20:21:42.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 128,
       "pokemon": "Tauros",
       "region": "Sinnoh",
       "location": "Valor Lakefront",
       "sourceId": 1796933474,
-      "despawnTimestamp": 1796933473,
+      "despawnTimestamp": 1796933474,
       "hasValuable": false,
       "timestampUtc": "2026-12-10T20:11:14.000Z",
       "publishedBy": ""
@@ -19,23 +30,15 @@
       "pokemon": "Farfetch&#x27;d",
       "region": "Kanto",
       "location": "Route 13",
-      "secondsAgo": 4028,
+      "secondsAgo": 4392,
       "sourceId": 1796928526
-    },
-    {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Johto",
-      "location": "Union Cave",
-      "secondsAgo": 14328,
-      "sourceId": 1796918226
     },
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
       "region": "Hoenn",
       "location": "Jagged Pass",
-      "secondsAgo": 1217,
+      "secondsAgo": 1581,
       "sourceId": 1796931337
     },
     {
@@ -43,8 +46,8 @@
       "pokemon": "Relicanth",
       "region": "Unova",
       "location": "Challenger&#x27;s Cave",
-      "secondsAgo": 6767,
-      "sourceId": 1796925787
+      "secondsAgo": 7130,
+      "sourceId": 1796925788
     }
   ],
   "alpha": {
