@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-10T09:40:56.531Z",
+  "fetchedAt": "2026-12-10T09:46:03.151Z",
   "swarms": [
-    {
-      "monsterId": 415,
-      "pokemon": "Combee",
-      "region": "Hoenn",
-      "location": "Route 117",
-      "sourceId": 1796895862,
-      "despawnTimestamp": 1796895861,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-10T09:44:22.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 391,
       "pokemon": "Monferno",
       "region": "Sinnoh",
       "location": "Route 211",
       "sourceId": 1796897148,
-      "despawnTimestamp": 1796897147,
+      "despawnTimestamp": 1796897148,
       "hasValuable": false,
       "timestampUtc": "2026-12-10T10:05:48.000Z",
       "publishedBy": ""
@@ -30,7 +19,7 @@
       "pokemon": "Wailord",
       "region": "Kanto",
       "location": "Green Path",
-      "secondsAgo": 4590,
+      "secondsAgo": 4897,
       "sourceId": 1796891066
     },
     {
@@ -38,15 +27,23 @@
       "pokemon": "Croconaw",
       "region": "Johto",
       "location": "Whirl Islands",
-      "secondsAgo": 5996,
+      "secondsAgo": 6303,
       "sourceId": 1796889660
+    },
+    {
+      "monsterId": 415,
+      "pokemon": "Combee",
+      "region": "Hoenn",
+      "location": "Route 117",
+      "secondsAgo": 1600,
+      "sourceId": 1796894363
     },
     {
       "monsterId": 176,
       "pokemon": "Togetic",
       "region": "Unova",
       "location": "Dreamyard",
-      "secondsAgo": 5955,
+      "secondsAgo": 6262,
       "sourceId": 1796889701
     }
   ],
