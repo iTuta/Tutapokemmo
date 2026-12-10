@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-10T03:25:45.769Z",
+  "fetchedAt": "2026-12-10T03:31:03.655Z",
   "swarms": [
-    {
-      "monsterId": 83,
-      "pokemon": "Farfetch&#x27;d",
-      "region": "Kanto",
-      "location": "Route 13",
-      "sourceId": 1796873453,
-      "despawnTimestamp": 1796873452,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-10T03:30:53.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 223,
       "pokemon": "Remoraid",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 83,
+      "pokemon": "Farfetch&#x27;d",
+      "region": "Kanto",
+      "location": "Route 13",
+      "secondsAgo": 910,
+      "sourceId": 1796872553
+    },
+    {
       "monsterId": 288,
       "pokemon": "Vigoroth",
       "region": "Johto",
       "location": "Ruins of Alph",
-      "secondsAgo": 1575,
+      "secondsAgo": 1893,
       "sourceId": 1796871570
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Tyranitar",
       "region": "Sinnoh",
       "location": "Stark Mountain",
-      "secondsAgo": 4835,
+      "secondsAgo": 5153,
       "sourceId": 1796868310
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 21862,
+      "secondsAgo": 22180,
       "sourceId": 1796851283
     }
   ],
