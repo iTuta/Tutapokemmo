@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-10T12:15:57.456Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-10T12:20:57.601Z",
+  "swarms": [
     {
-      "monsterId": 311,
-      "pokemon": "Plusle",
+      "monsterId": 2,
+      "pokemon": "Ivysaur",
       "region": "Kanto",
-      "location": "Route 2",
-      "secondsAgo": 2523,
-      "sourceId": 1796902434
-    },
+      "location": "Route 5",
+      "sourceId": 1796906621,
+      "despawnTimestamp": 1796906620,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T12:43:41.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 159,
       "pokemon": "Croconaw",
       "region": "Johto",
       "location": "Whirl Islands",
-      "secondsAgo": 15297,
+      "secondsAgo": 15597,
       "sourceId": 1796889660
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Combee",
       "region": "Hoenn",
       "location": "Route 117",
-      "secondsAgo": 10595,
+      "secondsAgo": 10895,
       "sourceId": 1796894362
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Monferno",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 9309,
+      "secondsAgo": 9609,
       "sourceId": 1796895648
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Pupitar",
       "region": "Unova",
       "location": "Twist Mountain",
-      "secondsAgo": 8945,
+      "secondsAgo": 9245,
       "sourceId": 1796896012
     }
   ],
