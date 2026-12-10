@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-10T18:01:20.245Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-10T18:05:57.264Z",
+  "swarms": [
+    {
+      "monsterId": 369,
+      "pokemon": "Relicanth",
+      "region": "Unova",
+      "location": "Challenger&#x27;s Cave",
+      "sourceId": 1796927287,
+      "despawnTimestamp": 1796927287,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T18:28:07.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 139,
       "pokemon": "Omastar",
       "region": "Kanto",
       "location": "Liptoo Chamber",
-      "secondsAgo": 7365,
+      "secondsAgo": 7642,
       "sourceId": 1796918315
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Lapras",
       "region": "Johto",
       "location": "Union Cave",
-      "secondsAgo": 7454,
+      "secondsAgo": 7731,
       "sourceId": 1796918226
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Chimecho",
       "region": "Hoenn",
       "location": "Mt. Pyre",
-      "secondsAgo": 3313,
+      "secondsAgo": 3590,
       "sourceId": 1796922367
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Nosepass",
       "region": "Sinnoh",
       "location": "Oreburgh Gate",
-      "secondsAgo": 3120,
+      "secondsAgo": 3397,
       "sourceId": 1796922560
-    },
-    {
-      "monsterId": 455,
-      "pokemon": "Carnivine",
-      "region": "Unova",
-      "location": "Route 18",
-      "secondsAgo": 9333,
-      "sourceId": 1796916347
     }
   ],
   "alpha": {
