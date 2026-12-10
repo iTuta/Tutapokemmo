@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-10T12:40:55.593Z",
+  "fetchedAt": "2026-12-10T12:45:56.864Z",
   "swarms": [
-    {
-      "monsterId": 2,
-      "pokemon": "Ivysaur",
-      "region": "Kanto",
-      "location": "Route 5",
-      "sourceId": 1796906621,
-      "despawnTimestamp": 1796906620,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-10T12:43:41.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 131,
       "pokemon": "Lapras",
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 2,
+      "pokemon": "Ivysaur",
+      "region": "Kanto",
+      "location": "Route 5",
+      "secondsAgo": 1635,
+      "sourceId": 1796905121
+    },
+    {
       "monsterId": 159,
       "pokemon": "Croconaw",
       "region": "Johto",
       "location": "Whirl Islands",
-      "secondsAgo": 16795,
+      "secondsAgo": 17096,
       "sourceId": 1796889660
     },
     {
@@ -49,7 +46,7 @@
       "pokemon": "Monferno",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 10807,
+      "secondsAgo": 11108,
       "sourceId": 1796895648
     }
   ],
