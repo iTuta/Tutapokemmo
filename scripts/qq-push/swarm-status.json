@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-10T23:45:57.544Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-10T23:50:48.041Z",
+  "swarms": [
+    {
+      "monsterId": 257,
+      "pokemon": "Blaziken",
+      "region": "Hoenn",
+      "location": "Magma Hideout",
+      "sourceId": 1796947930,
+      "despawnTimestamp": 1796947930,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-11T00:12:10.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 83,
       "pokemon": "Farfetch&#x27;d",
       "region": "Kanto",
       "location": "Route 13",
-      "secondsAgo": 17831,
-      "sourceId": 1796928526
+      "secondsAgo": 18121,
+      "sourceId": 1796928527
     },
     {
       "monsterId": 358,
       "pokemon": "Chimecho",
       "region": "Johto",
       "location": "Bellchime Trail",
-      "secondsAgo": 4629,
+      "secondsAgo": 4920,
       "sourceId": 1796941728
-    },
-    {
-      "monsterId": 254,
-      "pokemon": "Sceptile",
-      "region": "Hoenn",
-      "location": "Route 119",
-      "secondsAgo": 10471,
-      "sourceId": 1796935886
     },
     {
       "monsterId": 340,
       "pokemon": "Whiscash",
       "region": "Sinnoh",
       "location": "Ravaged Path",
-      "secondsAgo": 6816,
+      "secondsAgo": 7107,
       "sourceId": 1796939541
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Ninjask",
       "region": "Unova",
       "location": "Route 11",
-      "secondsAgo": 9694,
+      "secondsAgo": 9985,
       "sourceId": 1796936663
     }
   ],
