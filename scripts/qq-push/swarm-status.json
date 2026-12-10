@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-10T20:51:00.142Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-10T20:55:50.123Z",
+  "swarms": [
+    {
+      "monsterId": 254,
+      "pokemon": "Sceptile",
+      "region": "Hoenn",
+      "location": "Route 119",
+      "sourceId": 1796937386,
+      "despawnTimestamp": 1796937386,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T21:16:26.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 83,
       "pokemon": "Farfetch&#x27;d",
       "region": "Kanto",
       "location": "Route 13",
-      "secondsAgo": 7334,
+      "secondsAgo": 7624,
       "sourceId": 1796928526
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Cyndaquil",
       "region": "Johto",
       "location": "Route 33",
-      "secondsAgo": 3257,
+      "secondsAgo": 3547,
       "sourceId": 1796932603
-    },
-    {
-      "monsterId": 198,
-      "pokemon": "Murkrow",
-      "region": "Hoenn",
-      "location": "Jagged Pass",
-      "secondsAgo": 4522,
-      "sourceId": 1796931338
     },
     {
       "monsterId": 128,
       "pokemon": "Tauros",
       "region": "Sinnoh",
       "location": "Valor Lakefront",
-      "secondsAgo": 3885,
+      "secondsAgo": 4175,
       "sourceId": 1796931975
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Relicanth",
       "region": "Unova",
       "location": "Challenger&#x27;s Cave",
-      "secondsAgo": 10072,
+      "secondsAgo": 10362,
       "sourceId": 1796925788
     }
   ],
