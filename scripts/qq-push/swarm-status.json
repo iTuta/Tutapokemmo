@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-10T22:25:44.203Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-10T22:31:07.372Z",
+  "swarms": [
     {
-      "monsterId": 155,
-      "pokemon": "Cyndaquil",
+      "monsterId": 358,
+      "pokemon": "Chimecho",
       "region": "Johto",
-      "location": "Route 33",
-      "secondsAgo": 8941,
-      "sourceId": 1796932603
-    },
+      "location": "Bellchime Trail",
+      "sourceId": 1796942627,
+      "despawnTimestamp": 1796942627,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T22:43:47.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 254,
       "pokemon": "Sceptile",
       "region": "Hoenn",
       "location": "Route 119",
-      "secondsAgo": 5657,
+      "secondsAgo": 5980,
       "sourceId": 1796935887
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Whiscash",
       "region": "Sinnoh",
       "location": "Ravaged Path",
-      "secondsAgo": 2003,
+      "secondsAgo": 2326,
       "sourceId": 1796939541
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Ninjask",
       "region": "Unova",
       "location": "Route 11",
-      "secondsAgo": 4881,
+      "secondsAgo": 5204,
       "sourceId": 1796936663
     }
   ],
