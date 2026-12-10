@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-10T02:56:13.530Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-10T03:01:16.331Z",
+  "swarms": [
+    {
+      "monsterId": 288,
+      "pokemon": "Vigoroth",
+      "region": "Johto",
+      "location": "Ruins of Alph",
+      "sourceId": 1796873070,
+      "despawnTimestamp": 1796873070,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T03:24:30.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 6,
       "pokemon": "Charizard",
       "region": "Kanto",
       "location": "Mt. Ember",
-      "secondsAgo": 6844,
+      "secondsAgo": 7147,
       "sourceId": 1796864529
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Johto",
-      "location": "Route 36",
-      "secondsAgo": 3643,
-      "sourceId": 1796867730
     },
     {
       "monsterId": 149,
       "pokemon": "Dragonite",
       "region": "Hoenn",
       "location": "Route 131",
-      "secondsAgo": 12255,
+      "secondsAgo": 12558,
       "sourceId": 1796859118
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Tyranitar",
       "region": "Sinnoh",
       "location": "Stark Mountain",
-      "secondsAgo": 3063,
+      "secondsAgo": 3366,
       "sourceId": 1796868310
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 20090,
-      "sourceId": 1796851283
+      "secondsAgo": 20392,
+      "sourceId": 1796851284
     }
   ],
   "alpha": {
