@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-10T08:21:02.002Z",
+  "fetchedAt": "2026-12-10T08:25:57.256Z",
   "swarms": [
+    {
+      "monsterId": 321,
+      "pokemon": "Wailord",
+      "region": "Kanto",
+      "location": "Green Path",
+      "sourceId": 1796892565,
+      "despawnTimestamp": 1796892565,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-10T08:49:25.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 159,
       "pokemon": "Croconaw",
       "region": "Johto",
       "location": "Whirl Islands",
       "sourceId": 1796891159,
-      "despawnTimestamp": 1796891158,
+      "despawnTimestamp": 1796891159,
       "hasValuable": false,
       "timestampUtc": "2026-12-10T08:25:59.000Z",
       "publishedBy": ""
@@ -18,20 +29,9 @@
       "region": "Hoenn",
       "location": "Route 133",
       "sourceId": 1796892318,
-      "despawnTimestamp": 1796892317,
+      "despawnTimestamp": 1796892318,
       "hasValuable": false,
       "timestampUtc": "2026-12-10T08:45:18.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 449,
-      "pokemon": "Hippopotas",
-      "region": "Sinnoh",
-      "location": "Maniac Tunnel",
-      "sourceId": 1796890891,
-      "despawnTimestamp": 1796890890,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-10T08:21:31.000Z",
       "publishedBy": ""
     },
     {
@@ -40,7 +40,7 @@
       "region": "Unova",
       "location": "Dreamyard",
       "sourceId": 1796891200,
-      "despawnTimestamp": 1796891199,
+      "despawnTimestamp": 1796891200,
       "hasValuable": false,
       "timestampUtc": "2026-12-10T08:26:40.000Z",
       "publishedBy": ""
@@ -48,12 +48,12 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 122,
-      "pokemon": "Mr. Mime",
-      "region": "Kanto",
-      "location": "Route 21",
-      "secondsAgo": 9221,
-      "sourceId": 1796881640
+      "monsterId": 449,
+      "pokemon": "Hippopotas",
+      "region": "Sinnoh",
+      "location": "Maniac Tunnel",
+      "secondsAgo": 1765,
+      "sourceId": 1796889392
     }
   ],
   "alpha": {
