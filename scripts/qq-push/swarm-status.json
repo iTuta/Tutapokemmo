@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-11T08:01:15.907Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-11T08:06:28.478Z",
+  "swarms": [
+    {
+      "monsterId": 438,
+      "pokemon": "Bonsly",
+      "region": "Sinnoh",
+      "location": "Eterna Forest",
+      "sourceId": 1796977603,
+      "despawnTimestamp": 1796977603,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-11T08:26:43.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 4,
       "pokemon": "Charmander",
       "region": "Kanto",
       "location": "Route 3",
-      "secondsAgo": 7032,
+      "secondsAgo": 7345,
       "sourceId": 1796969043
     },
     {
@@ -15,31 +27,23 @@
       "pokemon": "Kirlia",
       "region": "Johto",
       "location": "Route 43",
-      "secondsAgo": 4781,
-      "sourceId": 1796971294
+      "secondsAgo": 5093,
+      "sourceId": 1796971295
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Hoenn",
       "location": "Route 101",
-      "secondsAgo": 8681,
-      "sourceId": 1796967394
-    },
-    {
-      "monsterId": 227,
-      "pokemon": "Skarmory",
-      "region": "Sinnoh",
-      "location": "Route 227",
-      "secondsAgo": 3194,
-      "sourceId": 1796972881
+      "secondsAgo": 8993,
+      "sourceId": 1796967395
     },
     {
       "monsterId": 106,
       "pokemon": "Hitmonlee",
       "region": "Unova",
       "location": "Victory Road",
-      "secondsAgo": 9517,
+      "secondsAgo": 9830,
       "sourceId": 1796966558
     }
   ],
