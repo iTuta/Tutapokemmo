@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-11T03:16:03.300Z",
+  "fetchedAt": "2026-12-11T03:21:28.903Z",
   "swarms": [
-    {
-      "monsterId": 441,
-      "pokemon": "Chatot",
-      "region": "Kanto",
-      "location": "Treasure Beach",
-      "sourceId": 1796959192,
-      "despawnTimestamp": 1796959192,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-11T03:19:52.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
@@ -29,7 +18,7 @@
       "region": "Hoenn",
       "location": "Desert Underpass",
       "sourceId": 1796959897,
-      "despawnTimestamp": 1796959897,
+      "despawnTimestamp": 1796959896,
       "hasValuable": false,
       "timestampUtc": "2026-12-11T03:31:37.000Z",
       "publishedBy": ""
@@ -37,19 +26,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 441,
+      "pokemon": "Chatot",
+      "region": "Kanto",
+      "location": "Treasure Beach",
+      "secondsAgo": 1596,
+      "sourceId": 1796957692
+    },
+    {
       "monsterId": 126,
       "pokemon": "Magmar",
       "region": "Sinnoh",
       "location": "Fuego Ironworks",
-      "secondsAgo": 11635,
-      "sourceId": 1796947328
+      "secondsAgo": 11961,
+      "sourceId": 1796947327
     },
     {
       "monsterId": 457,
       "pokemon": "Lumineon",
       "region": "Unova",
       "location": "Route 17",
-      "secondsAgo": 6483,
+      "secondsAgo": 6808,
       "sourceId": 1796952480
     }
   ],
