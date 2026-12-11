@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T09:31:08.721Z",
+  "fetchedAt": "2026-12-11T09:36:21.566Z",
   "swarms": [
     {
       "monsterId": 200,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-11T09:48:03.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 391,
-      "pokemon": "Monferno",
-      "region": "Sinnoh",
-      "location": "Route 211",
-      "sourceId": 1796981520,
-      "despawnTimestamp": 1796981520,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-11T09:32:00.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,15 +19,23 @@
       "pokemon": "Cacnea",
       "region": "Hoenn",
       "location": "Route 111",
-      "secondsAgo": 3766,
+      "secondsAgo": 4079,
       "sourceId": 1796977702
+    },
+    {
+      "monsterId": 391,
+      "pokemon": "Monferno",
+      "region": "Sinnoh",
+      "location": "Route 211",
+      "secondsAgo": 1760,
+      "sourceId": 1796980021
     },
     {
       "monsterId": 127,
       "pokemon": "Pinsir",
       "region": "Unova",
       "location": "Route 12",
-      "secondsAgo": 5079,
+      "secondsAgo": 5392,
       "sourceId": 1796976389
     }
   ],
