@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-11T01:31:21.620Z",
+  "fetchedAt": "2026-12-11T01:35:52.732Z",
   "swarms": [
-    {
-      "monsterId": 314,
-      "pokemon": "Illumise",
-      "region": "Kanto",
-      "location": "Water Path",
-      "sourceId": 1796952917,
-      "despawnTimestamp": 1796952916,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-11T01:35:17.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 457,
       "pokemon": "Lumineon",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 314,
+      "pokemon": "Illumise",
+      "region": "Kanto",
+      "location": "Water Path",
+      "secondsAgo": 1535,
+      "sourceId": 1796951417
+    },
+    {
       "monsterId": 469,
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 3682,
+      "secondsAgo": 3953,
       "sourceId": 1796948999
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Vaporeon",
       "region": "Hoenn",
       "location": "Route 134",
-      "secondsAgo": 1963,
+      "secondsAgo": 2234,
       "sourceId": 1796950718
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Magmar",
       "region": "Sinnoh",
       "location": "Fuego Ironworks",
-      "secondsAgo": 5354,
+      "secondsAgo": 5625,
       "sourceId": 1796947327
     }
   ],
