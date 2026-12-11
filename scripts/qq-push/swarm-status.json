@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-11T20:25:49.092Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-11T20:31:06.603Z",
+  "swarms": [
+    {
+      "monsterId": 389,
+      "pokemon": "Torterra",
+      "region": "Sinnoh",
+      "location": "Route 212",
+      "sourceId": 1797022221,
+      "despawnTimestamp": 1797022220,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-11T20:50:21.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 161,
       "pokemon": "Sentret",
       "region": "Kanto",
       "location": "Route 1",
-      "secondsAgo": 8317,
-      "sourceId": 1797012432
+      "secondsAgo": 8635,
+      "sourceId": 1797012431
     },
     {
       "monsterId": 370,
       "pokemon": "Luvdisc",
       "region": "Hoenn",
       "location": "Route 132",
-      "secondsAgo": 5051,
+      "secondsAgo": 5368,
       "sourceId": 1797015698
-    },
-    {
-      "monsterId": 455,
-      "pokemon": "Carnivine",
-      "region": "Sinnoh",
-      "location": "Route 225",
-      "secondsAgo": 8390,
-      "sourceId": 1797012359
     },
     {
       "monsterId": 247,
       "pokemon": "Pupitar",
       "region": "Unova",
       "location": "Twist Mountain",
-      "secondsAgo": 3597,
+      "secondsAgo": 3914,
       "sourceId": 1797017152
     }
   ],
