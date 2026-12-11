@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T05:45:58.251Z",
+  "fetchedAt": "2026-12-11T05:50:58.297Z",
   "swarms": [
     {
       "monsterId": 570,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-11T06:01:34.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 106,
-      "pokemon": "Hitmonlee",
-      "region": "Unova",
-      "location": "Victory Road",
-      "sourceId": 1796968058,
-      "despawnTimestamp": 1796968058,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-11T05:47:38.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,7 +19,7 @@
       "pokemon": "Chatot",
       "region": "Kanto",
       "location": "Treasure Beach",
-      "secondsAgo": 10265,
+      "secondsAgo": 10565,
       "sourceId": 1796957693
     },
     {
@@ -38,8 +27,16 @@
       "pokemon": "Starmie",
       "region": "Johto",
       "location": "Cliff Edge Gate",
-      "secondsAgo": 4884,
+      "secondsAgo": 5184,
       "sourceId": 1796963074
+    },
+    {
+      "monsterId": 106,
+      "pokemon": "Hitmonlee",
+      "region": "Unova",
+      "location": "Victory Road",
+      "secondsAgo": 1699,
+      "sourceId": 1796966559
     }
   ],
   "alpha": {
