@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T18:25:53.200Z",
+  "fetchedAt": "2026-12-11T18:31:22.306Z",
   "swarms": [
     {
       "monsterId": 161,
@@ -11,28 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-11T18:32:11.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 455,
-      "pokemon": "Carnivine",
-      "region": "Sinnoh",
-      "location": "Route 225",
-      "sourceId": 1797013858,
-      "despawnTimestamp": 1797013858,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-11T18:30:58.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 212,
-      "pokemon": "Scizor",
-      "region": "Unova",
-      "location": "Route 14",
-      "sourceId": 1797013718,
-      "despawnTimestamp": 1797013718,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-11T18:28:38.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -41,16 +19,32 @@
       "pokemon": "Quilava",
       "region": "Johto",
       "location": "Route 42",
-      "secondsAgo": 4112,
-      "sourceId": 1797009441
+      "secondsAgo": 4442,
+      "sourceId": 1797009440
     },
     {
       "monsterId": 370,
       "pokemon": "Luvdisc",
       "region": "Hoenn",
       "location": "Route 132",
-      "secondsAgo": 7320,
+      "secondsAgo": 7649,
       "sourceId": 1797006233
+    },
+    {
+      "monsterId": 455,
+      "pokemon": "Carnivine",
+      "region": "Sinnoh",
+      "location": "Route 225",
+      "secondsAgo": 1524,
+      "sourceId": 1797012358
+    },
+    {
+      "monsterId": 212,
+      "pokemon": "Scizor",
+      "region": "Unova",
+      "location": "Route 14",
+      "secondsAgo": 1663,
+      "sourceId": 1797012219
     }
   ],
   "alpha": {
