@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-11T06:41:22.223Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-11T06:45:49.305Z",
+  "swarms": [
+    {
+      "monsterId": 281,
+      "pokemon": "Kirlia",
+      "region": "Johto",
+      "location": "Route 43",
+      "sourceId": 1796972794,
+      "despawnTimestamp": 1796972794,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-11T07:06:34.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 4,
       "pokemon": "Charmander",
       "region": "Kanto",
       "location": "Route 3",
-      "secondsAgo": 2238,
+      "secondsAgo": 2505,
       "sourceId": 1796969044
-    },
-    {
-      "monsterId": 121,
-      "pokemon": "Starmie",
-      "region": "Johto",
-      "location": "Cliff Edge Gate",
-      "secondsAgo": 8208,
-      "sourceId": 1796963074
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Hoenn",
       "location": "Route 101",
-      "secondsAgo": 3887,
+      "secondsAgo": 4154,
       "sourceId": 1796967395
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Drifblim",
       "region": "Sinnoh",
       "location": "Route 222",
-      "secondsAgo": 11904,
+      "secondsAgo": 12171,
       "sourceId": 1796959378
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Hitmonlee",
       "region": "Unova",
       "location": "Victory Road",
-      "secondsAgo": 4723,
+      "secondsAgo": 4990,
       "sourceId": 1796966559
     }
   ],
