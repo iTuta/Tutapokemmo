@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T01:20:51.288Z",
+  "fetchedAt": "2026-12-11T01:25:54.454Z",
   "swarms": [
     {
       "monsterId": 314,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-11T01:35:17.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 134,
-      "pokemon": "Vaporeon",
-      "region": "Hoenn",
-      "location": "Route 134",
-      "sourceId": 1796952217,
-      "despawnTimestamp": 1796952217,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-11T01:23:37.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,15 +19,23 @@
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 3051,
-      "sourceId": 1796949000
+      "secondsAgo": 3355,
+      "sourceId": 1796948999
+    },
+    {
+      "monsterId": 134,
+      "pokemon": "Vaporeon",
+      "region": "Hoenn",
+      "location": "Route 134",
+      "secondsAgo": 1636,
+      "sourceId": 1796950718
     },
     {
       "monsterId": 126,
       "pokemon": "Magmar",
       "region": "Sinnoh",
       "location": "Fuego Ironworks",
-      "secondsAgo": 4723,
+      "secondsAgo": 5026,
       "sourceId": 1796947328
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
-      "secondsAgo": 4237,
+      "secondsAgo": 4540,
       "sourceId": 1796947814
     }
   ],
