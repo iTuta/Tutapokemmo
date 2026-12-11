@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-11T13:52:33.252Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-11T13:55:44.459Z",
+  "swarms": [
+    {
+      "monsterId": 317,
+      "pokemon": "Swalot",
+      "region": "Unova",
+      "location": "Route 9",
+      "sourceId": 1796998776,
+      "despawnTimestamp": 1796998775,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-11T14:19:36.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 321,
       "pokemon": "Wailord",
       "region": "Kanto",
       "location": "Green Path",
-      "secondsAgo": 1568,
+      "secondsAgo": 1759,
       "sourceId": 1796995585
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Wailmer",
       "region": "Johto",
       "location": "Route 40",
-      "secondsAgo": 10999,
+      "secondsAgo": 11190,
       "sourceId": 1796986154
     },
     {
@@ -23,16 +35,8 @@
       "pokemon": "Ambipom",
       "region": "Sinnoh",
       "location": "Route 216",
-      "secondsAgo": 7214,
+      "secondsAgo": 7405,
       "sourceId": 1796989939
-    },
-    {
-      "monsterId": 127,
-      "pokemon": "Pinsir",
-      "region": "Unova",
-      "location": "Route 12",
-      "secondsAgo": 20763,
-      "sourceId": 1796976390
     }
   ],
   "alpha": {
