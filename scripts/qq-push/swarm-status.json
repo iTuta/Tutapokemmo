@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-11T22:16:20.432Z",
+  "fetchedAt": "2026-12-11T22:20:53.677Z",
   "swarms": [
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Kanto",
+      "location": "Icefall Cave",
+      "sourceId": 1797028960,
+      "despawnTimestamp": 1797028959,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-11T22:42:40.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 128,
       "pokemon": "Tauros",
       "region": "Sinnoh",
       "location": "Valor Lakefront",
       "sourceId": 1797027745,
-      "despawnTimestamp": 1797027745,
+      "despawnTimestamp": 1797027744,
       "hasValuable": false,
       "timestampUtc": "2026-12-11T22:22:25.000Z",
       "publishedBy": ""
@@ -15,19 +26,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 161,
-      "pokemon": "Sentret",
-      "region": "Kanto",
-      "location": "Route 1",
-      "secondsAgo": 14948,
-      "sourceId": 1797012432
-    },
-    {
       "monsterId": 156,
       "pokemon": "Quilava",
       "region": "Johto",
       "location": "Route 42",
-      "secondsAgo": 17940,
+      "secondsAgo": 18213,
       "sourceId": 1797009440
     },
     {
@@ -35,7 +38,7 @@
       "pokemon": "Magby",
       "region": "Hoenn",
       "location": "Mt. Chimney",
-      "secondsAgo": 6164,
+      "secondsAgo": 6437,
       "sourceId": 1797021216
     },
     {
@@ -43,7 +46,7 @@
       "pokemon": "Carnivine",
       "region": "Unova",
       "location": "Route 18",
-      "secondsAgo": 4507,
+      "secondsAgo": 4780,
       "sourceId": 1797022873
     }
   ],
