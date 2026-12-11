@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-11T13:21:03.684Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-11T13:27:45.717Z",
+  "swarms": [
     {
-      "monsterId": 4,
-      "pokemon": "Charmander",
+      "monsterId": 321,
+      "pokemon": "Wailord",
       "region": "Kanto",
-      "location": "Route 3",
-      "secondsAgo": 26220,
-      "sourceId": 1796969043
-    },
+      "location": "Green Path",
+      "sourceId": 1796997084,
+      "despawnTimestamp": 1796997083,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-11T13:51:24.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 320,
       "pokemon": "Wailmer",
       "region": "Johto",
       "location": "Route 40",
-      "secondsAgo": 9110,
+      "secondsAgo": 9512,
       "sourceId": 1796986153
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Luvdisc",
       "region": "Hoenn",
       "location": "Route 132",
-      "secondsAgo": 1785,
+      "secondsAgo": 2187,
       "sourceId": 1796993478
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Ambipom",
       "region": "Sinnoh",
       "location": "Route 216",
-      "secondsAgo": 5324,
+      "secondsAgo": 5726,
       "sourceId": 1796989939
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Pinsir",
       "region": "Unova",
       "location": "Route 12",
-      "secondsAgo": 18874,
+      "secondsAgo": 19276,
       "sourceId": 1796976389
     }
   ],
