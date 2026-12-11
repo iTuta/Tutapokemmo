@@ -1,28 +1,6 @@
 {
-  "fetchedAt": "2026-12-11T03:31:04.686Z",
+  "fetchedAt": "2026-12-11T03:36:08.740Z",
   "swarms": [
-    {
-      "monsterId": 213,
-      "pokemon": "Shuckle",
-      "region": "Johto",
-      "location": "Cliff Cave",
-      "sourceId": 1796960020,
-      "despawnTimestamp": 1796960019,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-11T03:33:40.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 330,
-      "pokemon": "Flygon",
-      "region": "Hoenn",
-      "location": "Desert Underpass",
-      "sourceId": 1796959897,
-      "despawnTimestamp": 1796959896,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-11T03:31:37.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 426,
       "pokemon": "Drifblim",
@@ -41,15 +19,31 @@
       "pokemon": "Chatot",
       "region": "Kanto",
       "location": "Treasure Beach",
-      "secondsAgo": 2172,
+      "secondsAgo": 2476,
       "sourceId": 1796957692
+    },
+    {
+      "monsterId": 213,
+      "pokemon": "Shuckle",
+      "region": "Johto",
+      "location": "Cliff Cave",
+      "secondsAgo": 1648,
+      "sourceId": 1796958520
+    },
+    {
+      "monsterId": 330,
+      "pokemon": "Flygon",
+      "region": "Hoenn",
+      "location": "Desert Underpass",
+      "secondsAgo": 1771,
+      "sourceId": 1796958397
     },
     {
       "monsterId": 457,
       "pokemon": "Lumineon",
       "region": "Unova",
       "location": "Route 17",
-      "secondsAgo": 7384,
+      "secondsAgo": 7688,
       "sourceId": 1796952480
     }
   ],
