@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-11T05:35:50.473Z",
+  "fetchedAt": "2026-12-11T05:41:01.317Z",
   "swarms": [
+    {
+      "monsterId": 570,
+      "pokemon": "Zorua",
+      "region": "Hoenn",
+      "location": "Route 101",
+      "sourceId": 1796968894,
+      "despawnTimestamp": 1796968894,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-11T06:01:34.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 106,
       "pokemon": "Hitmonlee",
       "region": "Unova",
       "location": "Victory Road",
       "sourceId": 1796968058,
-      "despawnTimestamp": 1796968057,
+      "despawnTimestamp": 1796968058,
       "hasValuable": false,
       "timestampUtc": "2026-12-11T05:47:38.000Z",
       "publishedBy": ""
@@ -19,7 +30,7 @@
       "pokemon": "Chatot",
       "region": "Kanto",
       "location": "Treasure Beach",
-      "secondsAgo": 9658,
+      "secondsAgo": 9969,
       "sourceId": 1796957692
     },
     {
@@ -27,16 +38,8 @@
       "pokemon": "Starmie",
       "region": "Johto",
       "location": "Cliff Edge Gate",
-      "secondsAgo": 4276,
+      "secondsAgo": 4587,
       "sourceId": 1796963074
-    },
-    {
-      "monsterId": 330,
-      "pokemon": "Flygon",
-      "region": "Hoenn",
-      "location": "Desert Underpass",
-      "secondsAgo": 8952,
-      "sourceId": 1796958398
     }
   ],
   "alpha": {
