@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-11T17:10:56.862Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-11T17:20:01.180Z",
+  "swarms": [
+    {
+      "monsterId": 156,
+      "pokemon": "Quilava",
+      "region": "Johto",
+      "location": "Route 42",
+      "sourceId": 1797010940,
+      "despawnTimestamp": 1797010940,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-11T17:42:20.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 348,
       "pokemon": "Armaldo",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 7806,
+      "secondsAgo": 8351,
       "sourceId": 1797001250
-    },
-    {
-      "monsterId": 359,
-      "pokemon": "Absol",
-      "region": "Johto",
-      "location": "Route 28",
-      "secondsAgo": 2670,
-      "sourceId": 1797006386
     },
     {
       "monsterId": 370,
       "pokemon": "Luvdisc",
       "region": "Hoenn",
       "location": "Route 132",
-      "secondsAgo": 2823,
+      "secondsAgo": 3368,
       "sourceId": 1797006233
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Ambipom",
       "region": "Sinnoh",
       "location": "Route 216",
-      "secondsAgo": 19117,
+      "secondsAgo": 19662,
       "sourceId": 1796989939
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Swalot",
       "region": "Unova",
       "location": "Route 9",
-      "secondsAgo": 11780,
-      "sourceId": 1796997276
+      "secondsAgo": 12324,
+      "sourceId": 1796997277
     }
   ],
   "alpha": {
