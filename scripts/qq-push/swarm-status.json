@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-12T12:41:16.380Z",
+  "fetchedAt": "2026-12-12T12:46:04.642Z",
   "swarms": [
-    {
-      "monsterId": 161,
-      "pokemon": "Sentret",
-      "region": "Kanto",
-      "location": "Route 1",
-      "sourceId": 1797079378,
-      "despawnTimestamp": 1797079378,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-12T12:42:58.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 161,
+      "pokemon": "Sentret",
+      "region": "Kanto",
+      "location": "Route 1",
+      "secondsAgo": 1686,
+      "sourceId": 1797077878
+    },
+    {
       "monsterId": 143,
       "pokemon": "Snorlax",
       "region": "Johto",
       "location": "Victory Road",
-      "secondsAgo": 4025,
+      "secondsAgo": 4313,
       "sourceId": 1797075251
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Castform",
       "region": "Sinnoh",
       "location": "Route 210",
-      "secondsAgo": 2129,
+      "secondsAgo": 2417,
       "sourceId": 1797077147
     },
     {
@@ -46,8 +43,8 @@
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 13621,
-      "sourceId": 1797065655
+      "secondsAgo": 13910,
+      "sourceId": 1797065654
     }
   ],
   "alpha": {
