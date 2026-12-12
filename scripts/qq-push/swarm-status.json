@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-12T08:21:15.067Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-12T08:25:42.324Z",
+  "swarms": [
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Johto",
+      "location": "Union Cave",
+      "sourceId": 1797065405,
+      "despawnTimestamp": 1797065405,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T08:50:05.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 211,
       "pokemon": "Qwilfish",
       "region": "Kanto",
       "location": "Route 20",
-      "secondsAgo": 6431,
+      "secondsAgo": 6698,
       "sourceId": 1797057244
-    },
-    {
-      "monsterId": 227,
-      "pokemon": "Skarmory",
-      "region": "Johto",
-      "location": "Route 26",
-      "secondsAgo": 2601,
-      "sourceId": 1797061074
     },
     {
       "monsterId": 453,
       "pokemon": "Croagunk",
       "region": "Hoenn",
       "location": "Route 121",
-      "secondsAgo": 4333,
+      "secondsAgo": 4600,
       "sourceId": 1797059342
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Cherrim",
       "region": "Sinnoh",
       "location": "Lake Verity",
-      "secondsAgo": 3493,
+      "secondsAgo": 3760,
       "sourceId": 1797060182
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Carnivine",
       "region": "Unova",
       "location": "Route 18",
-      "secondsAgo": 9400,
+      "secondsAgo": 9667,
       "sourceId": 1797054275
     }
   ],
