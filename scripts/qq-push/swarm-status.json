@@ -1,38 +1,50 @@
 {
-  "fetchedAt": "2026-12-12T15:50:57.840Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-12T15:55:48.100Z",
+  "swarms": [
+    {
+      "monsterId": 200,
+      "pokemon": "Misdreavus",
+      "region": "Hoenn",
+      "location": "Route 122",
+      "sourceId": 1797092409,
+      "despawnTimestamp": 1797092409,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T16:20:09.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 5463,
-      "sourceId": 1797085194
+      "secondsAgo": 5753,
+      "sourceId": 1797085195
     },
     {
-      "monsterId": 376,
-      "pokemon": "Metagross",
-      "region": "Hoenn",
-      "location": "Meteor Falls",
-      "secondsAgo": 11981,
-      "sourceId": 1797078676
+      "monsterId": 143,
+      "pokemon": "Snorlax",
+      "region": "Johto",
+      "location": "Victory Road",
+      "secondsAgo": 15696,
+      "sourceId": 1797075252
     },
     {
       "monsterId": 438,
       "pokemon": "Bonsly",
       "region": "Sinnoh",
       "location": "Eterna Forest",
-      "secondsAgo": 3602,
-      "sourceId": 1797087055
+      "secondsAgo": 3892,
+      "sourceId": 1797087056
     },
     {
       "monsterId": 430,
       "pokemon": "Honchkrow",
       "region": "Unova",
       "location": "Celestial Tower",
-      "secondsAgo": 5082,
-      "sourceId": 1797085575
+      "secondsAgo": 5372,
+      "sourceId": 1797085576
     }
   ],
   "alpha": {
@@ -45,6 +57,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-12T11:10:25.000Z",
     "timestampRaw": "2026-12-12T11:10:25.000Z",
-    "publishedBy": ""
+    "publishedBy": "Drdevilplayz"
   }
 }
