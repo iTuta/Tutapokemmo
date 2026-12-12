@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-12T11:31:22.055Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-12T11:35:49.219Z",
+  "swarms": [
+    {
+      "monsterId": 143,
+      "pokemon": "Snorlax",
+      "region": "Johto",
+      "location": "Victory Road",
+      "sourceId": 1797076751,
+      "despawnTimestamp": 1797076750,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T11:59:11.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 135,
       "pokemon": "Jolteon",
       "region": "Kanto",
       "location": "Ruin Valley",
-      "secondsAgo": 9234,
+      "secondsAgo": 9501,
       "sourceId": 1797065848
-    },
-    {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Johto",
-      "location": "Union Cave",
-      "secondsAgo": 11176,
-      "sourceId": 1797063906
     },
     {
       "monsterId": 258,
       "pokemon": "Mudkip",
       "region": "Hoenn",
       "location": "Route 104",
-      "secondsAgo": 4949,
+      "secondsAgo": 5216,
       "sourceId": 1797070133
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Croagunk",
       "region": "Sinnoh",
       "location": "Route 212",
-      "secondsAgo": 6429,
+      "secondsAgo": 6696,
       "sourceId": 1797068653
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 9427,
+      "secondsAgo": 9694,
       "sourceId": 1797065655
     }
   ],
