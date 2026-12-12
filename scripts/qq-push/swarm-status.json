@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-12T17:05:53.458Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-12T17:10:50.577Z",
+  "swarms": [
+    {
+      "monsterId": 479,
+      "pokemon": "Rotom",
+      "region": "Sinnoh",
+      "location": "Old Chateau",
+      "sourceId": 1797096767,
+      "despawnTimestamp": 1797096767,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T17:32:47.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 9958,
+      "secondsAgo": 10255,
       "sourceId": 1797085195
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Snorlax",
       "region": "Johto",
       "location": "Victory Road",
-      "secondsAgo": 19902,
+      "secondsAgo": 20199,
       "sourceId": 1797075251
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Misdreavus",
       "region": "Hoenn",
       "location": "Route 122",
-      "secondsAgo": 4244,
+      "secondsAgo": 4541,
       "sourceId": 1797090909
-    },
-    {
-      "monsterId": 438,
-      "pokemon": "Bonsly",
-      "region": "Sinnoh",
-      "location": "Eterna Forest",
-      "secondsAgo": 8097,
-      "sourceId": 1797087056
     },
     {
       "monsterId": 430,
       "pokemon": "Honchkrow",
       "region": "Unova",
       "location": "Celestial Tower",
-      "secondsAgo": 9577,
+      "secondsAgo": 9874,
       "sourceId": 1797085576
     }
   ],
