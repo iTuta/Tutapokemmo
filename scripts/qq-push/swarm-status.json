@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-12T08:55:57.948Z",
+  "fetchedAt": "2026-12-12T09:01:05.177Z",
   "swarms": [
+    {
+      "monsterId": 135,
+      "pokemon": "Jolteon",
+      "region": "Kanto",
+      "location": "Ruin Valley",
+      "sourceId": 1797067347,
+      "despawnTimestamp": 1797067347,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T09:22:27.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 148,
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
       "sourceId": 1797067154,
-      "despawnTimestamp": 1797067153,
+      "despawnTimestamp": 1797067154,
       "hasValuable": false,
       "timestampUtc": "2026-12-12T09:19:14.000Z",
       "publishedBy": ""
@@ -15,35 +26,27 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 211,
-      "pokemon": "Qwilfish",
-      "region": "Kanto",
-      "location": "Route 20",
-      "secondsAgo": 8514,
-      "sourceId": 1797057243
-    },
-    {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Johto",
       "location": "Union Cave",
-      "secondsAgo": 1852,
-      "sourceId": 1797063905
+      "secondsAgo": 2159,
+      "sourceId": 1797063906
     },
     {
       "monsterId": 453,
       "pokemon": "Croagunk",
       "region": "Hoenn",
       "location": "Route 121",
-      "secondsAgo": 6416,
-      "sourceId": 1797059341
+      "secondsAgo": 6723,
+      "sourceId": 1797059342
     },
     {
       "monsterId": 421,
       "pokemon": "Cherrim",
       "region": "Sinnoh",
       "location": "Lake Verity",
-      "secondsAgo": 5575,
+      "secondsAgo": 5883,
       "sourceId": 1797060182
     }
   ],
