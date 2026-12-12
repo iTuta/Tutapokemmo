@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-12T23:10:52.982Z",
+  "fetchedAt": "2026-12-12T23:15:57.559Z",
   "swarms": [
+    {
+      "monsterId": 211,
+      "pokemon": "Qwilfish",
+      "region": "Hoenn",
+      "location": "Route 125",
+      "sourceId": 1797118604,
+      "despawnTimestamp": 1797118603,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T23:36:44.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 285,
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
       "sourceId": 1797117783,
-      "despawnTimestamp": 1797117782,
+      "despawnTimestamp": 1797117783,
       "hasValuable": false,
       "timestampUtc": "2026-12-12T23:23:03.000Z",
       "publishedBy": ""
@@ -19,31 +30,23 @@
       "pokemon": "Houndoom",
       "region": "Kanto",
       "location": "Kindle Road",
-      "secondsAgo": 6672,
-      "sourceId": 1797110380
+      "secondsAgo": 6976,
+      "sourceId": 1797110381
     },
     {
       "monsterId": 372,
       "pokemon": "Shelgon",
       "region": "Johto",
       "location": "Dragon&#x27;s Den",
-      "secondsAgo": 5176,
+      "secondsAgo": 5481,
       "sourceId": 1797111876
-    },
-    {
-      "monsterId": 429,
-      "pokemon": "Mismagius",
-      "region": "Hoenn",
-      "location": "Route 122",
-      "secondsAgo": 13479,
-      "sourceId": 1797103573
     },
     {
       "monsterId": 391,
       "pokemon": "Monferno",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 3111,
+      "secondsAgo": 3416,
       "sourceId": 1797113941
     }
   ],
