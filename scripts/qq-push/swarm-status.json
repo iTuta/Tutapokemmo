@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-12T23:05:43.663Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-12T23:10:52.982Z",
+  "swarms": [
+    {
+      "monsterId": 285,
+      "pokemon": "Shroomish",
+      "region": "Unova",
+      "location": "Pinwheel Forest",
+      "sourceId": 1797117783,
+      "despawnTimestamp": 1797117782,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T23:23:03.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 229,
       "pokemon": "Houndoom",
       "region": "Kanto",
       "location": "Kindle Road",
-      "secondsAgo": 6363,
+      "secondsAgo": 6672,
       "sourceId": 1797110380
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Shelgon",
       "region": "Johto",
       "location": "Dragon&#x27;s Den",
-      "secondsAgo": 4867,
+      "secondsAgo": 5176,
       "sourceId": 1797111876
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Mismagius",
       "region": "Hoenn",
       "location": "Route 122",
-      "secondsAgo": 13170,
+      "secondsAgo": 13479,
       "sourceId": 1797103573
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Monferno",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 2802,
+      "secondsAgo": 3111,
       "sourceId": 1797113941
-    },
-    {
-      "monsterId": 241,
-      "pokemon": "Miltank",
-      "region": "Unova",
-      "location": "Village Bridge",
-      "secondsAgo": 6870,
-      "sourceId": 1797109873
     }
   ],
   "alpha": {
