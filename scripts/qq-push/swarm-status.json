@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-12T03:16:10.333Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-12T03:21:21.197Z",
+  "swarms": [
+    {
+      "monsterId": 256,
+      "pokemon": "Combusken",
+      "region": "Hoenn",
+      "location": "Route 114",
+      "sourceId": 1797047176,
+      "despawnTimestamp": 1797047176,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T03:46:16.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 312,
       "pokemon": "Minun",
       "region": "Kanto",
       "location": "Route 22",
-      "secondsAgo": 3114,
+      "secondsAgo": 3425,
       "sourceId": 1797042256
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Wailmer",
       "region": "Johto",
       "location": "Route 40",
-      "secondsAgo": 4560,
+      "secondsAgo": 4871,
       "sourceId": 1797040810
-    },
-    {
-      "monsterId": 240,
-      "pokemon": "Magby",
-      "region": "Hoenn",
-      "location": "Mt. Chimney",
-      "secondsAgo": 24154,
-      "sourceId": 1797021216
     },
     {
       "monsterId": 357,
       "pokemon": "Tropius",
       "region": "Unova",
       "location": "Route 18",
-      "secondsAgo": 9611,
+      "secondsAgo": 9922,
       "sourceId": 1797035759
     }
   ],
