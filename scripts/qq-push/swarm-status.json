@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T12:25:49.364Z",
+  "fetchedAt": "2026-12-12T12:31:00.458Z",
   "swarms": [
     {
       "monsterId": 161,
@@ -7,20 +7,9 @@
       "region": "Kanto",
       "location": "Route 1",
       "sourceId": 1797079378,
-      "despawnTimestamp": 1797079378,
+      "despawnTimestamp": 1797079377,
       "hasValuable": false,
       "timestampUtc": "2026-12-12T12:42:58.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 351,
-      "pokemon": "Castform",
-      "region": "Sinnoh",
-      "location": "Route 210",
-      "sourceId": 1797078646,
-      "despawnTimestamp": 1797078646,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-12T12:30:46.000Z",
       "publishedBy": ""
     }
   ],
@@ -30,7 +19,7 @@
       "pokemon": "Snorlax",
       "region": "Johto",
       "location": "Victory Road",
-      "secondsAgo": 3098,
+      "secondsAgo": 3409,
       "sourceId": 1797075251
     },
     {
@@ -38,15 +27,23 @@
       "pokemon": "Mudkip",
       "region": "Hoenn",
       "location": "Route 104",
-      "secondsAgo": 8216,
+      "secondsAgo": 8527,
       "sourceId": 1797070133
+    },
+    {
+      "monsterId": 351,
+      "pokemon": "Castform",
+      "region": "Sinnoh",
+      "location": "Route 210",
+      "secondsAgo": 1513,
+      "sourceId": 1797077147
     },
     {
       "monsterId": 148,
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 12694,
+      "secondsAgo": 13005,
       "sourceId": 1797065655
     }
   ],
