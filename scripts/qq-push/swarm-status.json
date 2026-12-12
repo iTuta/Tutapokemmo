@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-12T06:31:04.214Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-12T06:35:51.176Z",
+  "swarms": [
     {
-      "monsterId": 121,
-      "pokemon": "Starmie",
+      "monsterId": 211,
+      "pokemon": "Qwilfish",
       "region": "Kanto",
-      "location": "Seven Island",
-      "secondsAgo": 5624,
-      "sourceId": 1797051440
-    },
+      "location": "Route 20",
+      "sourceId": 1797058743,
+      "despawnTimestamp": 1797058743,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T06:59:03.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 300,
       "pokemon": "Skitty",
       "region": "Johto",
       "location": "Route 35",
-      "secondsAgo": 2995,
+      "secondsAgo": 3282,
       "sourceId": 1797054069
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Swampert",
       "region": "Hoenn",
       "location": "Route 109",
-      "secondsAgo": 4265,
+      "secondsAgo": 4552,
       "sourceId": 1797052799
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
-      "secondsAgo": 20313,
+      "secondsAgo": 20600,
       "sourceId": 1797036751
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Carnivine",
       "region": "Unova",
       "location": "Route 18",
-      "secondsAgo": 2789,
+      "secondsAgo": 3076,
       "sourceId": 1797054275
     }
   ],
