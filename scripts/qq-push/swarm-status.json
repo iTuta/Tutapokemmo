@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-12T09:41:04.137Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-12T09:45:54.629Z",
+  "swarms": [
+    {
+      "monsterId": 453,
+      "pokemon": "Croagunk",
+      "region": "Sinnoh",
+      "location": "Route 212",
+      "sourceId": 1797070152,
+      "despawnTimestamp": 1797070151,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T10:09:12.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 135,
       "pokemon": "Jolteon",
       "region": "Kanto",
       "location": "Ruin Valley",
-      "secondsAgo": 2616,
-      "sourceId": 1797065848
+      "secondsAgo": 2907,
+      "sourceId": 1797065847
     },
     {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Johto",
       "location": "Union Cave",
-      "secondsAgo": 4558,
+      "secondsAgo": 4848,
       "sourceId": 1797063906
     },
     {
@@ -23,16 +35,8 @@
       "pokemon": "Croagunk",
       "region": "Hoenn",
       "location": "Route 121",
-      "secondsAgo": 9122,
+      "secondsAgo": 9412,
       "sourceId": 1797059342
-    },
-    {
-      "monsterId": 421,
-      "pokemon": "Cherrim",
-      "region": "Sinnoh",
-      "location": "Lake Verity",
-      "secondsAgo": 8282,
-      "sourceId": 1797060182
     }
   ],
   "alpha": {
