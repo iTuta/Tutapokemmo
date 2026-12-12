@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T03:36:15.952Z",
+  "fetchedAt": "2026-12-12T03:40:53.381Z",
   "swarms": [
     {
       "monsterId": 256,
@@ -7,7 +7,7 @@
       "region": "Hoenn",
       "location": "Route 114",
       "sourceId": 1797047176,
-      "despawnTimestamp": 1797047175,
+      "despawnTimestamp": 1797047176,
       "hasValuable": false,
       "timestampUtc": "2026-12-12T03:46:16.000Z",
       "publishedBy": ""
@@ -18,7 +18,7 @@
       "region": "Unova",
       "location": "Route 8",
       "sourceId": 1797047443,
-      "despawnTimestamp": 1797047442,
+      "despawnTimestamp": 1797047443,
       "hasValuable": false,
       "timestampUtc": "2026-12-12T03:50:43.000Z",
       "publishedBy": ""
@@ -30,16 +30,24 @@
       "pokemon": "Minun",
       "region": "Kanto",
       "location": "Route 22",
-      "secondsAgo": 4320,
-      "sourceId": 1797042255
+      "secondsAgo": 4597,
+      "sourceId": 1797042256
     },
     {
       "monsterId": 320,
       "pokemon": "Wailmer",
       "region": "Johto",
       "location": "Route 40",
-      "secondsAgo": 5765,
+      "secondsAgo": 6043,
       "sourceId": 1797040810
+    },
+    {
+      "monsterId": 448,
+      "pokemon": "Lucario",
+      "region": "Sinnoh",
+      "location": "Iron Island",
+      "secondsAgo": 10102,
+      "sourceId": 1797036751
     }
   ],
   "alpha": {
