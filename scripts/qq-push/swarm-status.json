@@ -1,36 +1,13 @@
 {
-  "fetchedAt": "2026-12-12T03:45:48.765Z",
-  "swarms": [
-    {
-      "monsterId": 256,
-      "pokemon": "Combusken",
-      "region": "Hoenn",
-      "location": "Route 114",
-      "sourceId": 1797047176,
-      "despawnTimestamp": 1797047175,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-12T03:46:16.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 313,
-      "pokemon": "Volbeat",
-      "region": "Unova",
-      "location": "Route 8",
-      "sourceId": 1797047443,
-      "despawnTimestamp": 1797047442,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-12T03:50:43.000Z",
-      "publishedBy": ""
-    }
-  ],
+  "fetchedAt": "2026-12-12T03:50:53.537Z",
+  "swarms": [],
   "lastSeen": [
     {
       "monsterId": 312,
       "pokemon": "Minun",
       "region": "Kanto",
       "location": "Route 22",
-      "secondsAgo": 4892,
+      "secondsAgo": 5197,
       "sourceId": 1797042256
     },
     {
@@ -38,16 +15,32 @@
       "pokemon": "Wailmer",
       "region": "Johto",
       "location": "Route 40",
-      "secondsAgo": 6338,
+      "secondsAgo": 6643,
       "sourceId": 1797040810
+    },
+    {
+      "monsterId": 256,
+      "pokemon": "Combusken",
+      "region": "Hoenn",
+      "location": "Route 114",
+      "secondsAgo": 1776,
+      "sourceId": 1797045677
     },
     {
       "monsterId": 448,
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
-      "secondsAgo": 10398,
-      "sourceId": 1797036750
+      "secondsAgo": 10702,
+      "sourceId": 1797036751
+    },
+    {
+      "monsterId": 313,
+      "pokemon": "Volbeat",
+      "region": "Unova",
+      "location": "Route 8",
+      "secondsAgo": 1510,
+      "sourceId": 1797045943
     }
   ],
   "alpha": {
