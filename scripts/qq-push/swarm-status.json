@@ -1,38 +1,42 @@
 {
-  "fetchedAt": "2026-12-12T19:05:51.426Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-12T19:11:25.701Z",
+  "swarms": [
+    {
+      "monsterId": 288,
+      "pokemon": "Vigoroth",
+      "region": "Sinnoh",
+      "location": "Route 215",
+      "sourceId": 1797104063,
+      "despawnTimestamp": 1797104063,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T19:34:23.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Johto",
       "location": "Bell Tower",
-      "secondsAgo": 3243,
-      "sourceId": 1797099108
+      "secondsAgo": 3578,
+      "sourceId": 1797099107
     },
     {
       "monsterId": 200,
       "pokemon": "Misdreavus",
       "region": "Hoenn",
       "location": "Route 122",
-      "secondsAgo": 11441,
-      "sourceId": 1797090910
-    },
-    {
-      "monsterId": 479,
-      "pokemon": "Rotom",
-      "region": "Sinnoh",
-      "location": "Old Chateau",
-      "secondsAgo": 7083,
-      "sourceId": 1797095268
+      "secondsAgo": 11776,
+      "sourceId": 1797090909
     },
     {
       "monsterId": 115,
       "pokemon": "Kangaskhan",
       "region": "Unova",
       "location": "Wellspring Cave",
-      "secondsAgo": 3200,
-      "sourceId": 1797099151
+      "secondsAgo": 3535,
+      "sourceId": 1797099150
     }
   ],
   "alpha": {
