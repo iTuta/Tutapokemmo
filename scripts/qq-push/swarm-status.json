@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-12T12:15:51.064Z",
+  "fetchedAt": "2026-12-12T12:20:57.455Z",
   "swarms": [
+    {
+      "monsterId": 161,
+      "pokemon": "Sentret",
+      "region": "Kanto",
+      "location": "Route 1",
+      "sourceId": 1797079378,
+      "despawnTimestamp": 1797079377,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T12:42:58.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 351,
       "pokemon": "Castform",
@@ -15,27 +26,19 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 135,
-      "pokemon": "Jolteon",
-      "region": "Kanto",
-      "location": "Ruin Valley",
-      "secondsAgo": 11903,
-      "sourceId": 1797065848
-    },
-    {
       "monsterId": 143,
       "pokemon": "Snorlax",
       "region": "Johto",
       "location": "Victory Road",
-      "secondsAgo": 2499,
-      "sourceId": 1797075252
+      "secondsAgo": 2806,
+      "sourceId": 1797075251
     },
     {
       "monsterId": 258,
       "pokemon": "Mudkip",
       "region": "Hoenn",
       "location": "Route 104",
-      "secondsAgo": 7618,
+      "secondsAgo": 7924,
       "sourceId": 1797070133
     },
     {
@@ -43,7 +46,7 @@
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 12096,
+      "secondsAgo": 12402,
       "sourceId": 1797065655
     }
   ],
