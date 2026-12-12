@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-12T14:16:11.389Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-12T14:21:20.129Z",
+  "swarms": [
     {
-      "monsterId": 161,
-      "pokemon": "Sentret",
+      "monsterId": 242,
+      "pokemon": "Blissey",
       "region": "Kanto",
-      "location": "Route 1",
-      "secondsAgo": 7092,
-      "sourceId": 1797077879
-    },
+      "location": "Three Island",
+      "sourceId": 1797086694,
+      "despawnTimestamp": 1797086694,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T14:44:54.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 143,
       "pokemon": "Snorlax",
       "region": "Johto",
       "location": "Victory Road",
-      "secondsAgo": 9720,
-      "sourceId": 1797075251
+      "secondsAgo": 10028,
+      "sourceId": 1797075252
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 6294,
+      "secondsAgo": 6603,
       "sourceId": 1797078677
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Castform",
       "region": "Sinnoh",
       "location": "Route 210",
-      "secondsAgo": 7824,
+      "secondsAgo": 8133,
       "sourceId": 1797077147
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Illumise",
       "region": "Unova",
       "location": "Moor of Icirrus",
-      "secondsAgo": 4505,
+      "secondsAgo": 4814,
       "sourceId": 1797080466
     }
   ],
