@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-12T17:16:10.564Z",
+  "fetchedAt": "2026-12-12T17:21:01.732Z",
   "swarms": [
+    {
+      "monsterId": 242,
+      "pokemon": "Blissey",
+      "region": "Kanto",
+      "location": "Three Island",
+      "sourceId": 1797097429,
+      "despawnTimestamp": 1797097429,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T17:43:49.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 479,
       "pokemon": "Rotom",
@@ -15,19 +26,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 242,
-      "pokemon": "Blissey",
-      "region": "Kanto",
-      "location": "Three Island",
-      "secondsAgo": 10575,
-      "sourceId": 1797085195
-    },
-    {
       "monsterId": 143,
       "pokemon": "Snorlax",
       "region": "Johto",
       "location": "Victory Road",
-      "secondsAgo": 20519,
+      "secondsAgo": 20810,
       "sourceId": 1797075251
     },
     {
@@ -35,7 +38,7 @@
       "pokemon": "Misdreavus",
       "region": "Hoenn",
       "location": "Route 122",
-      "secondsAgo": 4861,
+      "secondsAgo": 5152,
       "sourceId": 1797090909
     },
     {
@@ -43,7 +46,7 @@
       "pokemon": "Honchkrow",
       "region": "Unova",
       "location": "Celestial Tower",
-      "secondsAgo": 10194,
+      "secondsAgo": 10485,
       "sourceId": 1797085576
     }
   ],
