@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-12T14:40:51.652Z",
+  "fetchedAt": "2026-12-12T14:45:54.234Z",
   "swarms": [
-    {
-      "monsterId": 242,
-      "pokemon": "Blissey",
-      "region": "Kanto",
-      "location": "Three Island",
-      "sourceId": 1797086694,
-      "despawnTimestamp": 1797086694,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-12T14:44:54.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 430,
       "pokemon": "Honchkrow",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 242,
+      "pokemon": "Blissey",
+      "region": "Kanto",
+      "location": "Three Island",
+      "secondsAgo": 1559,
+      "sourceId": 1797085195
+    },
+    {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 7774,
+      "secondsAgo": 8077,
       "sourceId": 1797078677
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Castform",
       "region": "Sinnoh",
       "location": "Route 210",
-      "secondsAgo": 9304,
+      "secondsAgo": 9607,
       "sourceId": 1797077147
     }
   ],
