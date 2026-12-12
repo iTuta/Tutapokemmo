@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-12T21:11:01.492Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-12T21:16:14.485Z",
+  "swarms": [
+    {
+      "monsterId": 241,
+      "pokemon": "Miltank",
+      "region": "Unova",
+      "location": "Village Bridge",
+      "sourceId": 1797111372,
+      "despawnTimestamp": 1797111372,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-12T21:36:12.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 13931,
+      "secondsAgo": 14244,
       "sourceId": 1797095930
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Volcarona",
       "region": "Johto",
       "location": "Bell Tower",
-      "secondsAgo": 10753,
+      "secondsAgo": 11066,
       "sourceId": 1797099108
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Mismagius",
       "region": "Hoenn",
       "location": "Route 122",
-      "secondsAgo": 6288,
+      "secondsAgo": 6601,
       "sourceId": 1797103573
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Vigoroth",
       "region": "Sinnoh",
       "location": "Route 215",
-      "secondsAgo": 7297,
+      "secondsAgo": 7610,
       "sourceId": 1797102564
-    },
-    {
-      "monsterId": 115,
-      "pokemon": "Kangaskhan",
-      "region": "Unova",
-      "location": "Wellspring Cave",
-      "secondsAgo": 10710,
-      "sourceId": 1797099151
     }
   ],
   "alpha": {
