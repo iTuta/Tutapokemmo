@@ -1,46 +1,53 @@
 {
-  "fetchedAt": "2026-12-13T16:45:47.975Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-13T16:51:06.160Z",
+  "swarms": [
+    {
+      "monsterId": 392,
+      "pokemon": "Infernape",
+      "region": "Sinnoh",
+      "location": "Route 221",
+      "sourceId": 1797181938,
+      "despawnTimestamp": 1797181938,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T17:12:18.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 311,
+      "pokemon": "Plusle",
+      "region": "Unova",
+      "location": "Route 5",
+      "sourceId": 1797182107,
+      "despawnTimestamp": 1797182107,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T17:15:07.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 229,
       "pokemon": "Houndoom",
       "region": "Kanto",
       "location": "Kindle Road",
-      "secondsAgo": 17239,
-      "sourceId": 1797163108
+      "secondsAgo": 17557,
+      "sourceId": 1797163109
     },
     {
       "monsterId": 339,
       "pokemon": "Barboach",
       "region": "Johto",
       "location": "Slowpoke Well",
-      "secondsAgo": 4298,
-      "sourceId": 1797176049
+      "secondsAgo": 4616,
+      "sourceId": 1797176050
     },
     {
       "monsterId": 107,
       "pokemon": "Hitmonchan",
       "region": "Hoenn",
       "location": "Fiery Path",
-      "secondsAgo": 6713,
-      "sourceId": 1797173634
-    },
-    {
-      "monsterId": 412,
-      "pokemon": "Burmy",
-      "region": "Sinnoh",
-      "location": "Route 202",
-      "secondsAgo": 8675,
-      "sourceId": 1797171672
-    },
-    {
-      "monsterId": 291,
-      "pokemon": "Ninjask",
-      "region": "Unova",
-      "location": "Route 11",
-      "secondsAgo": 9378,
-      "sourceId": 1797170969
+      "secondsAgo": 7031,
+      "sourceId": 1797173635
     }
   ],
   "alpha": {
