@@ -1,44 +1,36 @@
 {
-  "fetchedAt": "2026-12-13T07:45:51.607Z",
+  "fetchedAt": "2026-12-13T07:50:50.824Z",
   "swarms": [
+    {
+      "monsterId": 137,
+      "pokemon": "Porygon",
+      "region": "Kanto",
+      "location": "Pokemon Mansion",
+      "sourceId": 1797149546,
+      "despawnTimestamp": 1797149546,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T08:12:26.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 479,
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
       "sourceId": 1797148442,
-      "despawnTimestamp": 1797148442,
+      "despawnTimestamp": 1797148441,
       "hasValuable": false,
       "timestampUtc": "2026-12-13T07:54:02.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 193,
-      "pokemon": "Yanma",
-      "region": "Unova",
-      "location": "Pinwheel Forest",
-      "sourceId": 1797148011,
-      "despawnTimestamp": 1797148010,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-13T07:46:51.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 517,
-      "pokemon": "Munna",
-      "region": "Kanto",
-      "location": "Route 4",
-      "secondsAgo": 8669,
-      "sourceId": 1797139282
-    },
-    {
       "monsterId": 200,
       "pokemon": "Misdreavus",
       "region": "Johto",
       "location": "Sprout Tower",
-      "secondsAgo": 8561,
+      "secondsAgo": 8860,
       "sourceId": 1797139390
     },
     {
@@ -46,8 +38,16 @@
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 7327,
+      "secondsAgo": 7626,
       "sourceId": 1797140624
+    },
+    {
+      "monsterId": 193,
+      "pokemon": "Yanma",
+      "region": "Unova",
+      "location": "Pinwheel Forest",
+      "secondsAgo": 1739,
+      "sourceId": 1797146511
     }
   ],
   "alpha": {
