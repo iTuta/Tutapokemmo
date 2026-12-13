@@ -1,38 +1,42 @@
 {
-  "fetchedAt": "2026-12-13T13:50:55.078Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-13T13:55:48.785Z",
+  "swarms": [
+    {
+      "monsterId": 412,
+      "pokemon": "Burmy",
+      "region": "Sinnoh",
+      "location": "Route 202",
+      "sourceId": 1797171529,
+      "despawnTimestamp": 1797171528,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T14:18:49.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 190,
       "pokemon": "Aipom",
       "region": "Johto",
       "location": "Route 29",
-      "secondsAgo": 16502,
-      "sourceId": 1797153353
+      "secondsAgo": 16796,
+      "sourceId": 1797153352
     },
     {
       "monsterId": 479,
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
-      "secondsAgo": 22912,
-      "sourceId": 1797146943
-    },
-    {
-      "monsterId": 455,
-      "pokemon": "Carnivine",
-      "region": "Sinnoh",
-      "location": "Route 225",
-      "secondsAgo": 29231,
-      "sourceId": 1797140624
+      "secondsAgo": 23206,
+      "sourceId": 1797146942
     },
     {
       "monsterId": 106,
       "pokemon": "Hitmonlee",
       "region": "Unova",
       "location": "Victory Road",
-      "secondsAgo": 15545,
-      "sourceId": 1797154310
+      "secondsAgo": 15839,
+      "sourceId": 1797154309
     }
   ],
   "alpha": {
