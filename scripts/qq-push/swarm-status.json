@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-13T09:15:47.366Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-13T09:20:54.787Z",
+  "swarms": [
+    {
+      "monsterId": 190,
+      "pokemon": "Aipom",
+      "region": "Johto",
+      "location": "Route 29",
+      "sourceId": 1797154852,
+      "despawnTimestamp": 1797154851,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T09:40:52.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 137,
       "pokemon": "Porygon",
       "region": "Kanto",
       "location": "Pokemon Mansion",
-      "secondsAgo": 5300,
+      "secondsAgo": 5607,
       "sourceId": 1797148047
-    },
-    {
-      "monsterId": 200,
-      "pokemon": "Misdreavus",
-      "region": "Johto",
-      "location": "Sprout Tower",
-      "secondsAgo": 13956,
-      "sourceId": 1797139391
     },
     {
       "monsterId": 479,
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
-      "secondsAgo": 6404,
-      "sourceId": 1797146943
+      "secondsAgo": 6712,
+      "sourceId": 1797146942
     },
     {
       "monsterId": 193,
       "pokemon": "Yanma",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 6836,
+      "secondsAgo": 7143,
       "sourceId": 1797146511
     }
   ],
