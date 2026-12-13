@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T02:46:03.972Z",
+  "fetchedAt": "2026-12-13T02:51:22.462Z",
   "swarms": [
     {
       "monsterId": 370,
@@ -7,7 +7,7 @@
       "region": "Hoenn",
       "location": "Route 132",
       "sourceId": 1797130544,
-      "despawnTimestamp": 1797130543,
+      "despawnTimestamp": 1797130544,
       "hasValuable": false,
       "timestampUtc": "2026-12-13T02:55:44.000Z",
       "publishedBy": ""
@@ -18,7 +18,7 @@
       "region": "Sinnoh",
       "location": "Mt. Coronet",
       "sourceId": 1797130393,
-      "despawnTimestamp": 1797130392,
+      "despawnTimestamp": 1797130393,
       "hasValuable": false,
       "timestampUtc": "2026-12-13T02:53:13.000Z",
       "publishedBy": ""
@@ -26,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 335,
+      "pokemon": "Zangoose",
+      "region": "Kanto",
+      "location": "Route 14",
+      "secondsAgo": 9394,
+      "sourceId": 1797120888
+    },
+    {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Johto",
       "location": "Route 28",
-      "secondsAgo": 5609,
+      "secondsAgo": 5928,
       "sourceId": 1797124354
     },
     {
@@ -38,7 +46,7 @@
       "pokemon": "Hitmonlee",
       "region": "Unova",
       "location": "Victory Road",
-      "secondsAgo": 3303,
+      "secondsAgo": 3622,
       "sourceId": 1797126660
     }
   ],
@@ -52,6 +60,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-12T22:03:46.000Z",
     "timestampRaw": "2026-12-12T22:03:46.000Z",
-    "publishedBy": ""
+    "publishedBy": "wewoo"
   }
 }
