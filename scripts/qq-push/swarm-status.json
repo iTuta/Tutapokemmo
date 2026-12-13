@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T17:50:51.678Z",
+  "fetchedAt": "2026-12-13T17:56:04.429Z",
   "swarms": [
     {
       "monsterId": 453,
@@ -7,35 +7,41 @@
       "region": "Kanto",
       "location": "Route 6",
       "sourceId": 1797185626,
-      "despawnTimestamp": 1797185625,
+      "despawnTimestamp": 1797185626,
       "hasValuable": false,
       "timestampUtc": "2026-12-13T18:13:46.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 176,
+      "pokemon": "Togetic",
+      "region": "Johto",
+      "location": "Route 27",
+      "sourceId": 1797185759,
+      "despawnTimestamp": 1797185759,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T18:15:59.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 351,
+      "pokemon": "Castform",
+      "region": "Hoenn",
+      "location": "Aqua Hideout",
+      "sourceId": 1797185902,
+      "despawnTimestamp": 1797185901,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T18:18:22.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 339,
-      "pokemon": "Barboach",
-      "region": "Johto",
-      "location": "Slowpoke Well",
-      "secondsAgo": 8202,
-      "sourceId": 1797176049
-    },
-    {
-      "monsterId": 107,
-      "pokemon": "Hitmonchan",
-      "region": "Hoenn",
-      "location": "Fiery Path",
-      "secondsAgo": 10617,
-      "sourceId": 1797173634
-    },
-    {
       "monsterId": 392,
       "pokemon": "Infernape",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 3812,
+      "secondsAgo": 4125,
       "sourceId": 1797180439
     },
     {
@@ -43,8 +49,8 @@
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 3644,
-      "sourceId": 1797180607
+      "secondsAgo": 3956,
+      "sourceId": 1797180608
     }
   ],
   "alpha": {
