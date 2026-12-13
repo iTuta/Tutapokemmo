@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-13T07:20:55.596Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-13T07:26:10.825Z",
+  "swarms": [
+    {
+      "monsterId": 193,
+      "pokemon": "Yanma",
+      "region": "Unova",
+      "location": "Pinwheel Forest",
+      "sourceId": 1797148011,
+      "despawnTimestamp": 1797148010,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T07:46:51.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 517,
       "pokemon": "Munna",
       "region": "Kanto",
       "location": "Route 4",
-      "secondsAgo": 7173,
-      "sourceId": 1797139282
+      "secondsAgo": 7489,
+      "sourceId": 1797139281
     },
     {
       "monsterId": 200,
       "pokemon": "Misdreavus",
       "region": "Johto",
       "location": "Sprout Tower",
-      "secondsAgo": 7065,
+      "secondsAgo": 7380,
       "sourceId": 1797139390
     },
     {
@@ -23,24 +35,16 @@
       "pokemon": "Luvdisc",
       "region": "Hoenn",
       "location": "Route 132",
-      "secondsAgo": 17410,
-      "sourceId": 1797129045
+      "secondsAgo": 17726,
+      "sourceId": 1797129044
     },
     {
       "monsterId": 455,
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 5831,
+      "secondsAgo": 6146,
       "sourceId": 1797140624
-    },
-    {
-      "monsterId": 450,
-      "pokemon": "Hippowdon",
-      "region": "Unova",
-      "location": "Mistralton Cave",
-      "secondsAgo": 5423,
-      "sourceId": 1797141032
     }
   ],
   "alpha": {
