@@ -1,46 +1,53 @@
 {
-  "fetchedAt": "2026-12-13T05:20:44.993Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-13T05:25:52.153Z",
+  "swarms": [
     {
-      "monsterId": 335,
-      "pokemon": "Zangoose",
+      "monsterId": 517,
+      "pokemon": "Munna",
       "region": "Kanto",
-      "location": "Route 14",
-      "secondsAgo": 18357,
-      "sourceId": 1797120887
+      "location": "Route 4",
+      "sourceId": 1797140781,
+      "despawnTimestamp": 1797140781,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T05:46:21.000Z",
+      "publishedBy": ""
     },
     {
-      "monsterId": 237,
-      "pokemon": "Hitmontop",
+      "monsterId": 200,
+      "pokemon": "Misdreavus",
       "region": "Johto",
-      "location": "Mt. Mortar",
-      "secondsAgo": 6971,
-      "sourceId": 1797132273
-    },
+      "location": "Sprout Tower",
+      "sourceId": 1797140890,
+      "despawnTimestamp": 1797140890,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T05:48:10.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 370,
       "pokemon": "Luvdisc",
       "region": "Hoenn",
       "location": "Route 132",
-      "secondsAgo": 10200,
-      "sourceId": 1797129044
+      "secondsAgo": 10507,
+      "sourceId": 1797129045
     },
     {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Sinnoh",
       "location": "Mt. Coronet",
-      "secondsAgo": 10351,
-      "sourceId": 1797128893
+      "secondsAgo": 10658,
+      "sourceId": 1797128894
     },
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Unova",
       "location": "Route 10",
-      "secondsAgo": 5388,
-      "sourceId": 1797133856
+      "secondsAgo": 5695,
+      "sourceId": 1797133857
     }
   ],
   "alpha": {
