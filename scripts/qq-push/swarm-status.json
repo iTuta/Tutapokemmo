@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-13T18:10:49.423Z",
+  "fetchedAt": "2026-12-13T18:15:58.865Z",
   "swarms": [
-    {
-      "monsterId": 453,
-      "pokemon": "Croagunk",
-      "region": "Kanto",
-      "location": "Route 6",
-      "sourceId": 1797185626,
-      "despawnTimestamp": 1797185626,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-13T18:13:46.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 176,
       "pokemon": "Togetic",
@@ -37,20 +26,28 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 453,
+      "pokemon": "Croagunk",
+      "region": "Kanto",
+      "location": "Route 6",
+      "secondsAgo": 1632,
+      "sourceId": 1797184126
+    },
+    {
       "monsterId": 392,
       "pokemon": "Infernape",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 5010,
-      "sourceId": 1797180439
+      "secondsAgo": 5320,
+      "sourceId": 1797180438
     },
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 4841,
-      "sourceId": 1797180608
+      "secondsAgo": 5151,
+      "sourceId": 1797180607
     }
   ],
   "alpha": {
