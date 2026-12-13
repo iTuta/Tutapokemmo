@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-13T20:20:56.890Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-13T20:25:46.439Z",
+  "swarms": [
     {
-      "monsterId": 453,
-      "pokemon": "Croagunk",
+      "monsterId": 517,
+      "pokemon": "Munna",
       "region": "Kanto",
-      "location": "Route 6",
-      "secondsAgo": 9130,
-      "sourceId": 1797184126
-    },
+      "location": "Route 4",
+      "sourceId": 1797194872,
+      "despawnTimestamp": 1797194872,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T20:47:52.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 300,
       "pokemon": "Skitty",
       "region": "Johto",
       "location": "Route 35",
-      "secondsAgo": 5269,
+      "secondsAgo": 5559,
       "sourceId": 1797187987
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Castform",
       "region": "Hoenn",
       "location": "Aqua Hideout",
-      "secondsAgo": 8854,
+      "secondsAgo": 9144,
       "sourceId": 1797184402
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Torterra",
       "region": "Sinnoh",
       "location": "Route 212",
-      "secondsAgo": 5509,
+      "secondsAgo": 5799,
       "sourceId": 1797187747
     }
   ],
