@@ -1,37 +1,44 @@
 {
-  "fetchedAt": "2026-12-13T02:25:46.970Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-13T02:30:56.604Z",
+  "swarms": [
+    {
+      "monsterId": 370,
+      "pokemon": "Luvdisc",
+      "region": "Hoenn",
+      "location": "Route 132",
+      "sourceId": 1797130544,
+      "despawnTimestamp": 1797130544,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T02:55:44.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 359,
+      "pokemon": "Absol",
+      "region": "Sinnoh",
+      "location": "Mt. Coronet",
+      "sourceId": 1797130393,
+      "despawnTimestamp": 1797130392,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T02:53:13.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Johto",
       "location": "Route 28",
-      "secondsAgo": 4392,
+      "secondsAgo": 4702,
       "sourceId": 1797124354
-    },
-    {
-      "monsterId": 211,
-      "pokemon": "Qwilfish",
-      "region": "Hoenn",
-      "location": "Route 125",
-      "secondsAgo": 11642,
-      "sourceId": 1797117104
-    },
-    {
-      "monsterId": 281,
-      "pokemon": "Kirlia",
-      "region": "Sinnoh",
-      "location": "Snowpoint Temple",
-      "secondsAgo": 5054,
-      "sourceId": 1797123692
     },
     {
       "monsterId": 106,
       "pokemon": "Hitmonlee",
       "region": "Unova",
       "location": "Victory Road",
-      "secondsAgo": 2086,
+      "secondsAgo": 2396,
       "sourceId": 1797126660
     }
   ],
