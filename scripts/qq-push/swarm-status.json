@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-13T00:10:54.717Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-13T00:15:52.422Z",
+  "swarms": [
     {
-      "monsterId": 229,
-      "pokemon": "Houndoom",
+      "monsterId": 335,
+      "pokemon": "Zangoose",
       "region": "Kanto",
-      "location": "Kindle Road",
-      "secondsAgo": 10274,
-      "sourceId": 1797110380
-    },
+      "location": "Route 14",
+      "sourceId": 1797122387,
+      "despawnTimestamp": 1797122387,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T00:39:47.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 372,
       "pokemon": "Shelgon",
       "region": "Johto",
       "location": "Dragon&#x27;s Den",
-      "secondsAgo": 8778,
+      "secondsAgo": 9076,
       "sourceId": 1797111876
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Qwilfish",
       "region": "Hoenn",
       "location": "Route 125",
-      "secondsAgo": 3550,
+      "secondsAgo": 3848,
       "sourceId": 1797117104
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Monferno",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 6713,
+      "secondsAgo": 7011,
       "sourceId": 1797113941
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 3771,
-      "sourceId": 1797116883
+      "secondsAgo": 4068,
+      "sourceId": 1797116884
     }
   ],
   "alpha": {
