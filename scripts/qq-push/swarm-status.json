@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-13T11:55:48.793Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-13T12:01:12.737Z",
+  "swarms": [
     {
-      "monsterId": 142,
-      "pokemon": "Aerodactyl",
+      "monsterId": 229,
+      "pokemon": "Houndoom",
       "region": "Kanto",
-      "location": "Rixy Chamber",
-      "secondsAgo": 4557,
-      "sourceId": 1797158391
-    },
+      "location": "Kindle Road",
+      "sourceId": 1797164608,
+      "despawnTimestamp": 1797164607,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T12:23:28.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 190,
       "pokemon": "Aipom",
       "region": "Johto",
       "location": "Route 29",
-      "secondsAgo": 9596,
+      "secondsAgo": 9920,
       "sourceId": 1797153352
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
-      "secondsAgo": 16006,
+      "secondsAgo": 16330,
       "sourceId": 1797146942
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 22324,
+      "secondsAgo": 22648,
       "sourceId": 1797140624
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Hitmonlee",
       "region": "Unova",
       "location": "Victory Road",
-      "secondsAgo": 8639,
+      "secondsAgo": 8963,
       "sourceId": 1797154309
     }
   ],
