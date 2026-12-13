@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-13T15:31:02.211Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-13T15:35:55.423Z",
+  "swarms": [
+    {
+      "monsterId": 339,
+      "pokemon": "Barboach",
+      "region": "Johto",
+      "location": "Slowpoke Well",
+      "sourceId": 1797177549,
+      "despawnTimestamp": 1797177549,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T15:59:09.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 229,
       "pokemon": "Houndoom",
       "region": "Kanto",
       "location": "Kindle Road",
-      "secondsAgo": 12753,
+      "secondsAgo": 13046,
       "sourceId": 1797163109
-    },
-    {
-      "monsterId": 190,
-      "pokemon": "Aipom",
-      "region": "Johto",
-      "location": "Route 29",
-      "secondsAgo": 22509,
-      "sourceId": 1797153353
     },
     {
       "monsterId": 107,
       "pokemon": "Hitmonchan",
       "region": "Hoenn",
       "location": "Fiery Path",
-      "secondsAgo": 2227,
+      "secondsAgo": 2520,
       "sourceId": 1797173635
     },
     {
@@ -31,15 +35,15 @@
       "pokemon": "Burmy",
       "region": "Sinnoh",
       "location": "Route 202",
-      "secondsAgo": 4189,
-      "sourceId": 1797171673
+      "secondsAgo": 4483,
+      "sourceId": 1797171672
     },
     {
       "monsterId": 291,
       "pokemon": "Ninjask",
       "region": "Unova",
       "location": "Route 11",
-      "secondsAgo": 4892,
+      "secondsAgo": 5185,
       "sourceId": 1797170970
     }
   ],
