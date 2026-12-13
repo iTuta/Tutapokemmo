@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-13T01:10:56.336Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-13T01:15:58.612Z",
+  "swarms": [
+    {
+      "monsterId": 359,
+      "pokemon": "Absol",
+      "region": "Johto",
+      "location": "Route 28",
+      "sourceId": 1797125853,
+      "despawnTimestamp": 1797125853,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T01:37:33.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 335,
       "pokemon": "Zangoose",
       "region": "Kanto",
       "location": "Route 14",
-      "secondsAgo": 3368,
+      "secondsAgo": 3670,
       "sourceId": 1797120888
-    },
-    {
-      "monsterId": 372,
-      "pokemon": "Shelgon",
-      "region": "Johto",
-      "location": "Dragon&#x27;s Den",
-      "secondsAgo": 12380,
-      "sourceId": 1797111876
     },
     {
       "monsterId": 211,
       "pokemon": "Qwilfish",
       "region": "Hoenn",
       "location": "Route 125",
-      "secondsAgo": 7151,
-      "sourceId": 1797117105
+      "secondsAgo": 7454,
+      "sourceId": 1797117104
     },
     {
       "monsterId": 281,
       "pokemon": "Kirlia",
       "region": "Sinnoh",
       "location": "Snowpoint Temple",
-      "secondsAgo": 563,
+      "secondsAgo": 865,
       "sourceId": 1797123693
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 7372,
-      "sourceId": 1797116884
+      "secondsAgo": 7675,
+      "sourceId": 1797116883
     }
   ],
   "alpha": {
