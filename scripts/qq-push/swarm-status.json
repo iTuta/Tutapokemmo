@@ -1,28 +1,6 @@
 {
-  "fetchedAt": "2026-12-13T05:45:53.685Z",
+  "fetchedAt": "2026-12-13T05:50:58.119Z",
   "swarms": [
-    {
-      "monsterId": 517,
-      "pokemon": "Munna",
-      "region": "Kanto",
-      "location": "Route 4",
-      "sourceId": 1797140781,
-      "despawnTimestamp": 1797140781,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-13T05:46:21.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 200,
-      "pokemon": "Misdreavus",
-      "region": "Johto",
-      "location": "Sprout Tower",
-      "sourceId": 1797140890,
-      "despawnTimestamp": 1797140889,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-13T05:48:10.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 455,
       "pokemon": "Carnivine",
@@ -33,24 +11,43 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-13T06:08:43.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 450,
+      "pokemon": "Hippowdon",
+      "region": "Unova",
+      "location": "Mistralton Cave",
+      "sourceId": 1797142531,
+      "despawnTimestamp": 1797142531,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T06:15:31.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
+    {
+      "monsterId": 517,
+      "pokemon": "Munna",
+      "region": "Kanto",
+      "location": "Route 4",
+      "secondsAgo": 1776,
+      "sourceId": 1797139282
+    },
+    {
+      "monsterId": 200,
+      "pokemon": "Misdreavus",
+      "region": "Johto",
+      "location": "Sprout Tower",
+      "secondsAgo": 1667,
+      "sourceId": 1797139391
+    },
     {
       "monsterId": 370,
       "pokemon": "Luvdisc",
       "region": "Hoenn",
       "location": "Route 132",
-      "secondsAgo": 11709,
-      "sourceId": 1797129044
-    },
-    {
-      "monsterId": 214,
-      "pokemon": "Heracross",
-      "region": "Unova",
-      "location": "Route 10",
-      "secondsAgo": 6896,
-      "sourceId": 1797133857
+      "secondsAgo": 12013,
+      "sourceId": 1797129045
     }
   ],
   "alpha": {
