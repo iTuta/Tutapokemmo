@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-13T22:35:53.293Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-13T22:40:44.911Z",
+  "swarms": [
+    {
+      "monsterId": 143,
+      "pokemon": "Snorlax",
+      "region": "Johto",
+      "location": "Victory Road",
+      "sourceId": 1797202888,
+      "despawnTimestamp": 1797202887,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-13T23:01:28.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 517,
       "pokemon": "Munna",
       "region": "Kanto",
       "location": "Route 4",
-      "secondsAgo": 7980,
+      "secondsAgo": 8271,
       "sourceId": 1797193373
-    },
-    {
-      "monsterId": 300,
-      "pokemon": "Skitty",
-      "region": "Johto",
-      "location": "Route 35",
-      "secondsAgo": 13365,
-      "sourceId": 1797187988
     },
     {
       "monsterId": 351,
       "pokemon": "Castform",
       "region": "Hoenn",
       "location": "Aqua Hideout",
-      "secondsAgo": 5803,
+      "secondsAgo": 6094,
       "sourceId": 1797195550
     },
     {
@@ -31,16 +35,16 @@
       "pokemon": "Empoleon",
       "region": "Sinnoh",
       "location": "Lake Acuity",
-      "secondsAgo": 6369,
-      "sourceId": 1797194984
+      "secondsAgo": 6661,
+      "sourceId": 1797194983
     },
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 20745,
-      "sourceId": 1797180608
+      "secondsAgo": 21037,
+      "sourceId": 1797180607
     }
   ],
   "alpha": {
