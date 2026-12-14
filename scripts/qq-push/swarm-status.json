@@ -1,28 +1,6 @@
 {
-  "fetchedAt": "2026-12-14T05:31:20.245Z",
+  "fetchedAt": "2026-12-14T05:35:46.455Z",
   "swarms": [
-    {
-      "monsterId": 373,
-      "pokemon": "Salamence",
-      "region": "Kanto",
-      "location": "Victory Road",
-      "sourceId": 1797226480,
-      "despawnTimestamp": 1797226480,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-14T05:34:40.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 438,
-      "pokemon": "Bonsly",
-      "region": "Johto",
-      "location": "Ilex Forest",
-      "sourceId": 1797226339,
-      "despawnTimestamp": 1797226339,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-14T05:32:19.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
@@ -40,7 +18,7 @@
       "region": "Sinnoh",
       "location": "Route 221",
       "sourceId": 1797227746,
-      "despawnTimestamp": 1797227746,
+      "despawnTimestamp": 1797227745,
       "hasValuable": false,
       "timestampUtc": "2026-12-14T05:55:46.000Z",
       "publishedBy": ""
@@ -48,11 +26,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 373,
+      "pokemon": "Salamence",
+      "region": "Kanto",
+      "location": "Victory Road",
+      "secondsAgo": 1566,
+      "sourceId": 1797224980
+    },
+    {
+      "monsterId": 438,
+      "pokemon": "Bonsly",
+      "region": "Johto",
+      "location": "Ilex Forest",
+      "secondsAgo": 1706,
+      "sourceId": 1797224840
+    },
+    {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 3433,
+      "secondsAgo": 3699,
       "sourceId": 1797222847
     }
   ],
