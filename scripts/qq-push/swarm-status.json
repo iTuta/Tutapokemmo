@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-14T04:35:45.929Z",
+  "fetchedAt": "2026-12-14T04:40:56.998Z",
   "swarms": [
-    {
-      "monsterId": 141,
-      "pokemon": "Kabutops",
-      "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "sourceId": 1797223078,
-      "despawnTimestamp": 1797223078,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-14T04:37:58.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 141,
+      "pokemon": "Kabutops",
+      "region": "Kanto",
+      "location": "Tanoby Ruins",
+      "secondsAgo": 1678,
+      "sourceId": 1797221578
+    },
+    {
       "monsterId": 237,
       "pokemon": "Hitmontop",
       "region": "Johto",
       "location": "Mt. Mortar",
-      "secondsAgo": 9549,
+      "secondsAgo": 9860,
       "sourceId": 1797213396
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Vaporeon",
       "region": "Hoenn",
       "location": "Route 134",
-      "secondsAgo": 15792,
+      "secondsAgo": 16103,
       "sourceId": 1797207153
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Croagunk",
       "region": "Sinnoh",
       "location": "Route 212",
-      "secondsAgo": 6834,
+      "secondsAgo": 7145,
       "sourceId": 1797216111
     }
   ],
