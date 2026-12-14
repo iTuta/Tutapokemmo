@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-14T20:20:51.666Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-14T20:25:50.424Z",
+  "swarms": [
+    {
+      "monsterId": 254,
+      "pokemon": "Sceptile",
+      "region": "Hoenn",
+      "location": "Route 119",
+      "sourceId": 1797281301,
+      "despawnTimestamp": 1797281301,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T20:48:21.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 3,
       "pokemon": "Venusaur",
       "region": "Kanto",
       "location": "Berry Forest",
-      "secondsAgo": 5318,
+      "secondsAgo": 5617,
       "sourceId": 1797274333
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Tauros",
       "region": "Johto",
       "location": "Route 38",
-      "secondsAgo": 6261,
+      "secondsAgo": 6560,
       "sourceId": 1797273390
-    },
-    {
-      "monsterId": 240,
-      "pokemon": "Magby",
-      "region": "Hoenn",
-      "location": "Mt. Chimney",
-      "secondsAgo": 11531,
-      "sourceId": 1797268120
     },
     {
       "monsterId": 448,
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
-      "secondsAgo": 3051,
+      "secondsAgo": 3350,
       "sourceId": 1797276600
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Pupitar",
       "region": "Unova",
       "location": "Twist Mountain",
-      "secondsAgo": 7850,
-      "sourceId": 1797271801
+      "secondsAgo": 8148,
+      "sourceId": 1797271802
     }
   ],
   "alpha": {
