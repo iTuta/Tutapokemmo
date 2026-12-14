@@ -1,21 +1,36 @@
 {
-  "fetchedAt": "2026-12-14T14:20:54.225Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-14T14:26:19.681Z",
+  "swarms": [
     {
-      "monsterId": 451,
-      "pokemon": "Skorupi",
+      "monsterId": 299,
+      "pokemon": "Nosepass",
       "region": "Kanto",
-      "location": "Route 9",
-      "secondsAgo": 17023,
-      "sourceId": 1797241031
+      "location": "Mt. Moon",
+      "sourceId": 1797259733,
+      "despawnTimestamp": 1797259733,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T14:48:53.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 285,
+      "pokemon": "Shroomish",
+      "region": "Unova",
+      "location": "Pinwheel Forest",
+      "sourceId": 1797259653,
+      "despawnTimestamp": 1797259653,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T14:47:33.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 229,
       "pokemon": "Houndoom",
       "region": "Johto",
       "location": "Burned Tower",
-      "secondsAgo": 4039,
+      "secondsAgo": 4364,
       "sourceId": 1797254015
     },
     {
@@ -23,16 +38,8 @@
       "pokemon": "Volcarona",
       "region": "Hoenn",
       "location": "Scorched Slab",
-      "secondsAgo": 2086,
+      "secondsAgo": 2411,
       "sourceId": 1797255968
-    },
-    {
-      "monsterId": 376,
-      "pokemon": "Metagross",
-      "region": "Unova",
-      "location": "Giant Chasm",
-      "secondsAgo": 23001,
-      "sourceId": 1797235053
     }
   ],
   "alpha": {
