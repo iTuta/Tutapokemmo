@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-14T15:21:15.266Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-14T15:28:25.594Z",
+  "swarms": [
+    {
+      "monsterId": 313,
+      "pokemon": "Volbeat",
+      "region": "Unova",
+      "location": "Route 8",
+      "sourceId": 1797263484,
+      "despawnTimestamp": 1797263484,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T15:51:24.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 299,
       "pokemon": "Nosepass",
       "region": "Kanto",
       "location": "Mt. Moon",
-      "secondsAgo": 3441,
+      "secondsAgo": 3871,
       "sourceId": 1797258234
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Houndoom",
       "region": "Johto",
       "location": "Burned Tower",
-      "secondsAgo": 7660,
+      "secondsAgo": 8090,
       "sourceId": 1797254015
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Volcarona",
       "region": "Hoenn",
       "location": "Scorched Slab",
-      "secondsAgo": 5707,
+      "secondsAgo": 6137,
       "sourceId": 1797255968
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Bonsly",
       "region": "Sinnoh",
       "location": "Eterna Forest",
-      "secondsAgo": 9675,
+      "secondsAgo": 10105,
       "sourceId": 1797252000
-    },
-    {
-      "monsterId": 285,
-      "pokemon": "Shroomish",
-      "region": "Unova",
-      "location": "Pinwheel Forest",
-      "secondsAgo": 3521,
-      "sourceId": 1797258154
     }
   ],
   "alpha": {
