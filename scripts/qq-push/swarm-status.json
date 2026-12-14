@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-14T00:10:54.961Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-14T00:15:53.659Z",
+  "swarms": [
+    {
+      "monsterId": 134,
+      "pokemon": "Vaporeon",
+      "region": "Hoenn",
+      "location": "Route 134",
+      "sourceId": 1797208653,
+      "despawnTimestamp": 1797208652,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T00:37:33.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 321,
       "pokemon": "Wailord",
       "region": "Kanto",
       "location": "Green Path",
-      "secondsAgo": 3977,
+      "secondsAgo": 4276,
       "sourceId": 1797203077
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Shuckle",
       "region": "Johto",
       "location": "Cliff Cave",
-      "secondsAgo": 2274,
+      "secondsAgo": 2573,
       "sourceId": 1797204780
-    },
-    {
-      "monsterId": 351,
-      "pokemon": "Castform",
-      "region": "Hoenn",
-      "location": "Aqua Hideout",
-      "secondsAgo": 11504,
-      "sourceId": 1797195550
     },
     {
       "monsterId": 395,
       "pokemon": "Empoleon",
       "region": "Sinnoh",
       "location": "Lake Acuity",
-      "secondsAgo": 12071,
+      "secondsAgo": 12370,
       "sourceId": 1797194983
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Houndoom",
       "region": "Unova",
       "location": "Route 15",
-      "secondsAgo": 5124,
+      "secondsAgo": 5423,
       "sourceId": 1797201930
     }
   ],
