@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T19:01:14.494Z",
+  "fetchedAt": "2026-12-14T19:05:58.850Z",
   "swarms": [
     {
       "monsterId": 3,
@@ -11,26 +11,23 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-14T19:17:13.000Z",
       "publishedBy": ""
-    },
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 128,
       "pokemon": "Tauros",
       "region": "Johto",
       "location": "Route 38",
-      "sourceId": 1797274890,
-      "despawnTimestamp": 1797274889,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-14T19:01:30.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
+      "secondsAgo": 1768,
+      "sourceId": 1797273390
+    },
     {
       "monsterId": 240,
       "pokemon": "Magby",
       "region": "Hoenn",
       "location": "Mt. Chimney",
-      "secondsAgo": 6754,
+      "secondsAgo": 7038,
       "sourceId": 1797268120
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
-      "secondsAgo": 6534,
+      "secondsAgo": 6818,
       "sourceId": 1797268340
     },
     {
@@ -46,8 +43,8 @@
       "pokemon": "Pupitar",
       "region": "Unova",
       "location": "Twist Mountain",
-      "secondsAgo": 3072,
-      "sourceId": 1797271802
+      "secondsAgo": 3357,
+      "sourceId": 1797271801
     }
   ],
   "alpha": {
