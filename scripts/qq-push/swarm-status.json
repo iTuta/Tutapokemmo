@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T05:25:46.527Z",
+  "fetchedAt": "2026-12-14T05:31:20.245Z",
   "swarms": [
     {
       "monsterId": 373,
@@ -7,7 +7,7 @@
       "region": "Kanto",
       "location": "Victory Road",
       "sourceId": 1797226480,
-      "despawnTimestamp": 1797226479,
+      "despawnTimestamp": 1797226480,
       "hasValuable": false,
       "timestampUtc": "2026-12-14T05:34:40.000Z",
       "publishedBy": ""
@@ -29,27 +29,30 @@
       "region": "Hoenn",
       "location": "Abandoned Ship",
       "sourceId": 1797226774,
-      "despawnTimestamp": 1797226773,
+      "despawnTimestamp": 1797226774,
       "hasValuable": false,
       "timestampUtc": "2026-12-14T05:39:34.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 392,
+      "pokemon": "Infernape",
+      "region": "Sinnoh",
+      "location": "Route 221",
+      "sourceId": 1797227746,
+      "despawnTimestamp": 1797227746,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T05:55:46.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 453,
-      "pokemon": "Croagunk",
-      "region": "Sinnoh",
-      "location": "Route 212",
-      "secondsAgo": 9834,
-      "sourceId": 1797216112
-    },
-    {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 3099,
+      "secondsAgo": 3433,
       "sourceId": 1797222847
     }
   ],
