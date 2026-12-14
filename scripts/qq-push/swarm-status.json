@@ -1,35 +1,13 @@
 {
-  "fetchedAt": "2026-12-14T21:25:56.932Z",
+  "fetchedAt": "2026-12-14T21:31:02.459Z",
   "swarms": [
-    {
-      "monsterId": 313,
-      "pokemon": "Volbeat",
-      "region": "Kanto",
-      "location": "Memorial Pillar",
-      "sourceId": 1797284629,
-      "despawnTimestamp": 1797284628,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-14T21:43:49.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 159,
-      "pokemon": "Croconaw",
-      "region": "Johto",
-      "location": "Whirl Islands",
-      "sourceId": 1797283602,
-      "despawnTimestamp": 1797283601,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-14T21:26:42.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Hoenn",
       "location": "Abandoned Ship",
       "sourceId": 1797284268,
-      "despawnTimestamp": 1797284267,
+      "despawnTimestamp": 1797284268,
       "hasValuable": false,
       "timestampUtc": "2026-12-14T21:37:48.000Z",
       "publishedBy": ""
@@ -37,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 159,
+      "pokemon": "Croconaw",
+      "region": "Johto",
+      "location": "Whirl Islands",
+      "secondsAgo": 1760,
+      "sourceId": 1797282102
+    },
+    {
       "monsterId": 448,
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
-      "secondsAgo": 6956,
+      "secondsAgo": 7262,
       "sourceId": 1797276600
     },
     {
@@ -49,20 +35,20 @@
       "pokemon": "Illumise",
       "region": "Unova",
       "location": "Moor of Icirrus",
-      "secondsAgo": 2315,
+      "secondsAgo": 2621,
       "sourceId": 1797281241
     }
   ],
   "alpha": {
-    "monsterId": 75,
-    "pokemon": "Graveler",
-    "region": "Sinnoh",
-    "location": "Route 207",
-    "sourceId": 1797243178,
-    "despawnTimestamp": 1797260278,
+    "monsterId": 113,
+    "pokemon": "Chansey",
+    "region": "Kanto",
+    "location": "Three Isle Port",
+    "sourceId": 1797271165,
+    "despawnTimestamp": 1797288265,
     "hasValuable": false,
-    "timestampUtc": "2026-12-14T10:12:58.000Z",
-    "timestampRaw": "2026-12-14T10:12:58.000Z",
-    "publishedBy": "Lorenzo"
+    "timestampUtc": "2026-12-14T17:59:25.000Z",
+    "timestampRaw": "2026-12-14T17:59:25.000Z",
+    "publishedBy": ""
   }
 }
