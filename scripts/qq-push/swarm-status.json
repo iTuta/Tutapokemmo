@@ -1,45 +1,55 @@
 {
-  "fetchedAt": "2026-12-14T17:07:03.598Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-14T17:15:57.637Z",
+  "swarms": [
     {
-      "monsterId": 3,
-      "pokemon": "Venusaur",
+      "monsterId": 328,
+      "pokemon": "Trapinch",
       "region": "Kanto",
-      "location": "Berry Forest",
-      "secondsAgo": 3665,
-      "sourceId": 1797264358
+      "location": "Diglett&#x27;s Cave",
+      "sourceId": 1797269837,
+      "despawnTimestamp": 1797269837,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T17:37:17.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 240,
+      "pokemon": "Magby",
+      "region": "Hoenn",
+      "location": "Mt. Chimney",
+      "sourceId": 1797269620,
+      "despawnTimestamp": 1797269619,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T17:33:40.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 227,
+      "pokemon": "Skarmory",
+      "region": "Sinnoh",
+      "location": "Route 227",
+      "sourceId": 1797269839,
+      "despawnTimestamp": 1797269839,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T17:37:19.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 157,
       "pokemon": "Typhlosion",
       "region": "Johto",
       "location": "Route 45",
-      "secondsAgo": 3585,
+      "secondsAgo": 4119,
       "sourceId": 1797264438
-    },
-    {
-      "monsterId": 637,
-      "pokemon": "Volcarona",
-      "region": "Hoenn",
-      "location": "Scorched Slab",
-      "secondsAgo": 12055,
-      "sourceId": 1797255968
-    },
-    {
-      "monsterId": 438,
-      "pokemon": "Bonsly",
-      "region": "Sinnoh",
-      "location": "Eterna Forest",
-      "secondsAgo": 16023,
-      "sourceId": 1797252000
     },
     {
       "monsterId": 455,
       "pokemon": "Carnivine",
       "region": "Unova",
       "location": "Route 18",
-      "secondsAgo": 1731,
+      "secondsAgo": 2265,
       "sourceId": 1797266292
     }
   ],
