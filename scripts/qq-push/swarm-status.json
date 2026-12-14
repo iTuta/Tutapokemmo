@@ -1,45 +1,49 @@
 {
-  "fetchedAt": "2026-12-14T22:50:53.231Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-14T22:55:41.699Z",
+  "swarms": [
+    {
+      "monsterId": 442,
+      "pokemon": "Spiritomb",
+      "region": "Sinnoh",
+      "location": "Turnback Cave",
+      "sourceId": 1797290230,
+      "despawnTimestamp": 1797290229,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T23:17:10.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 313,
       "pokemon": "Volbeat",
       "region": "Kanto",
       "location": "Memorial Pillar",
-      "secondsAgo": 5223,
-      "sourceId": 1797283430
+      "secondsAgo": 5512,
+      "sourceId": 1797283429
     },
     {
       "monsterId": 159,
       "pokemon": "Croconaw",
       "region": "Johto",
       "location": "Whirl Islands",
-      "secondsAgo": 6550,
-      "sourceId": 1797282103
+      "secondsAgo": 6839,
+      "sourceId": 1797282102
     },
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Hoenn",
       "location": "Abandoned Ship",
-      "secondsAgo": 5884,
-      "sourceId": 1797282769
-    },
-    {
-      "monsterId": 448,
-      "pokemon": "Lucario",
-      "region": "Sinnoh",
-      "location": "Iron Island",
-      "secondsAgo": 12052,
-      "sourceId": 1797276601
+      "secondsAgo": 6173,
+      "sourceId": 1797282768
     },
     {
       "monsterId": 314,
       "pokemon": "Illumise",
       "region": "Unova",
       "location": "Moor of Icirrus",
-      "secondsAgo": 7412,
+      "secondsAgo": 7700,
       "sourceId": 1797281241
     }
   ],
