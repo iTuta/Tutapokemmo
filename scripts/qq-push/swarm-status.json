@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-14T18:06:02.180Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-14T18:10:49.067Z",
+  "swarms": [
+    {
+      "monsterId": 247,
+      "pokemon": "Pupitar",
+      "region": "Unova",
+      "location": "Twist Mountain",
+      "sourceId": 1797273301,
+      "despawnTimestamp": 1797273301,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T18:35:01.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 328,
       "pokemon": "Trapinch",
       "region": "Kanto",
       "location": "Diglett&#x27;s Cave",
-      "secondsAgo": 3224,
+      "secondsAgo": 3511,
       "sourceId": 1797268338
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Typhlosion",
       "region": "Johto",
       "location": "Route 45",
-      "secondsAgo": 7123,
+      "secondsAgo": 7410,
       "sourceId": 1797264439
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Magby",
       "region": "Hoenn",
       "location": "Mt. Chimney",
-      "secondsAgo": 3441,
+      "secondsAgo": 3728,
       "sourceId": 1797268121
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
-      "secondsAgo": 3222,
+      "secondsAgo": 3509,
       "sourceId": 1797268340
-    },
-    {
-      "monsterId": 455,
-      "pokemon": "Carnivine",
-      "region": "Unova",
-      "location": "Route 18",
-      "secondsAgo": 5269,
-      "sourceId": 1797266293
     }
   ],
   "alpha": {
