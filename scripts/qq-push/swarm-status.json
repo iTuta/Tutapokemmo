@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-14T09:16:00.528Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-14T09:20:55.473Z",
+  "swarms": [
+    {
+      "monsterId": 328,
+      "pokemon": "Trapinch",
+      "region": "Sinnoh",
+      "location": "Oreburgh Mine",
+      "sourceId": 1797241510,
+      "despawnTimestamp": 1797241509,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T09:45:10.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 453,
       "pokemon": "Croagunk",
       "region": "Kanto",
       "location": "Route 6",
-      "secondsAgo": 10223,
+      "secondsAgo": 10518,
       "sourceId": 1797229537
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Quilava",
       "region": "Johto",
       "location": "Route 42",
-      "secondsAgo": 8436,
+      "secondsAgo": 8731,
       "sourceId": 1797231324
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 4100,
+      "secondsAgo": 4395,
       "sourceId": 1797235660
-    },
-    {
-      "monsterId": 300,
-      "pokemon": "Skitty",
-      "region": "Sinnoh",
-      "location": "Route 204",
-      "secondsAgo": 8769,
-      "sourceId": 1797230991
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 4708,
+      "secondsAgo": 5003,
       "sourceId": 1797235052
     }
   ],
