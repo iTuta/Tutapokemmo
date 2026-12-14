@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T02:20:55.100Z",
+  "fetchedAt": "2026-12-14T02:31:01.950Z",
   "swarms": [
     {
       "monsterId": 479,
@@ -7,46 +7,43 @@
       "region": "Kanto",
       "location": "Power Plant",
       "sourceId": 1797216143,
-      "despawnTimestamp": 1797216143,
+      "despawnTimestamp": 1797216142,
       "hasValuable": false,
       "timestampUtc": "2026-12-14T02:42:23.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 237,
-      "pokemon": "Hitmontop",
-      "region": "Johto",
-      "location": "Mt. Mortar",
-      "sourceId": 1797214896,
-      "despawnTimestamp": 1797214896,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-14T02:21:36.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
+      "monsterId": 237,
+      "pokemon": "Hitmontop",
+      "region": "Johto",
+      "location": "Mt. Mortar",
+      "secondsAgo": 2065,
+      "sourceId": 1797213396
+    },
+    {
       "monsterId": 134,
       "pokemon": "Vaporeon",
       "region": "Hoenn",
       "location": "Route 134",
-      "secondsAgo": 7701,
-      "sourceId": 1797207154
+      "secondsAgo": 8308,
+      "sourceId": 1797207153
     },
     {
       "monsterId": 455,
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 6090,
-      "sourceId": 1797208765
+      "secondsAgo": 6697,
+      "sourceId": 1797208764
     },
     {
       "monsterId": 224,
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 4049,
+      "secondsAgo": 4655,
       "sourceId": 1797210806
     }
   ],
