@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-14T10:21:30.839Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-14T10:26:00.575Z",
+  "swarms": [
+    {
+      "monsterId": 122,
+      "pokemon": "Mr. Mime",
+      "region": "Sinnoh",
+      "location": "Route 224",
+      "sourceId": 1797245421,
+      "despawnTimestamp": 1797245421,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T10:50:21.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 451,
       "pokemon": "Skorupi",
       "region": "Kanto",
       "location": "Route 9",
-      "secondsAgo": 2660,
+      "secondsAgo": 2930,
       "sourceId": 1797241030
     },
     {
@@ -15,24 +27,16 @@
       "pokemon": "Quilava",
       "region": "Johto",
       "location": "Route 42",
-      "secondsAgo": 12367,
-      "sourceId": 1797231323
+      "secondsAgo": 12636,
+      "sourceId": 1797231324
     },
     {
       "monsterId": 479,
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
-      "secondsAgo": 2646,
+      "secondsAgo": 2916,
       "sourceId": 1797241044
-    },
-    {
-      "monsterId": 328,
-      "pokemon": "Trapinch",
-      "region": "Sinnoh",
-      "location": "Oreburgh Mine",
-      "secondsAgo": 3680,
-      "sourceId": 1797240010
     }
   ],
   "alpha": {
