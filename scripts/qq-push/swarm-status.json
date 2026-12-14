@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-14T16:36:09.135Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-14T16:41:03.826Z",
+  "swarms": [
+    {
+      "monsterId": 455,
+      "pokemon": "Carnivine",
+      "region": "Unova",
+      "location": "Route 18",
+      "sourceId": 1797267792,
+      "despawnTimestamp": 1797267791,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T17:03:12.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 3,
       "pokemon": "Venusaur",
       "region": "Kanto",
       "location": "Berry Forest",
-      "secondsAgo": 1811,
+      "secondsAgo": 2105,
       "sourceId": 1797264358
     },
     {
@@ -15,32 +27,24 @@
       "pokemon": "Typhlosion",
       "region": "Johto",
       "location": "Route 45",
-      "secondsAgo": 1730,
-      "sourceId": 1797264439
+      "secondsAgo": 2025,
+      "sourceId": 1797264438
     },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Hoenn",
       "location": "Scorched Slab",
-      "secondsAgo": 10200,
-      "sourceId": 1797255969
+      "secondsAgo": 10495,
+      "sourceId": 1797255968
     },
     {
       "monsterId": 438,
       "pokemon": "Bonsly",
       "region": "Sinnoh",
       "location": "Eterna Forest",
-      "secondsAgo": 14168,
-      "sourceId": 1797252001
-    },
-    {
-      "monsterId": 313,
-      "pokemon": "Volbeat",
-      "region": "Unova",
-      "location": "Route 8",
-      "secondsAgo": 4184,
-      "sourceId": 1797261985
+      "secondsAgo": 14463,
+      "sourceId": 1797252000
     }
   ],
   "alpha": {
