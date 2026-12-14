@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T09:40:57.709Z",
+  "fetchedAt": "2026-12-14T09:45:53.984Z",
   "swarms": [
     {
       "monsterId": 451,
@@ -22,17 +22,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-14T10:02:24.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 328,
-      "pokemon": "Trapinch",
-      "region": "Sinnoh",
-      "location": "Oreburgh Mine",
-      "sourceId": 1797241510,
-      "despawnTimestamp": 1797241509,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-14T09:45:10.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -41,8 +30,16 @@
       "pokemon": "Quilava",
       "region": "Johto",
       "location": "Route 42",
-      "secondsAgo": 9934,
+      "secondsAgo": 10230,
       "sourceId": 1797231323
+    },
+    {
+      "monsterId": 328,
+      "pokemon": "Trapinch",
+      "region": "Sinnoh",
+      "location": "Oreburgh Mine",
+      "secondsAgo": 1543,
+      "sourceId": 1797240010
     }
   ],
   "alpha": {
