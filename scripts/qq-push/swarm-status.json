@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-14T06:15:59.985Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-14T06:21:01.912Z",
+  "swarms": [
+    {
+      "monsterId": 442,
+      "pokemon": "Spiritomb",
+      "region": "Hoenn",
+      "location": "Abandoned Ship",
+      "sourceId": 1797230628,
+      "despawnTimestamp": 1797230627,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T06:43:48.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 373,
       "pokemon": "Salamence",
       "region": "Kanto",
       "location": "Victory Road",
-      "secondsAgo": 3979,
+      "secondsAgo": 4281,
       "sourceId": 1797224980
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Bonsly",
       "region": "Johto",
       "location": "Ilex Forest",
-      "secondsAgo": 4120,
+      "secondsAgo": 4422,
       "sourceId": 1797224839
-    },
-    {
-      "monsterId": 442,
-      "pokemon": "Spiritomb",
-      "region": "Hoenn",
-      "location": "Abandoned Ship",
-      "secondsAgo": 3685,
-      "sourceId": 1797225274
     },
     {
       "monsterId": 392,
       "pokemon": "Infernape",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 2713,
+      "secondsAgo": 3015,
       "sourceId": 1797226246
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 6113,
-      "sourceId": 1797222846
+      "secondsAgo": 6414,
+      "sourceId": 1797222847
     }
   ],
   "alpha": {
