@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-14T18:50:47.916Z",
+  "fetchedAt": "2026-12-14T18:55:45.874Z",
   "swarms": [
+    {
+      "monsterId": 3,
+      "pokemon": "Venusaur",
+      "region": "Kanto",
+      "location": "Berry Forest",
+      "sourceId": 1797275833,
+      "despawnTimestamp": 1797275832,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T19:17:13.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 128,
       "pokemon": "Tauros",
@@ -15,19 +26,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 328,
-      "pokemon": "Trapinch",
-      "region": "Kanto",
-      "location": "Diglett&#x27;s Cave",
-      "secondsAgo": 5910,
-      "sourceId": 1797268337
-    },
-    {
       "monsterId": 240,
       "pokemon": "Magby",
       "region": "Hoenn",
       "location": "Mt. Chimney",
-      "secondsAgo": 6127,
+      "secondsAgo": 6425,
       "sourceId": 1797268120
     },
     {
@@ -35,15 +38,15 @@
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
-      "secondsAgo": 5908,
-      "sourceId": 1797268339
+      "secondsAgo": 6205,
+      "sourceId": 1797268340
     },
     {
       "monsterId": 247,
       "pokemon": "Pupitar",
       "region": "Unova",
       "location": "Twist Mountain",
-      "secondsAgo": 2446,
+      "secondsAgo": 2744,
       "sourceId": 1797271801
     }
   ],
