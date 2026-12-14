@@ -1,29 +1,36 @@
 {
-  "fetchedAt": "2026-12-14T05:06:00.200Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-14T05:10:52.008Z",
+  "swarms": [
     {
-      "monsterId": 141,
-      "pokemon": "Kabutops",
+      "monsterId": 373,
+      "pokemon": "Salamence",
       "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "secondsAgo": 3181,
-      "sourceId": 1797221579
+      "location": "Victory Road",
+      "sourceId": 1797226480,
+      "despawnTimestamp": 1797226479,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T05:34:40.000Z",
+      "publishedBy": ""
     },
     {
-      "monsterId": 237,
-      "pokemon": "Hitmontop",
+      "monsterId": 438,
+      "pokemon": "Bonsly",
       "region": "Johto",
-      "location": "Mt. Mortar",
-      "secondsAgo": 11363,
-      "sourceId": 1797213397
-    },
+      "location": "Ilex Forest",
+      "sourceId": 1797226339,
+      "despawnTimestamp": 1797226338,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T05:32:19.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 134,
       "pokemon": "Vaporeon",
       "region": "Hoenn",
       "location": "Route 134",
-      "secondsAgo": 17607,
+      "secondsAgo": 17898,
       "sourceId": 1797207153
     },
     {
@@ -31,16 +38,16 @@
       "pokemon": "Croagunk",
       "region": "Sinnoh",
       "location": "Route 212",
-      "secondsAgo": 8648,
-      "sourceId": 1797216112
+      "secondsAgo": 8940,
+      "sourceId": 1797216111
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 1913,
-      "sourceId": 1797222847
+      "secondsAgo": 2205,
+      "sourceId": 1797222846
     }
   ],
   "alpha": {
