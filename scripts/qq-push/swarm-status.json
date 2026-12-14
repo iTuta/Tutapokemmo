@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-14T04:10:54.748Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-14T04:16:22.865Z",
+  "swarms": [
     {
-      "monsterId": 479,
-      "pokemon": "Rotom",
+      "monsterId": 141,
+      "pokemon": "Kabutops",
       "region": "Kanto",
-      "location": "Power Plant",
-      "secondsAgo": 6810,
-      "sourceId": 1797214644
-    },
+      "location": "Tanoby Ruins",
+      "sourceId": 1797223078,
+      "despawnTimestamp": 1797223078,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-14T04:37:58.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 237,
       "pokemon": "Hitmontop",
       "region": "Johto",
       "location": "Mt. Mortar",
-      "secondsAgo": 8058,
+      "secondsAgo": 8386,
       "sourceId": 1797213396
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Vaporeon",
       "region": "Hoenn",
       "location": "Route 134",
-      "secondsAgo": 14301,
+      "secondsAgo": 14629,
       "sourceId": 1797207153
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Croagunk",
       "region": "Sinnoh",
       "location": "Route 212",
-      "secondsAgo": 5342,
+      "secondsAgo": 5670,
       "sourceId": 1797216112
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Octillery",
       "region": "Unova",
       "location": "Route 13",
-      "secondsAgo": 1713,
+      "secondsAgo": 2041,
       "sourceId": 1797219741
     }
   ],
