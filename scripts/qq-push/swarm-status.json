@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-14T09:55:52.280Z",
+  "fetchedAt": "2026-12-14T10:01:12.109Z",
   "swarms": [
-    {
-      "monsterId": 451,
-      "pokemon": "Skorupi",
-      "region": "Kanto",
-      "location": "Route 9",
-      "sourceId": 1797242410,
-      "despawnTimestamp": 1797242410,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-14T10:00:10.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 479,
       "pokemon": "Rotom",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 451,
+      "pokemon": "Skorupi",
+      "region": "Kanto",
+      "location": "Route 9",
+      "secondsAgo": 1441,
+      "sourceId": 1797241031
+    },
+    {
       "monsterId": 156,
       "pokemon": "Quilava",
       "region": "Johto",
       "location": "Route 42",
-      "secondsAgo": 10828,
+      "secondsAgo": 11148,
       "sourceId": 1797231324
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Trapinch",
       "region": "Sinnoh",
       "location": "Oreburgh Mine",
-      "secondsAgo": 2141,
+      "secondsAgo": 2461,
       "sourceId": 1797240011
     }
   ],
