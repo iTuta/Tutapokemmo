@@ -1,37 +1,47 @@
 {
-  "fetchedAt": "2026-12-15T08:10:55.789Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-15T08:15:53.538Z",
+  "swarms": [
     {
-      "monsterId": 6,
-      "pokemon": "Charizard",
+      "monsterId": 161,
+      "pokemon": "Sentret",
       "region": "Kanto",
-      "location": "Mt. Ember",
-      "secondsAgo": 6044,
-      "sourceId": 1797316211
+      "location": "Route 1",
+      "sourceId": 1797323915,
+      "despawnTimestamp": 1797323915,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T08:38:35.000Z",
+      "publishedBy": ""
     },
     {
-      "monsterId": 450,
-      "pokemon": "Hippowdon",
+      "monsterId": 468,
+      "pokemon": "Togekiss",
       "region": "Hoenn",
-      "location": "Victory Road",
-      "secondsAgo": 9423,
-      "sourceId": 1797312832
+      "location": "Sky Pillar",
+      "sourceId": 1797323954,
+      "despawnTimestamp": 1797323954,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T08:39:14.000Z",
+      "publishedBy": ""
     },
     {
-      "monsterId": 391,
-      "pokemon": "Monferno",
+      "monsterId": 424,
+      "pokemon": "Ambipom",
       "region": "Sinnoh",
-      "location": "Route 211",
-      "secondsAgo": 7132,
-      "sourceId": 1797315123
-    },
+      "location": "Route 216",
+      "sourceId": 1797323945,
+      "despawnTimestamp": 1797323945,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T08:39:05.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Unova",
       "location": "Route 5",
-      "secondsAgo": 6548,
+      "secondsAgo": 6846,
       "sourceId": 1797315707
     }
   ],
