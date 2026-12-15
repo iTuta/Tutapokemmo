@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-15T01:20:56.812Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-15T01:25:49.965Z",
+  "swarms": [
     {
-      "monsterId": 313,
-      "pokemon": "Volbeat",
+      "monsterId": 357,
+      "pokemon": "Tropius",
       "region": "Kanto",
-      "location": "Memorial Pillar",
-      "secondsAgo": 14227,
-      "sourceId": 1797283429
-    },
+      "location": "Bond Bridge",
+      "sourceId": 1797299202,
+      "despawnTimestamp": 1797299202,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T01:46:42.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 159,
       "pokemon": "Croconaw",
       "region": "Johto",
       "location": "Whirl Islands",
-      "secondsAgo": 15554,
+      "secondsAgo": 15847,
       "sourceId": 1797282102
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 4988,
+      "secondsAgo": 5281,
       "sourceId": 1797292668
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 8926,
+      "secondsAgo": 9219,
       "sourceId": 1797288730
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 4668,
+      "secondsAgo": 4961,
       "sourceId": 1797292988
     }
   ],
