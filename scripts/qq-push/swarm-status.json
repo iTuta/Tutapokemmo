@@ -1,13 +1,36 @@
 {
-  "fetchedAt": "2026-12-15T10:50:50.232Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-15T10:55:46.622Z",
+  "swarms": [
+    {
+      "monsterId": 288,
+      "pokemon": "Vigoroth",
+      "region": "Sinnoh",
+      "location": "Route 215",
+      "sourceId": 1797333432,
+      "despawnTimestamp": 1797333432,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T11:17:12.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 376,
+      "pokemon": "Metagross",
+      "region": "Unova",
+      "location": "Giant Chasm",
+      "sourceId": 1797333408,
+      "despawnTimestamp": 1797333407,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T11:16:48.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 161,
       "pokemon": "Sentret",
       "region": "Kanto",
       "location": "Route 1",
-      "secondsAgo": 9434,
+      "secondsAgo": 9730,
       "sourceId": 1797322416
     },
     {
@@ -15,7 +38,7 @@
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 12196,
+      "secondsAgo": 12492,
       "sourceId": 1797319654
     },
     {
@@ -23,24 +46,8 @@
       "pokemon": "Togekiss",
       "region": "Hoenn",
       "location": "Sky Pillar",
-      "secondsAgo": 9395,
+      "secondsAgo": 9691,
       "sourceId": 1797322455
-    },
-    {
-      "monsterId": 424,
-      "pokemon": "Ambipom",
-      "region": "Sinnoh",
-      "location": "Route 216",
-      "secondsAgo": 9404,
-      "sourceId": 1797322446
-    },
-    {
-      "monsterId": 342,
-      "pokemon": "Crawdaunt",
-      "region": "Unova",
-      "location": "Route 3",
-      "secondsAgo": 4780,
-      "sourceId": 1797327070
     }
   ],
   "alpha": {
