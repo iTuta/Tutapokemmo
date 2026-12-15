@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-15T20:16:32.504Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-15T20:21:13.607Z",
+  "swarms": [
+    {
+      "monsterId": 415,
+      "pokemon": "Combee",
+      "region": "Sinnoh",
+      "location": "Floaroma Meadow",
+      "sourceId": 1797367358,
+      "despawnTimestamp": 1797367358,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T20:42:38.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Kanto",
       "location": "Route 16",
-      "secondsAgo": 6560,
+      "secondsAgo": 6841,
       "sourceId": 1797359232
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Vigoroth",
       "region": "Johto",
       "location": "Ruins of Alph",
-      "secondsAgo": 3739,
+      "secondsAgo": 4020,
       "sourceId": 1797362053
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 3511,
+      "secondsAgo": 3792,
       "sourceId": 1797362281
-    },
-    {
-      "monsterId": 421,
-      "pokemon": "Cherrim",
-      "region": "Sinnoh",
-      "location": "Lake Verity",
-      "secondsAgo": 5300,
-      "sourceId": 1797360492
     },
     {
       "monsterId": 291,
       "pokemon": "Ninjask",
       "region": "Unova",
       "location": "Route 11",
-      "secondsAgo": 4037,
+      "secondsAgo": 4318,
       "sourceId": 1797361755
     }
   ],
