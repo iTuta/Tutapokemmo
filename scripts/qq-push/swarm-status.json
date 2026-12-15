@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-15T19:36:27.102Z",
+  "fetchedAt": "2026-12-15T19:40:47.020Z",
   "swarms": [
-    {
-      "monsterId": 288,
-      "pokemon": "Vigoroth",
-      "region": "Johto",
-      "location": "Ruins of Alph",
-      "sourceId": 1797363552,
-      "despawnTimestamp": 1797363553,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-15T19:39:12.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
       "sourceId": 1797363781,
-      "despawnTimestamp": 1797363781,
+      "despawnTimestamp": 1797363780,
       "hasValuable": false,
       "timestampUtc": "2026-12-15T19:43:01.000Z",
       "publishedBy": ""
@@ -30,24 +19,32 @@
       "pokemon": "Heracross",
       "region": "Kanto",
       "location": "Route 16",
-      "secondsAgo": 4155,
-      "sourceId": 1797359232
+      "secondsAgo": 4415,
+      "sourceId": 1797359231
+    },
+    {
+      "monsterId": 288,
+      "pokemon": "Vigoroth",
+      "region": "Johto",
+      "location": "Ruins of Alph",
+      "secondsAgo": 1593,
+      "sourceId": 1797362053
     },
     {
       "monsterId": 421,
       "pokemon": "Cherrim",
       "region": "Sinnoh",
       "location": "Lake Verity",
-      "secondsAgo": 2895,
-      "sourceId": 1797360492
+      "secondsAgo": 3155,
+      "sourceId": 1797360491
     },
     {
       "monsterId": 291,
       "pokemon": "Ninjask",
       "region": "Unova",
       "location": "Route 11",
-      "secondsAgo": 1631,
-      "sourceId": 1797361756
+      "secondsAgo": 1891,
+      "sourceId": 1797361755
     }
   ],
   "alpha": {
