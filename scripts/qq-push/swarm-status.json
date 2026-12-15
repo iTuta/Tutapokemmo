@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-15T06:11:00.876Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-15T06:15:58.230Z",
+  "swarms": [
+    {
+      "monsterId": 391,
+      "pokemon": "Monferno",
+      "region": "Sinnoh",
+      "location": "Route 211",
+      "sourceId": 1797316622,
+      "despawnTimestamp": 1797316622,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T06:37:02.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 409,
       "pokemon": "Rampardos",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 6789,
+      "secondsAgo": 7087,
       "sourceId": 1797308271
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 3300,
+      "secondsAgo": 3598,
       "sourceId": 1797311760
     },
     {
@@ -23,24 +35,16 @@
       "pokemon": "Hippowdon",
       "region": "Hoenn",
       "location": "Victory Road",
-      "secondsAgo": 2228,
+      "secondsAgo": 2526,
       "sourceId": 1797312832
-    },
-    {
-      "monsterId": 227,
-      "pokemon": "Skarmory",
-      "region": "Sinnoh",
-      "location": "Route 227",
-      "secondsAgo": 13110,
-      "sourceId": 1797301950
     },
     {
       "monsterId": 312,
       "pokemon": "Minun",
       "region": "Unova",
       "location": "Route 6",
-      "secondsAgo": 9404,
-      "sourceId": 1797305656
+      "secondsAgo": 9701,
+      "sourceId": 1797305657
     }
   ],
   "alpha": {
