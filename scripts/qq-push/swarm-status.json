@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-15T04:15:58.592Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-15T04:20:49.961Z",
+  "swarms": [
     {
-      "monsterId": 357,
-      "pokemon": "Tropius",
+      "monsterId": 409,
+      "pokemon": "Rampardos",
       "region": "Kanto",
-      "location": "Bond Bridge",
-      "secondsAgo": 10455,
-      "sourceId": 1797297703
-    },
+      "location": "Tanoby Ruins",
+      "sourceId": 1797309770,
+      "despawnTimestamp": 1797309770,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T04:42:50.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Johto",
       "location": "Route 37",
-      "secondsAgo": 9442,
+      "secondsAgo": 9733,
       "sourceId": 1797298716
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 15490,
+      "secondsAgo": 15781,
       "sourceId": 1797292668
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
-      "secondsAgo": 6208,
+      "secondsAgo": 6499,
       "sourceId": 1797301950
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Minun",
       "region": "Unova",
       "location": "Route 6",
-      "secondsAgo": 2501,
-      "sourceId": 1797305657
+      "secondsAgo": 2793,
+      "sourceId": 1797305656
     }
   ],
   "alpha": {
