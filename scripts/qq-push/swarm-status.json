@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-15T03:31:37.124Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-15T03:36:08.505Z",
+  "swarms": [
+    {
+      "monsterId": 312,
+      "pokemon": "Minun",
+      "region": "Unova",
+      "location": "Route 6",
+      "sourceId": 1797307156,
+      "despawnTimestamp": 1797307156,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T03:59:16.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 357,
       "pokemon": "Tropius",
       "region": "Kanto",
       "location": "Bond Bridge",
-      "secondsAgo": 7794,
+      "secondsAgo": 8065,
       "sourceId": 1797297703
     },
     {
@@ -15,24 +27,16 @@
       "pokemon": "Zorua",
       "region": "Johto",
       "location": "Route 37",
-      "secondsAgo": 6780,
-      "sourceId": 1797298717
+      "secondsAgo": 7052,
+      "sourceId": 1797298716
     },
     {
       "monsterId": 227,
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
-      "secondsAgo": 3546,
-      "sourceId": 1797301951
-    },
-    {
-      "monsterId": 125,
-      "pokemon": "Electabuzz",
-      "region": "Unova",
-      "location": "Chargestone Cave",
-      "secondsAgo": 3931,
-      "sourceId": 1797301566
+      "secondsAgo": 3818,
+      "sourceId": 1797301950
     }
   ],
   "alpha": {
