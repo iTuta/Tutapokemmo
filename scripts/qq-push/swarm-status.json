@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-15T01:45:53.664Z",
+  "fetchedAt": "2026-12-15T01:51:21.788Z",
   "swarms": [
-    {
-      "monsterId": 357,
-      "pokemon": "Tropius",
-      "region": "Kanto",
-      "location": "Bond Bridge",
-      "sourceId": 1797299202,
-      "despawnTimestamp": 1797299202,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-15T01:46:42.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 357,
+      "pokemon": "Tropius",
+      "region": "Kanto",
+      "location": "Bond Bridge",
+      "secondsAgo": 1778,
+      "sourceId": 1797297703
+    },
+    {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 6485,
+      "secondsAgo": 6813,
       "sourceId": 1797292668
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 10423,
+      "secondsAgo": 10751,
       "sourceId": 1797288730
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 6165,
+      "secondsAgo": 6493,
       "sourceId": 1797292988
     }
   ],
