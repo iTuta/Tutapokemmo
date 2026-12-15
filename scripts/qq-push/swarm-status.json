@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-15T02:21:31.342Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-15T02:26:11.424Z",
+  "swarms": [
+    {
+      "monsterId": 125,
+      "pokemon": "Electabuzz",
+      "region": "Unova",
+      "location": "Chargestone Cave",
+      "sourceId": 1797303065,
+      "despawnTimestamp": 1797303065,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T02:51:05.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 357,
       "pokemon": "Tropius",
       "region": "Kanto",
       "location": "Bond Bridge",
-      "secondsAgo": 3588,
+      "secondsAgo": 3868,
       "sourceId": 1797297703
     },
     {
@@ -15,44 +27,28 @@
       "pokemon": "Zorua",
       "region": "Johto",
       "location": "Route 37",
-      "secondsAgo": 2574,
-      "sourceId": 1797298717
-    },
-    {
-      "monsterId": 213,
-      "pokemon": "Shuckle",
-      "region": "Hoenn",
-      "location": "Seafloor Cavern",
-      "secondsAgo": 8623,
-      "sourceId": 1797292668
+      "secondsAgo": 2855,
+      "sourceId": 1797298716
     },
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 12561,
+      "secondsAgo": 12841,
       "sourceId": 1797288730
-    },
-    {
-      "monsterId": 148,
-      "pokemon": "Dragonair",
-      "region": "Unova",
-      "location": "Dragonspiral Tower",
-      "secondsAgo": 8303,
-      "sourceId": 1797292988
     }
   ],
   "alpha": {
-    "monsterId": 113,
-    "pokemon": "Chansey",
-    "region": "Kanto",
-    "location": "Three Isle Port",
-    "sourceId": 1797271165,
-    "despawnTimestamp": 1797288265,
+    "monsterId": 302,
+    "pokemon": "Sableye",
+    "region": "Hoenn",
+    "location": "Victory Road",
+    "sourceId": 1797288864,
+    "despawnTimestamp": 1797305964,
     "hasValuable": false,
-    "timestampUtc": "2026-12-14T17:59:25.000Z",
-    "timestampRaw": "2026-12-14T17:59:25.000Z",
-    "publishedBy": "Guanabacha"
+    "timestampUtc": "2026-12-14T22:54:24.000Z",
+    "timestampRaw": "2026-12-14T22:54:24.000Z",
+    "publishedBy": ""
   }
 }
