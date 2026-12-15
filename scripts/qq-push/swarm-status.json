@@ -1,53 +1,53 @@
 {
-  "fetchedAt": "2026-12-15T15:36:19.718Z",
+  "fetchedAt": "2026-12-15T15:46:12.230Z",
   "swarms": [
+    {
+      "monsterId": 415,
+      "pokemon": "Combee",
+      "region": "Hoenn",
+      "location": "Route 117",
+      "sourceId": 1797350939,
+      "despawnTimestamp": 1797350939,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T16:08:59.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 376,
+      "pokemon": "Metagross",
+      "region": "Unova",
+      "location": "Giant Chasm",
+      "sourceId": 1797350959,
+      "despawnTimestamp": 1797350959,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T16:09:19.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 441,
       "pokemon": "Chatot",
       "region": "Kanto",
       "location": "Treasure Beach",
-      "sourceId": 1797349053,
-      "despawnTimestamp": 1797349053,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-15T15:37:33.000Z",
-      "publishedBy": ""
+      "secondsAgo": 2018,
+      "sourceId": 1797347554
+    },
+    {
+      "monsterId": 281,
+      "pokemon": "Kirlia",
+      "region": "Johto",
+      "location": "Route 43",
+      "secondsAgo": 3423,
+      "sourceId": 1797346149
     },
     {
       "monsterId": 357,
       "pokemon": "Tropius",
       "region": "Sinnoh",
       "location": "Route 226",
-      "sourceId": 1797349112,
-      "despawnTimestamp": 1797349111,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-15T15:38:32.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 281,
-      "pokemon": "Kirlia",
-      "region": "Johto",
-      "location": "Route 43",
-      "secondsAgo": 2830,
-      "sourceId": 1797346149
-    },
-    {
-      "monsterId": 260,
-      "pokemon": "Swampert",
-      "region": "Hoenn",
-      "location": "Route 109",
-      "secondsAgo": 15955,
-      "sourceId": 1797333024
-    },
-    {
-      "monsterId": 312,
-      "pokemon": "Minun",
-      "region": "Unova",
-      "location": "Route 6",
-      "secondsAgo": 6034,
-      "sourceId": 1797342945
+      "secondsAgo": 1960,
+      "sourceId": 1797347612
     }
   ],
   "alpha": {
