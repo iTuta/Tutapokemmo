@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-15T22:31:13.196Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-15T22:35:44.506Z",
+  "swarms": [
+    {
+      "monsterId": 339,
+      "pokemon": "Barboach",
+      "region": "Johto",
+      "location": "Slowpoke Well",
+      "sourceId": 1797375545,
+      "despawnTimestamp": 1797375544,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T22:59:05.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 137,
       "pokemon": "Porygon",
       "region": "Kanto",
       "location": "Pokemon Mansion",
-      "secondsAgo": 2659,
+      "secondsAgo": 2930,
       "sourceId": 1797371214
-    },
-    {
-      "monsterId": 288,
-      "pokemon": "Vigoroth",
-      "region": "Johto",
-      "location": "Ruins of Alph",
-      "secondsAgo": 11820,
-      "sourceId": 1797362053
     },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Hoenn",
       "location": "Route 103",
-      "secondsAgo": 3120,
+      "secondsAgo": 3391,
       "sourceId": 1797370753
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Drifblim",
       "region": "Sinnoh",
       "location": "Route 222",
-      "secondsAgo": 4641,
+      "secondsAgo": 4912,
       "sourceId": 1797369232
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Cacnea",
       "region": "Unova",
       "location": "Route 4",
-      "secondsAgo": 6447,
+      "secondsAgo": 6718,
       "sourceId": 1797367426
     }
   ],
