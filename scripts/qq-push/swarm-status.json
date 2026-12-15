@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-15T06:25:45.048Z",
+  "fetchedAt": "2026-12-15T06:31:32.692Z",
   "swarms": [
+    {
+      "monsterId": 6,
+      "pokemon": "Charizard",
+      "region": "Kanto",
+      "location": "Mt. Ember",
+      "sourceId": 1797317710,
+      "despawnTimestamp": 1797317710,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T06:55:10.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 391,
       "pokemon": "Monferno",
       "region": "Sinnoh",
       "location": "Route 211",
       "sourceId": 1797316622,
-      "despawnTimestamp": 1797316623,
+      "despawnTimestamp": 1797316622,
       "hasValuable": false,
       "timestampUtc": "2026-12-15T06:37:02.000Z",
       "publishedBy": ""
@@ -26,27 +37,19 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 409,
-      "pokemon": "Rampardos",
-      "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "secondsAgo": 7674,
-      "sourceId": 1797308271
-    },
-    {
       "monsterId": 469,
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 4184,
-      "sourceId": 1797311761
+      "secondsAgo": 4532,
+      "sourceId": 1797311760
     },
     {
       "monsterId": 450,
       "pokemon": "Hippowdon",
       "region": "Hoenn",
       "location": "Victory Road",
-      "secondsAgo": 3113,
+      "secondsAgo": 3460,
       "sourceId": 1797312832
     }
   ],
