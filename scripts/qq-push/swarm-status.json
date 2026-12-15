@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-15T18:26:21.358Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-15T18:31:02.041Z",
+  "swarms": [
     {
-      "monsterId": 441,
-      "pokemon": "Chatot",
+      "monsterId": 214,
+      "pokemon": "Heracross",
       "region": "Kanto",
-      "location": "Treasure Beach",
-      "secondsAgo": 11627,
-      "sourceId": 1797347554
-    },
+      "location": "Route 16",
+      "sourceId": 1797360731,
+      "despawnTimestamp": 1797360731,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T18:52:11.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 288,
       "pokemon": "Vigoroth",
       "region": "Johto",
       "location": "Ruins of Alph",
-      "secondsAgo": 8387,
+      "secondsAgo": 8668,
       "sourceId": 1797350794
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Combee",
       "region": "Hoenn",
       "location": "Route 117",
-      "secondsAgo": 9741,
+      "secondsAgo": 10022,
       "sourceId": 1797349440
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
-      "secondsAgo": 2098,
+      "secondsAgo": 2379,
       "sourceId": 1797357083
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 9722,
-      "sourceId": 1797349459
+      "secondsAgo": 10002,
+      "sourceId": 1797349460
     }
   ],
   "alpha": {
