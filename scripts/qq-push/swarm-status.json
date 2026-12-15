@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-15T09:30:57.043Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-15T09:35:56.431Z",
+  "swarms": [
+    {
+      "monsterId": 342,
+      "pokemon": "Crawdaunt",
+      "region": "Unova",
+      "location": "Route 3",
+      "sourceId": 1797328569,
+      "despawnTimestamp": 1797328569,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T09:56:09.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 161,
       "pokemon": "Sentret",
       "region": "Kanto",
       "location": "Route 1",
-      "secondsAgo": 4641,
+      "secondsAgo": 4940,
       "sourceId": 1797322416
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Exeggcute",
       "region": "Johto",
       "location": "Route 30",
-      "secondsAgo": 7403,
+      "secondsAgo": 7702,
       "sourceId": 1797319654
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Togekiss",
       "region": "Hoenn",
       "location": "Sky Pillar",
-      "secondsAgo": 4602,
+      "secondsAgo": 4901,
       "sourceId": 1797322455
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Ambipom",
       "region": "Sinnoh",
       "location": "Route 216",
-      "secondsAgo": 4611,
+      "secondsAgo": 4910,
       "sourceId": 1797322446
-    },
-    {
-      "monsterId": 311,
-      "pokemon": "Plusle",
-      "region": "Unova",
-      "location": "Route 5",
-      "secondsAgo": 11350,
-      "sourceId": 1797315707
     }
   ],
   "alpha": {
