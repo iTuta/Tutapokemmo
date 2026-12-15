@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T22:01:19.579Z",
+  "fetchedAt": "2026-12-15T22:06:11.619Z",
   "swarms": [
     {
       "monsterId": 137,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-15T22:11:53.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Hoenn",
-      "location": "Route 103",
-      "sourceId": 1797372252,
-      "despawnTimestamp": 1797372252,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-15T22:04:12.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,15 +19,23 @@
       "pokemon": "Vigoroth",
       "region": "Johto",
       "location": "Ruins of Alph",
-      "secondsAgo": 10026,
+      "secondsAgo": 10318,
       "sourceId": 1797362053
+    },
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Hoenn",
+      "location": "Route 103",
+      "secondsAgo": 1618,
+      "sourceId": 1797370753
     },
     {
       "monsterId": 426,
       "pokemon": "Drifblim",
       "region": "Sinnoh",
       "location": "Route 222",
-      "secondsAgo": 2847,
+      "secondsAgo": 3139,
       "sourceId": 1797369232
     }
   ],
