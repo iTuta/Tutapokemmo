@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-15T21:10:57.218Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-15T21:15:49.231Z",
+  "swarms": [
+    {
+      "monsterId": 426,
+      "pokemon": "Drifblim",
+      "region": "Sinnoh",
+      "location": "Route 222",
+      "sourceId": 1797370731,
+      "despawnTimestamp": 1797370731,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T21:38:51.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Kanto",
       "location": "Route 16",
-      "secondsAgo": 9825,
+      "secondsAgo": 10117,
       "sourceId": 1797359232
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Vigoroth",
       "region": "Johto",
       "location": "Ruins of Alph",
-      "secondsAgo": 7004,
+      "secondsAgo": 7296,
       "sourceId": 1797362053
     },
     {
@@ -23,16 +35,8 @@
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 6775,
+      "secondsAgo": 7067,
       "sourceId": 1797362282
-    },
-    {
-      "monsterId": 415,
-      "pokemon": "Combee",
-      "region": "Sinnoh",
-      "location": "Floaroma Meadow",
-      "secondsAgo": 3198,
-      "sourceId": 1797365859
     }
   ],
   "alpha": {
