@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T11:20:47.191Z",
+  "fetchedAt": "2026-12-15T11:25:58.402Z",
   "swarms": [
     {
       "monsterId": 320,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-15T11:33:18.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 260,
-      "pokemon": "Swampert",
-      "region": "Hoenn",
-      "location": "Route 109",
-      "sourceId": 1797333923,
-      "despawnTimestamp": 1797333923,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-15T11:25:23.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,15 +19,23 @@
       "pokemon": "Sentret",
       "region": "Kanto",
       "location": "Route 1",
-      "secondsAgo": 11231,
+      "secondsAgo": 11542,
       "sourceId": 1797322416
+    },
+    {
+      "monsterId": 260,
+      "pokemon": "Swampert",
+      "region": "Hoenn",
+      "location": "Route 109",
+      "secondsAgo": 934,
+      "sourceId": 1797333024
     },
     {
       "monsterId": 288,
       "pokemon": "Vigoroth",
       "region": "Sinnoh",
       "location": "Route 215",
-      "secondsAgo": 1714,
+      "secondsAgo": 2025,
       "sourceId": 1797331933
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 1739,
+      "secondsAgo": 2050,
       "sourceId": 1797331908
     }
   ],
