@@ -1,45 +1,52 @@
 {
-  "fetchedAt": "2026-12-15T12:45:44.412Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-15T12:50:56.988Z",
+  "swarms": [
     {
-      "monsterId": 161,
-      "pokemon": "Sentret",
+      "monsterId": 346,
+      "pokemon": "Cradily",
       "region": "Kanto",
-      "location": "Route 1",
-      "secondsAgo": 16328,
-      "sourceId": 1797322416
+      "location": "Weepth Chamber",
+      "sourceId": 1797340496,
+      "despawnTimestamp": 1797340495,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T13:14:56.000Z",
+      "publishedBy": ""
     },
     {
-      "monsterId": 320,
-      "pokemon": "Wailmer",
+      "monsterId": 152,
+      "pokemon": "Chikorita",
       "region": "Johto",
-      "location": "Route 40",
-      "secondsAgo": 5845,
-      "sourceId": 1797332899
-    },
+      "location": "Route 31",
+      "sourceId": 1797340453,
+      "despawnTimestamp": 1797340452,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T13:14:13.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 260,
       "pokemon": "Swampert",
       "region": "Hoenn",
       "location": "Route 109",
-      "secondsAgo": 5720,
-      "sourceId": 1797333024
+      "secondsAgo": 6033,
+      "sourceId": 1797333023
     },
     {
       "monsterId": 113,
       "pokemon": "Chansey",
       "region": "Sinnoh",
       "location": "Trophy Garden",
-      "secondsAgo": 1627,
-      "sourceId": 1797337117
+      "secondsAgo": 1940,
+      "sourceId": 1797337116
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Unova",
       "location": "Giant Chasm",
-      "secondsAgo": 6836,
+      "secondsAgo": 7148,
       "sourceId": 1797331908
     }
   ],
