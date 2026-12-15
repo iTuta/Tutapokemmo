@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T01:36:00.875Z",
+  "fetchedAt": "2026-12-15T01:40:55.262Z",
   "swarms": [
     {
       "monsterId": 357,
@@ -11,23 +11,26 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-15T01:46:42.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 570,
+      "pokemon": "Zorua",
+      "region": "Johto",
+      "location": "Route 37",
+      "sourceId": 1797300216,
+      "despawnTimestamp": 1797300216,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-15T02:03:36.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
-    {
-      "monsterId": 159,
-      "pokemon": "Croconaw",
-      "region": "Johto",
-      "location": "Whirl Islands",
-      "secondsAgo": 16458,
-      "sourceId": 1797282102
-    },
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Hoenn",
       "location": "Seafloor Cavern",
-      "secondsAgo": 5892,
+      "secondsAgo": 6187,
       "sourceId": 1797292668
     },
     {
@@ -35,15 +38,15 @@
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 9830,
-      "sourceId": 1797288730
+      "secondsAgo": 10124,
+      "sourceId": 1797288731
     },
     {
       "monsterId": 148,
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 5572,
+      "secondsAgo": 5867,
       "sourceId": 1797292988
     }
   ],
