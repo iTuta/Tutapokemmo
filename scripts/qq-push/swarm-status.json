@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T18:20:50.502Z",
+  "fetchedAt": "2026-12-16T18:25:54.351Z",
   "swarms": [
     {
       "monsterId": 319,
@@ -11,6 +11,17 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-16T18:29:08.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 242,
+      "pokemon": "Blissey",
+      "region": "Hoenn",
+      "location": "Artisan Cave",
+      "sourceId": 1797446760,
+      "despawnTimestamp": 1797446760,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-16T18:46:00.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -19,31 +30,23 @@
       "pokemon": "Spiritomb",
       "region": "Kanto",
       "location": "Lost Cave",
-      "secondsAgo": 3535,
+      "secondsAgo": 3839,
       "sourceId": 1797441715
-    },
-    {
-      "monsterId": 300,
-      "pokemon": "Skitty",
-      "region": "Hoenn",
-      "location": "Route 116",
-      "secondsAgo": 4693,
-      "sourceId": 1797440557
     },
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Sinnoh",
       "location": "Route 206",
-      "secondsAgo": 3507,
-      "sourceId": 1797441743
+      "secondsAgo": 3810,
+      "sourceId": 1797441744
     },
     {
       "monsterId": 335,
       "pokemon": "Zangoose",
       "region": "Unova",
       "location": "Route 7",
-      "secondsAgo": 4334,
+      "secondsAgo": 4638,
       "sourceId": 1797440916
     }
   ],
