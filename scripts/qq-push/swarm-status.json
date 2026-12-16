@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-16T18:25:54.351Z",
+  "fetchedAt": "2026-12-16T18:31:23.857Z",
   "swarms": [
-    {
-      "monsterId": 319,
-      "pokemon": "Sharpedo",
-      "region": "Johto",
-      "location": "Route 41",
-      "sourceId": 1797445748,
-      "despawnTimestamp": 1797445748,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-16T18:29:08.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Hoenn",
       "location": "Artisan Cave",
       "sourceId": 1797446760,
-      "despawnTimestamp": 1797446760,
+      "despawnTimestamp": 1797446759,
       "hasValuable": false,
       "timestampUtc": "2026-12-16T18:46:00.000Z",
       "publishedBy": ""
@@ -30,24 +19,32 @@
       "pokemon": "Spiritomb",
       "region": "Kanto",
       "location": "Lost Cave",
-      "secondsAgo": 3839,
+      "secondsAgo": 4168,
       "sourceId": 1797441715
+    },
+    {
+      "monsterId": 319,
+      "pokemon": "Sharpedo",
+      "region": "Johto",
+      "location": "Route 41",
+      "secondsAgo": 1634,
+      "sourceId": 1797444249
     },
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Sinnoh",
       "location": "Route 206",
-      "secondsAgo": 3810,
-      "sourceId": 1797441744
+      "secondsAgo": 4140,
+      "sourceId": 1797441743
     },
     {
       "monsterId": 335,
       "pokemon": "Zangoose",
       "region": "Unova",
       "location": "Route 7",
-      "secondsAgo": 4638,
-      "sourceId": 1797440916
+      "secondsAgo": 4968,
+      "sourceId": 1797440915
     }
   ],
   "alpha": {
