@@ -1,13 +1,36 @@
 {
-  "fetchedAt": "2026-12-16T20:50:53.728Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-16T20:55:51.516Z",
+  "swarms": [
+    {
+      "monsterId": 637,
+      "pokemon": "Volcarona",
+      "region": "Hoenn",
+      "location": "Scorched Slab",
+      "sourceId": 1797455865,
+      "despawnTimestamp": 1797455865,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-16T21:17:45.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 313,
+      "pokemon": "Volbeat",
+      "region": "Unova",
+      "location": "Route 8",
+      "sourceId": 1797455826,
+      "despawnTimestamp": 1797455826,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-16T21:17:06.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 451,
       "pokemon": "Skorupi",
       "region": "Kanto",
       "location": "Route 9",
-      "secondsAgo": 4512,
+      "secondsAgo": 4810,
       "sourceId": 1797449741
     },
     {
@@ -15,32 +38,16 @@
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 10004,
+      "secondsAgo": 10302,
       "sourceId": 1797444249
-    },
-    {
-      "monsterId": 242,
-      "pokemon": "Blissey",
-      "region": "Hoenn",
-      "location": "Artisan Cave",
-      "secondsAgo": 8993,
-      "sourceId": 1797445260
     },
     {
       "monsterId": 394,
       "pokemon": "Prinplup",
       "region": "Sinnoh",
       "location": "Route 220",
-      "secondsAgo": 6105,
+      "secondsAgo": 6403,
       "sourceId": 1797448148
-    },
-    {
-      "monsterId": 335,
-      "pokemon": "Zangoose",
-      "region": "Unova",
-      "location": "Route 7",
-      "secondsAgo": 13337,
-      "sourceId": 1797440916
     }
   ],
   "alpha": {
