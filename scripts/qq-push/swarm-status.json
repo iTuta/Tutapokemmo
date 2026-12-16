@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-16T07:01:30.460Z",
+  "fetchedAt": "2026-12-16T07:06:18.135Z",
   "swarms": [
+    {
+      "monsterId": 299,
+      "pokemon": "Nosepass",
+      "region": "Kanto",
+      "location": "Mt. Moon",
+      "sourceId": 1797406184,
+      "despawnTimestamp": 1797406184,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-16T07:29:44.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 106,
       "pokemon": "Hitmonlee",
       "region": "Unova",
       "location": "Victory Road",
       "sourceId": 1797405144,
-      "despawnTimestamp": 1797405143,
+      "despawnTimestamp": 1797405144,
       "hasValuable": false,
       "timestampUtc": "2026-12-16T07:12:24.000Z",
       "publishedBy": ""
@@ -15,19 +26,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 350,
-      "pokemon": "Milotic",
-      "region": "Kanto",
-      "location": "Resort Gorgeous",
-      "secondsAgo": 20052,
-      "sourceId": 1797384438
-    },
-    {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Johto",
       "location": "Route 28",
-      "secondsAgo": 2137,
+      "secondsAgo": 2425,
       "sourceId": 1797402353
     },
     {
@@ -35,16 +38,16 @@
       "pokemon": "Grovyle",
       "region": "Hoenn",
       "location": "Route 118",
-      "secondsAgo": 2247,
-      "sourceId": 1797402243
+      "secondsAgo": 2534,
+      "sourceId": 1797402244
     },
     {
       "monsterId": 122,
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 23192,
-      "sourceId": 1797381298
+      "secondsAgo": 23479,
+      "sourceId": 1797381299
     }
   ],
   "alpha": {
