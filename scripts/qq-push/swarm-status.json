@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-16T22:30:55.617Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-16T22:36:14.905Z",
+  "swarms": [
     {
-      "monsterId": 359,
-      "pokemon": "Absol",
+      "monsterId": 637,
+      "pokemon": "Volcarona",
       "region": "Johto",
-      "location": "Route 28",
-      "secondsAgo": 4472,
-      "sourceId": 1797455783
-    },
+      "location": "Bell Tower",
+      "sourceId": 1797462002,
+      "despawnTimestamp": 1797462001,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-16T23:00:02.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Hoenn",
       "location": "Scorched Slab",
-      "secondsAgo": 5889,
+      "secondsAgo": 6208,
       "sourceId": 1797454366
     },
     {
@@ -23,15 +27,15 @@
       "pokemon": "Tauros",
       "region": "Sinnoh",
       "location": "Valor Lakefront",
-      "secondsAgo": 1599,
-      "sourceId": 1797458656
+      "secondsAgo": 1919,
+      "sourceId": 1797458655
     },
     {
       "monsterId": 313,
       "pokemon": "Volbeat",
       "region": "Unova",
       "location": "Route 8",
-      "secondsAgo": 5928,
+      "secondsAgo": 6247,
       "sourceId": 1797454327
     }
   ],
