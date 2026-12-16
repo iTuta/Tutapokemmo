@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-16T01:25:50.190Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-16T01:30:58.669Z",
+  "swarms": [
     {
-      "monsterId": 122,
-      "pokemon": "Mr. Mime",
+      "monsterId": 350,
+      "pokemon": "Milotic",
       "region": "Kanto",
-      "location": "Route 21",
-      "secondsAgo": 3701,
-      "sourceId": 1797380649
-    },
+      "location": "Resort Gorgeous",
+      "sourceId": 1797385938,
+      "despawnTimestamp": 1797385937,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-16T01:52:18.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 339,
       "pokemon": "Barboach",
       "region": "Johto",
       "location": "Slowpoke Well",
-      "secondsAgo": 10304,
-      "sourceId": 1797374046
+      "secondsAgo": 10613,
+      "sourceId": 1797374045
     },
     {
       "monsterId": 259,
       "pokemon": "Marshtomp",
       "region": "Hoenn",
       "location": "Route 124",
-      "secondsAgo": 1681,
-      "sourceId": 1797382669
+      "secondsAgo": 1990,
+      "sourceId": 1797382668
     },
     {
       "monsterId": 122,
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 3052,
+      "secondsAgo": 3360,
       "sourceId": 1797381298
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 1572,
+      "secondsAgo": 1880,
       "sourceId": 1797382778
     }
   ],
