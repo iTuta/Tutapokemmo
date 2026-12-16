@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-16T12:35:52.209Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-16T12:40:49.503Z",
+  "swarms": [
+    {
+      "monsterId": 637,
+      "pokemon": "Volcarona",
+      "region": "Unova",
+      "location": "Relic Castle",
+      "sourceId": 1797426150,
+      "despawnTimestamp": 1797426150,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-16T13:02:30.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Kanto",
       "location": "Icefall Cave",
-      "secondsAgo": 6559,
+      "secondsAgo": 6856,
       "sourceId": 1797417993
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Luvdisc",
       "region": "Johto",
       "location": "Route 47",
-      "secondsAgo": 8808,
+      "secondsAgo": 9105,
       "sourceId": 1797415744
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Magby",
       "region": "Hoenn",
       "location": "Mt. Chimney",
-      "secondsAgo": 2019,
+      "secondsAgo": 2316,
       "sourceId": 1797422533
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Shroomish",
       "region": "Sinnoh",
       "location": "Route 201",
-      "secondsAgo": 8085,
+      "secondsAgo": 8382,
       "sourceId": 1797416467
-    },
-    {
-      "monsterId": 106,
-      "pokemon": "Hitmonlee",
-      "region": "Unova",
-      "location": "Victory Road",
-      "secondsAgo": 20907,
-      "sourceId": 1797403645
     }
   ],
   "alpha": {
