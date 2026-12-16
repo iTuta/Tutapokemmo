@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-16T16:40:44.353Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-16T16:45:51.725Z",
+  "swarms": [
+    {
+      "monsterId": 348,
+      "pokemon": "Armaldo",
+      "region": "Kanto",
+      "location": "Viapois Chamber",
+      "sourceId": 1797440870,
+      "despawnTimestamp": 1797440870,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-16T17:07:50.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
-      "monsterId": 370,
-      "pokemon": "Luvdisc",
-      "region": "Kanto",
-      "location": "Route 19",
-      "secondsAgo": 8805,
-      "sourceId": 1797430439
+      "monsterId": 143,
+      "pokemon": "Snorlax",
+      "region": "Johto",
+      "location": "Victory Road",
+      "secondsAgo": 5104,
+      "sourceId": 1797434447
     },
     {
       "monsterId": 468,
       "pokemon": "Togekiss",
       "region": "Hoenn",
       "location": "Sky Pillar",
-      "secondsAgo": 3805,
+      "secondsAgo": 4112,
       "sourceId": 1797435439
     },
     {
@@ -23,15 +35,15 @@
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
-      "secondsAgo": 9322,
-      "sourceId": 1797429922
+      "secondsAgo": 9630,
+      "sourceId": 1797429921
     },
     {
       "monsterId": 229,
       "pokemon": "Houndoom",
       "region": "Unova",
       "location": "Route 15",
-      "secondsAgo": 4451,
+      "secondsAgo": 4758,
       "sourceId": 1797434793
     }
   ],
@@ -45,6 +57,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-16T12:00:16.000Z",
     "timestampRaw": "2026-12-16T12:00:16.000Z",
-    "publishedBy": ""
+    "publishedBy": "pinchy9"
   }
 }
