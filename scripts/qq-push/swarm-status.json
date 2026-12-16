@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T13:35:48.333Z",
+  "fetchedAt": "2026-12-16T13:41:20.299Z",
   "swarms": [
     {
       "monsterId": 134,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-16T13:49:49.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 389,
-      "pokemon": "Torterra",
-      "region": "Sinnoh",
-      "location": "Route 212",
-      "sourceId": 1797428404,
-      "despawnTimestamp": 1797428403,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-16T13:40:04.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,7 +19,7 @@
       "pokemon": "Lapras",
       "region": "Kanto",
       "location": "Icefall Cave",
-      "secondsAgo": 10155,
+      "secondsAgo": 10487,
       "sourceId": 1797417993
     },
     {
@@ -38,15 +27,23 @@
       "pokemon": "Luvdisc",
       "region": "Johto",
       "location": "Route 47",
-      "secondsAgo": 12404,
+      "secondsAgo": 12736,
       "sourceId": 1797415744
+    },
+    {
+      "monsterId": 389,
+      "pokemon": "Torterra",
+      "region": "Sinnoh",
+      "location": "Route 212",
+      "secondsAgo": 1576,
+      "sourceId": 1797426904
     },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Unova",
       "location": "Relic Castle",
-      "secondsAgo": 3497,
+      "secondsAgo": 3829,
       "sourceId": 1797424651
     }
   ],
