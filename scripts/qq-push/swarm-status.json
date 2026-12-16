@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T01:45:54.505Z",
+  "fetchedAt": "2026-12-16T01:51:00.440Z",
   "swarms": [
     {
       "monsterId": 350,
@@ -11,23 +11,26 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-16T01:52:18.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 160,
+      "pokemon": "Feraligatr",
+      "region": "Johto",
+      "location": "Tohjo Falls",
+      "sourceId": 1797387224,
+      "despawnTimestamp": 1797387224,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-16T02:13:44.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
-    {
-      "monsterId": 339,
-      "pokemon": "Barboach",
-      "region": "Johto",
-      "location": "Slowpoke Well",
-      "secondsAgo": 11509,
-      "sourceId": 1797374045
-    },
     {
       "monsterId": 259,
       "pokemon": "Marshtomp",
       "region": "Hoenn",
       "location": "Route 124",
-      "secondsAgo": 2886,
+      "secondsAgo": 3192,
       "sourceId": 1797382668
     },
     {
@@ -35,7 +38,7 @@
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 4256,
+      "secondsAgo": 4562,
       "sourceId": 1797381298
     },
     {
@@ -43,7 +46,7 @@
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 2776,
+      "secondsAgo": 3082,
       "sourceId": 1797382778
     }
   ],
