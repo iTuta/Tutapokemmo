@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-16T00:45:51.465Z",
+  "fetchedAt": "2026-12-16T00:51:06.774Z",
   "swarms": [
-    {
-      "monsterId": 122,
-      "pokemon": "Mr. Mime",
-      "region": "Kanto",
-      "location": "Route 21",
-      "sourceId": 1797382148,
-      "despawnTimestamp": 1797382148,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-16T00:49:08.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 122,
       "pokemon": "Mr. Mime",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 122,
+      "pokemon": "Mr. Mime",
+      "region": "Kanto",
+      "location": "Route 21",
+      "secondsAgo": 1618,
+      "sourceId": 1797380648
+    },
+    {
       "monsterId": 339,
       "pokemon": "Barboach",
       "region": "Johto",
       "location": "Slowpoke Well",
-      "secondsAgo": 7906,
+      "secondsAgo": 8221,
       "sourceId": 1797374045
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Pineco",
       "region": "Hoenn",
       "location": "Route 103",
-      "secondsAgo": 11198,
+      "secondsAgo": 11513,
       "sourceId": 1797370753
     },
     {
@@ -46,8 +43,8 @@
       "pokemon": "Cacnea",
       "region": "Unova",
       "location": "Route 4",
-      "secondsAgo": 14525,
-      "sourceId": 1797367426
+      "secondsAgo": 14841,
+      "sourceId": 1797367425
     }
   ],
   "alpha": {
