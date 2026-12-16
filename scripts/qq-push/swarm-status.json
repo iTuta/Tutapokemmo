@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-16T17:05:42.929Z",
+  "fetchedAt": "2026-12-16T17:11:17.641Z",
   "swarms": [
-    {
-      "monsterId": 348,
-      "pokemon": "Armaldo",
-      "region": "Kanto",
-      "location": "Viapois Chamber",
-      "sourceId": 1797440870,
-      "despawnTimestamp": 1797440869,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-16T17:07:50.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 300,
       "pokemon": "Skitty",
@@ -22,15 +11,34 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-16T17:27:37.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 335,
+      "pokemon": "Zangoose",
+      "region": "Unova",
+      "location": "Route 7",
+      "sourceId": 1797442415,
+      "despawnTimestamp": 1797442415,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-16T17:33:35.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
+    {
+      "monsterId": 348,
+      "pokemon": "Armaldo",
+      "region": "Kanto",
+      "location": "Viapois Chamber",
+      "secondsAgo": 1526,
+      "sourceId": 1797439551
+    },
     {
       "monsterId": 143,
       "pokemon": "Snorlax",
       "region": "Johto",
       "location": "Victory Road",
-      "secondsAgo": 6295,
+      "secondsAgo": 6630,
       "sourceId": 1797434447
     },
     {
@@ -38,16 +46,8 @@
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
-      "secondsAgo": 10821,
+      "secondsAgo": 11156,
       "sourceId": 1797429921
-    },
-    {
-      "monsterId": 229,
-      "pokemon": "Houndoom",
-      "region": "Unova",
-      "location": "Route 15",
-      "secondsAgo": 5949,
-      "sourceId": 1797434793
     }
   ],
   "alpha": {
