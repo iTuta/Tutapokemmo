@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T10:25:42.998Z",
+  "fetchedAt": "2026-12-17T10:31:31.952Z",
   "swarms": [
     {
       "monsterId": 155,
@@ -7,7 +7,7 @@
       "region": "Johto",
       "location": "Route 33",
       "sourceId": 1797504541,
-      "despawnTimestamp": 1797504540,
+      "despawnTimestamp": 1797504541,
       "hasValuable": false,
       "timestampUtc": "2026-12-17T10:49:01.000Z",
       "publishedBy": ""
@@ -22,6 +22,17 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-17T10:44:00.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 162,
+      "pokemon": "Furret",
+      "region": "Unova",
+      "location": "Abundant Shrine",
+      "sourceId": 1797504677,
+      "despawnTimestamp": 1797504676,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T10:51:17.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,36 +41,20 @@
       "pokemon": "Bastiodon",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 6642,
+      "secondsAgo": 6991,
       "sourceId": 1797496500
-    },
-    {
-      "monsterId": 479,
-      "pokemon": "Rotom",
-      "region": "Hoenn",
-      "location": "New Mauville",
-      "secondsAgo": 15954,
-      "sourceId": 1797487188
-    },
-    {
-      "monsterId": 455,
-      "pokemon": "Carnivine",
-      "region": "Unova",
-      "location": "Route 18",
-      "secondsAgo": 7400,
-      "sourceId": 1797495742
     }
   ],
   "alpha": {
-    "monsterId": 419,
-    "pokemon": "Floatzel",
-    "region": "Unova",
-    "location": "Route 3",
-    "sourceId": 1797467186,
-    "despawnTimestamp": 1797484286,
+    "monsterId": 262,
+    "pokemon": "Mightyena",
+    "region": "Hoenn",
+    "location": "Route 103",
+    "sourceId": 1797490608,
+    "despawnTimestamp": 1797507708,
     "hasValuable": false,
-    "timestampUtc": "2026-12-17T00:26:26.000Z",
-    "timestampRaw": "2026-12-17T00:26:26.000Z",
-    "publishedBy": "badumbabam"
+    "timestampUtc": "2026-12-17T06:56:48.000Z",
+    "timestampRaw": "2026-12-17T06:56:48.000Z",
+    "publishedBy": ""
   }
 }
