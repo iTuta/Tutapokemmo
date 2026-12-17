@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-17T20:30:58.477Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-17T20:36:05.130Z",
+  "swarms": [
+    {
+      "monsterId": 153,
+      "pokemon": "Bayleef",
+      "region": "Johto",
+      "location": "National Park",
+      "sourceId": 1797541035,
+      "despawnTimestamp": 1797541035,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T20:57:15.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 441,
       "pokemon": "Chatot",
       "region": "Kanto",
       "location": "Treasure Beach",
-      "secondsAgo": 4754,
+      "secondsAgo": 5061,
       "sourceId": 1797534704
-    },
-    {
-      "monsterId": 474,
-      "pokemon": "Porygon-Z",
-      "region": "Johto",
-      "location": "Team Rocket HQ",
-      "secondsAgo": 11740,
-      "sourceId": 1797527718
     },
     {
       "monsterId": 211,
       "pokemon": "Qwilfish",
       "region": "Hoenn",
       "location": "Route 125",
-      "secondsAgo": 1733,
+      "secondsAgo": 2040,
       "sourceId": 1797537725
     },
     {
@@ -31,8 +35,8 @@
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 3802,
-      "sourceId": 1797535656
+      "secondsAgo": 4108,
+      "sourceId": 1797535657
     }
   ],
   "alpha": {
