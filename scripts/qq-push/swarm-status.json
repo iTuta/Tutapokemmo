@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-17T19:11:16.364Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-17T19:16:06.698Z",
+  "swarms": [
     {
-      "monsterId": 1,
-      "pokemon": "Bulbasaur",
+      "monsterId": 441,
+      "pokemon": "Chatot",
       "region": "Kanto",
-      "location": "Viridian Forest",
-      "secondsAgo": 11696,
-      "sourceId": 1797522980
-    },
+      "location": "Treasure Beach",
+      "sourceId": 1797536203,
+      "despawnTimestamp": 1797536203,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T19:36:43.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 474,
       "pokemon": "Porygon-Z",
       "region": "Johto",
       "location": "Team Rocket HQ",
-      "secondsAgo": 6958,
+      "secondsAgo": 7248,
       "sourceId": 1797527718
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Remoraid",
       "region": "Hoenn",
       "location": "Route 108",
-      "secondsAgo": 6968,
+      "secondsAgo": 7258,
       "sourceId": 1797527708
     },
     {
@@ -31,16 +35,16 @@
       "pokemon": "Snorlax",
       "region": "Sinnoh",
       "location": "Victory Road",
-      "secondsAgo": 4294,
-      "sourceId": 1797530382
+      "secondsAgo": 4585,
+      "sourceId": 1797530381
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 6701,
-      "sourceId": 1797527975
+      "secondsAgo": 6992,
+      "sourceId": 1797527974
     }
   ],
   "alpha": {
