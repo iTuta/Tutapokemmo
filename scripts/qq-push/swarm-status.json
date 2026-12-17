@@ -1,15 +1,26 @@
 {
-  "fetchedAt": "2026-12-17T02:55:50.446Z",
+  "fetchedAt": "2026-12-17T03:01:06.983Z",
   "swarms": [
     {
-      "monsterId": 391,
-      "pokemon": "Monferno",
-      "region": "Sinnoh",
-      "location": "Route 211",
-      "sourceId": 1797476266,
-      "despawnTimestamp": 1797476266,
+      "monsterId": 335,
+      "pokemon": "Zangoose",
+      "region": "Kanto",
+      "location": "Route 14",
+      "sourceId": 1797477859,
+      "despawnTimestamp": 1797477858,
       "hasValuable": false,
-      "timestampUtc": "2026-12-17T02:57:46.000Z",
+      "timestampUtc": "2026-12-17T03:24:19.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Hoenn",
+      "location": "Route 106",
+      "sourceId": 1797477933,
+      "despawnTimestamp": 1797477933,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T03:25:33.000Z",
       "publishedBy": ""
     },
     {
@@ -26,28 +37,20 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 451,
-      "pokemon": "Skorupi",
-      "region": "Kanto",
-      "location": "Route 9",
-      "secondsAgo": 26409,
-      "sourceId": 1797449741
-    },
-    {
       "monsterId": 375,
       "pokemon": "Metang",
       "region": "Johto",
       "location": "Ice Path",
-      "secondsAgo": 4193,
+      "secondsAgo": 4509,
       "sourceId": 1797471957
     },
     {
-      "monsterId": 321,
-      "pokemon": "Wailord",
-      "region": "Hoenn",
-      "location": "Route 129",
-      "secondsAgo": 8643,
-      "sourceId": 1797467507
+      "monsterId": 391,
+      "pokemon": "Monferno",
+      "region": "Sinnoh",
+      "location": "Route 211",
+      "secondsAgo": 1700,
+      "sourceId": 1797474766
     }
   ],
   "alpha": {
