@@ -1,45 +1,49 @@
 {
-  "fetchedAt": "2026-12-17T07:45:47.222Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-17T07:50:56.776Z",
+  "swarms": [
+    {
+      "monsterId": 359,
+      "pokemon": "Absol",
+      "region": "Johto",
+      "location": "Route 28",
+      "sourceId": 1797495128,
+      "despawnTimestamp": 1797495128,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T08:12:08.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 335,
       "pokemon": "Zangoose",
       "region": "Kanto",
       "location": "Route 14",
-      "secondsAgo": 17187,
-      "sourceId": 1797476360
-    },
-    {
-      "monsterId": 213,
-      "pokemon": "Shuckle",
-      "region": "Johto",
-      "location": "Cliff Cave",
-      "secondsAgo": 11238,
-      "sourceId": 1797482309
+      "secondsAgo": 17497,
+      "sourceId": 1797476359
     },
     {
       "monsterId": 479,
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
-      "secondsAgo": 6358,
-      "sourceId": 1797487189
+      "secondsAgo": 6668,
+      "sourceId": 1797487188
     },
     {
       "monsterId": 449,
       "pokemon": "Hippopotas",
       "region": "Sinnoh",
       "location": "Maniac Tunnel",
-      "secondsAgo": 7859,
-      "sourceId": 1797485688
+      "secondsAgo": 8169,
+      "sourceId": 1797485687
     },
     {
       "monsterId": 229,
       "pokemon": "Houndoom",
       "region": "Unova",
       "location": "Route 15",
-      "secondsAgo": 18297,
+      "secondsAgo": 18606,
       "sourceId": 1797475250
     }
   ],
