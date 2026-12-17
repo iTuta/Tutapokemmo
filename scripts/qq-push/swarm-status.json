@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-17T05:30:54.101Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-17T05:35:44.800Z",
+  "swarms": [
+    {
+      "monsterId": 449,
+      "pokemon": "Hippopotas",
+      "region": "Sinnoh",
+      "location": "Maniac Tunnel",
+      "sourceId": 1797487186,
+      "despawnTimestamp": 1797487186,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T05:59:46.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 335,
       "pokemon": "Zangoose",
       "region": "Kanto",
       "location": "Route 14",
-      "secondsAgo": 9094,
-      "sourceId": 1797476360
+      "secondsAgo": 9385,
+      "sourceId": 1797476359
     },
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Johto",
       "location": "Cliff Cave",
-      "secondsAgo": 3145,
+      "secondsAgo": 3435,
       "sourceId": 1797482309
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Staryu",
       "region": "Hoenn",
       "location": "Route 106",
-      "secondsAgo": 9020,
+      "secondsAgo": 9310,
       "sourceId": 1797476434
-    },
-    {
-      "monsterId": 448,
-      "pokemon": "Lucario",
-      "region": "Sinnoh",
-      "location": "Iron Island",
-      "secondsAgo": 3042,
-      "sourceId": 1797482412
     },
     {
       "monsterId": 229,
       "pokemon": "Houndoom",
       "region": "Unova",
       "location": "Route 15",
-      "secondsAgo": 10204,
+      "secondsAgo": 10494,
       "sourceId": 1797475250
     }
   ],
