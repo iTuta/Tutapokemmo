@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-17T02:30:57.017Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-17T02:35:46.735Z",
+  "swarms": [
+    {
+      "monsterId": 391,
+      "pokemon": "Monferno",
+      "region": "Sinnoh",
+      "location": "Route 211",
+      "sourceId": 1797476266,
+      "despawnTimestamp": 1797476266,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T02:57:46.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 451,
       "pokemon": "Skorupi",
       "region": "Kanto",
       "location": "Route 9",
-      "secondsAgo": 24916,
-      "sourceId": 1797449740
+      "secondsAgo": 25205,
+      "sourceId": 1797449741
     },
     {
       "monsterId": 375,
       "pokemon": "Metang",
       "region": "Johto",
       "location": "Ice Path",
-      "secondsAgo": 2699,
+      "secondsAgo": 2989,
       "sourceId": 1797471957
     },
     {
@@ -23,24 +35,16 @@
       "pokemon": "Wailord",
       "region": "Hoenn",
       "location": "Route 129",
-      "secondsAgo": 7149,
+      "secondsAgo": 7439,
       "sourceId": 1797467507
-    },
-    {
-      "monsterId": 126,
-      "pokemon": "Magmar",
-      "region": "Sinnoh",
-      "location": "Fuego Ironworks",
-      "secondsAgo": 3508,
-      "sourceId": 1797471148
     },
     {
       "monsterId": 148,
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 8723,
-      "sourceId": 1797465933
+      "secondsAgo": 9012,
+      "sourceId": 1797465934
     }
   ],
   "alpha": {
