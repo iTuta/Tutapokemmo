@@ -1,28 +1,6 @@
 {
-  "fetchedAt": "2026-12-17T17:35:48.619Z",
+  "fetchedAt": "2026-12-17T17:40:56.763Z",
   "swarms": [
-    {
-      "monsterId": 474,
-      "pokemon": "Porygon-Z",
-      "region": "Johto",
-      "location": "Team Rocket HQ",
-      "sourceId": 1797529218,
-      "despawnTimestamp": 1797529217,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-17T17:40:18.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 223,
-      "pokemon": "Remoraid",
-      "region": "Hoenn",
-      "location": "Route 108",
-      "sourceId": 1797529207,
-      "despawnTimestamp": 1797529207,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-17T17:40:07.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
@@ -41,15 +19,31 @@
       "pokemon": "Bulbasaur",
       "region": "Kanto",
       "location": "Viridian Forest",
-      "secondsAgo": 5969,
+      "secondsAgo": 6277,
       "sourceId": 1797522979
+    },
+    {
+      "monsterId": 474,
+      "pokemon": "Porygon-Z",
+      "region": "Johto",
+      "location": "Team Rocket HQ",
+      "secondsAgo": 1538,
+      "sourceId": 1797527718
+    },
+    {
+      "monsterId": 223,
+      "pokemon": "Remoraid",
+      "region": "Hoenn",
+      "location": "Route 108",
+      "secondsAgo": 1549,
+      "sourceId": 1797527707
     },
     {
       "monsterId": 83,
       "pokemon": "Farfetch&#x27;d",
       "region": "Sinnoh",
       "location": "Route 209",
-      "secondsAgo": 5856,
+      "secondsAgo": 6164,
       "sourceId": 1797523092
     }
   ],
