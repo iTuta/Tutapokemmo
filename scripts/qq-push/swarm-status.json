@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T03:05:47.543Z",
+  "fetchedAt": "2026-12-17T03:10:46.266Z",
   "swarms": [
     {
       "monsterId": 335,
@@ -7,7 +7,7 @@
       "region": "Kanto",
       "location": "Route 14",
       "sourceId": 1797477859,
-      "despawnTimestamp": 1797477858,
+      "despawnTimestamp": 1797477859,
       "hasValuable": false,
       "timestampUtc": "2026-12-17T03:24:19.000Z",
       "publishedBy": ""
@@ -22,17 +22,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-17T03:25:33.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 229,
-      "pokemon": "Houndoom",
-      "region": "Unova",
-      "location": "Route 15",
-      "sourceId": 1797476749,
-      "despawnTimestamp": 1797476749,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-17T03:05:49.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -41,7 +30,7 @@
       "pokemon": "Metang",
       "region": "Johto",
       "location": "Ice Path",
-      "secondsAgo": 4790,
+      "secondsAgo": 5089,
       "sourceId": 1797471957
     },
     {
@@ -49,8 +38,16 @@
       "pokemon": "Monferno",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 1980,
+      "secondsAgo": 2279,
       "sourceId": 1797474767
+    },
+    {
+      "monsterId": 229,
+      "pokemon": "Houndoom",
+      "region": "Unova",
+      "location": "Route 15",
+      "secondsAgo": 1796,
+      "sourceId": 1797475250
     }
   ],
   "alpha": {
