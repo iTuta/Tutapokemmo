@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-17T21:05:52.600Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-17T21:11:29.944Z",
+  "swarms": [
+    {
+      "monsterId": 299,
+      "pokemon": "Nosepass",
+      "region": "Hoenn",
+      "location": "Granite Cave",
+      "sourceId": 1797543267,
+      "despawnTimestamp": 1797543267,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T21:34:27.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 441,
       "pokemon": "Chatot",
       "region": "Kanto",
       "location": "Treasure Beach",
-      "secondsAgo": 6848,
-      "sourceId": 1797534704
+      "secondsAgo": 7186,
+      "sourceId": 1797534703
     },
     {
       "monsterId": 153,
       "pokemon": "Bayleef",
       "region": "Johto",
       "location": "National Park",
-      "secondsAgo": 2017,
+      "secondsAgo": 2354,
       "sourceId": 1797539535
-    },
-    {
-      "monsterId": 211,
-      "pokemon": "Qwilfish",
-      "region": "Hoenn",
-      "location": "Route 125",
-      "secondsAgo": 3827,
-      "sourceId": 1797537725
     },
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 5896,
+      "secondsAgo": 6233,
       "sourceId": 1797535656
     }
   ],
