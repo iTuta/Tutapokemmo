@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-17T19:35:59.104Z",
+  "fetchedAt": "2026-12-17T19:41:28.126Z",
   "swarms": [
-    {
-      "monsterId": 441,
-      "pokemon": "Chatot",
-      "region": "Kanto",
-      "location": "Treasure Beach",
-      "sourceId": 1797536203,
-      "despawnTimestamp": 1797536203,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-17T19:36:43.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 441,
+      "pokemon": "Chatot",
+      "region": "Kanto",
+      "location": "Treasure Beach",
+      "secondsAgo": 1784,
+      "sourceId": 1797534704
+    },
+    {
       "monsterId": 474,
       "pokemon": "Porygon-Z",
       "region": "Johto",
       "location": "Team Rocket HQ",
-      "secondsAgo": 8440,
+      "secondsAgo": 8769,
       "sourceId": 1797527719
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Remoraid",
       "region": "Hoenn",
       "location": "Route 108",
-      "secondsAgo": 8451,
+      "secondsAgo": 8780,
       "sourceId": 1797527708
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 8184,
+      "secondsAgo": 8513,
       "sourceId": 1797527975
     }
   ],
