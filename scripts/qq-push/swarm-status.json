@@ -1,44 +1,29 @@
 {
-  "fetchedAt": "2026-12-17T00:26:12.675Z",
-  "swarms": [
-    {
-      "monsterId": 438,
-      "pokemon": "Bonsly",
-      "region": "Johto",
-      "location": "Ilex Forest",
-      "sourceId": 1797467278,
-      "despawnTimestamp": 1797467277,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-17T00:27:58.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 148,
-      "pokemon": "Dragonair",
-      "region": "Unova",
-      "location": "Dragonspiral Tower",
-      "sourceId": 1797467313,
-      "despawnTimestamp": 1797467313,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-17T00:28:33.000Z",
-      "publishedBy": ""
-    }
-  ],
+  "fetchedAt": "2026-12-17T00:30:59.266Z",
+  "swarms": [],
   "lastSeen": [
     {
       "monsterId": 451,
       "pokemon": "Skorupi",
       "region": "Kanto",
       "location": "Route 9",
-      "secondsAgo": 17431,
+      "secondsAgo": 17718,
       "sourceId": 1797449741
+    },
+    {
+      "monsterId": 438,
+      "pokemon": "Bonsly",
+      "region": "Johto",
+      "location": "Ilex Forest",
+      "secondsAgo": 1560,
+      "sourceId": 1797465899
     },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Hoenn",
       "location": "Scorched Slab",
-      "secondsAgo": 12806,
+      "secondsAgo": 13093,
       "sourceId": 1797454366
     },
     {
@@ -46,8 +31,16 @@
       "pokemon": "Tauros",
       "region": "Sinnoh",
       "location": "Valor Lakefront",
-      "secondsAgo": 8516,
+      "secondsAgo": 8803,
       "sourceId": 1797458656
+    },
+    {
+      "monsterId": 148,
+      "pokemon": "Dragonair",
+      "region": "Unova",
+      "location": "Dragonspiral Tower",
+      "secondsAgo": 1525,
+      "sourceId": 1797465934
     }
   ],
   "alpha": {
