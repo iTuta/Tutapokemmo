@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-17T19:56:33.389Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-17T20:03:35.576Z",
+  "swarms": [
+    {
+      "monsterId": 211,
+      "pokemon": "Qwilfish",
+      "region": "Hoenn",
+      "location": "Route 125",
+      "sourceId": 1797539224,
+      "despawnTimestamp": 1797539224,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T20:27:04.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 441,
       "pokemon": "Chatot",
       "region": "Kanto",
       "location": "Treasure Beach",
-      "secondsAgo": 2689,
+      "secondsAgo": 3111,
       "sourceId": 1797534704
     },
     {
@@ -15,44 +27,28 @@
       "pokemon": "Porygon-Z",
       "region": "Johto",
       "location": "Team Rocket HQ",
-      "secondsAgo": 9675,
+      "secondsAgo": 10097,
       "sourceId": 1797527718
-    },
-    {
-      "monsterId": 223,
-      "pokemon": "Remoraid",
-      "region": "Hoenn",
-      "location": "Route 108",
-      "secondsAgo": 9685,
-      "sourceId": 1797527708
     },
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 1736,
-      "sourceId": 1797535657
-    },
-    {
-      "monsterId": 570,
-      "pokemon": "Zorua",
-      "region": "Unova",
-      "location": "Lostlorn Forest",
-      "secondsAgo": 9418,
-      "sourceId": 1797527975
+      "secondsAgo": 2159,
+      "sourceId": 1797535656
     }
   ],
   "alpha": {
-    "monsterId": 18,
-    "pokemon": "Pidgeot",
-    "region": "Kanto",
-    "location": "Route 13",
-    "sourceId": 1797501331,
-    "despawnTimestamp": 1797518431,
+    "monsterId": 437,
+    "pokemon": "Bronzong",
+    "region": "Unova",
+    "location": "Abundant Shrine",
+    "sourceId": 1797525202,
+    "despawnTimestamp": 1797542302,
     "hasValuable": false,
-    "timestampUtc": "2026-12-17T09:55:31.000Z",
-    "timestampRaw": "2026-12-17T09:55:31.000Z",
-    "publishedBy": "badumbabam"
+    "timestampUtc": "2026-12-17T16:33:22.000Z",
+    "timestampRaw": "2026-12-17T16:33:22.000Z",
+    "publishedBy": ""
   }
 }
