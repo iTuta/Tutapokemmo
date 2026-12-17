@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-17T22:36:37.069Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-17T22:41:07.619Z",
+  "swarms": [
+    {
+      "monsterId": 452,
+      "pokemon": "Drapion",
+      "region": "Sinnoh",
+      "location": "Route 213",
+      "sourceId": 1797548647,
+      "despawnTimestamp": 1797548646,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T23:04:07.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 335,
       "pokemon": "Zangoose",
       "region": "Kanto",
       "location": "Route 14",
-      "secondsAgo": 2238,
+      "secondsAgo": 2508,
       "sourceId": 1797544759
     },
     {
@@ -15,32 +27,24 @@
       "pokemon": "Bayleef",
       "region": "Johto",
       "location": "National Park",
-      "secondsAgo": 7461,
-      "sourceId": 1797539536
+      "secondsAgo": 7732,
+      "sourceId": 1797539535
     },
     {
       "monsterId": 299,
       "pokemon": "Nosepass",
       "region": "Hoenn",
       "location": "Granite Cave",
-      "secondsAgo": 5228,
-      "sourceId": 1797541769
-    },
-    {
-      "monsterId": 442,
-      "pokemon": "Spiritomb",
-      "region": "Sinnoh",
-      "location": "Turnback Cave",
-      "secondsAgo": 11340,
-      "sourceId": 1797535657
+      "secondsAgo": 5499,
+      "sourceId": 1797541768
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 19022,
-      "sourceId": 1797527975
+      "secondsAgo": 19293,
+      "sourceId": 1797527974
     }
   ],
   "alpha": {
