@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-17T08:31:02.077Z",
+  "fetchedAt": "2026-12-17T08:35:45.791Z",
   "swarms": [
+    {
+      "monsterId": 411,
+      "pokemon": "Bastiodon",
+      "region": "Kanto",
+      "location": "Tanoby Ruins",
+      "sourceId": 1797497999,
+      "despawnTimestamp": 1797497999,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T08:59:59.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 193,
       "pokemon": "Yanma",
@@ -18,7 +29,7 @@
       "region": "Unova",
       "location": "Route 18",
       "sourceId": 1797497242,
-      "despawnTimestamp": 1797497242,
+      "despawnTimestamp": 1797497241,
       "hasValuable": false,
       "timestampUtc": "2026-12-17T08:47:22.000Z",
       "publishedBy": ""
@@ -26,19 +37,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 335,
-      "pokemon": "Zangoose",
-      "region": "Kanto",
-      "location": "Route 14",
-      "secondsAgo": 19902,
-      "sourceId": 1797476360
-    },
-    {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Johto",
       "location": "Route 28",
-      "secondsAgo": 2633,
+      "secondsAgo": 2916,
       "sourceId": 1797493629
     },
     {
@@ -46,7 +49,7 @@
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
-      "secondsAgo": 9074,
+      "secondsAgo": 9357,
       "sourceId": 1797487188
     }
   ],
