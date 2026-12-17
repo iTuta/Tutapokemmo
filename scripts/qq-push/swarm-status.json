@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-17T10:15:51.865Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-17T10:20:48.990Z",
+  "swarms": [
+    {
+      "monsterId": 448,
+      "pokemon": "Lucario",
+      "region": "Sinnoh",
+      "location": "Iron Island",
+      "sourceId": 1797504240,
+      "despawnTimestamp": 1797504239,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T10:44:00.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 411,
       "pokemon": "Bastiodon",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 6051,
+      "secondsAgo": 6348,
       "sourceId": 1797496500
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Absol",
       "region": "Johto",
       "location": "Route 28",
-      "secondsAgo": 8922,
+      "secondsAgo": 9219,
       "sourceId": 1797493629
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
-      "secondsAgo": 15363,
+      "secondsAgo": 15660,
       "sourceId": 1797487188
-    },
-    {
-      "monsterId": 193,
-      "pokemon": "Yanma",
-      "region": "Sinnoh",
-      "location": "Route 205",
-      "secondsAgo": 7245,
-      "sourceId": 1797495306
     },
     {
       "monsterId": 455,
       "pokemon": "Carnivine",
       "region": "Unova",
       "location": "Route 18",
-      "secondsAgo": 6809,
+      "secondsAgo": 7106,
       "sourceId": 1797495742
     }
   ],
