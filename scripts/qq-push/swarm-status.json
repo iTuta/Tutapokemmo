@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-17T11:45:54.042Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-17T11:50:53.791Z",
+  "swarms": [
     {
-      "monsterId": 411,
-      "pokemon": "Bastiodon",
+      "monsterId": 4,
+      "pokemon": "Charmander",
       "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "secondsAgo": 11453,
-      "sourceId": 1797496501
-    },
+      "location": "Route 3",
+      "sourceId": 1797509517,
+      "despawnTimestamp": 1797509516,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T12:11:57.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 155,
       "pokemon": "Cyndaquil",
       "region": "Johto",
       "location": "Route 33",
-      "secondsAgo": 4912,
+      "secondsAgo": 5211,
       "sourceId": 1797503042
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Rotom",
       "region": "Hoenn",
       "location": "New Mauville",
-      "secondsAgo": 20766,
+      "secondsAgo": 21065,
       "sourceId": 1797487188
     },
     {
@@ -31,16 +35,16 @@
       "pokemon": "Lucario",
       "region": "Sinnoh",
       "location": "Iron Island",
-      "secondsAgo": 5213,
-      "sourceId": 1797502741
+      "secondsAgo": 5513,
+      "sourceId": 1797502740
     },
     {
       "monsterId": 162,
       "pokemon": "Furret",
       "region": "Unova",
       "location": "Abundant Shrine",
-      "secondsAgo": 4776,
-      "sourceId": 1797503178
+      "secondsAgo": 5076,
+      "sourceId": 1797503177
     }
   ],
   "alpha": {
