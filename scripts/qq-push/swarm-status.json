@@ -1,38 +1,45 @@
 {
-  "fetchedAt": "2026-12-17T04:35:45.874Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-17T04:40:53.692Z",
+  "swarms": [
+    {
+      "monsterId": 213,
+      "pokemon": "Shuckle",
+      "region": "Johto",
+      "location": "Cliff Cave",
+      "sourceId": 1797483808,
+      "despawnTimestamp": 1797483808,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T05:03:28.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 448,
+      "pokemon": "Lucario",
+      "region": "Sinnoh",
+      "location": "Iron Island",
+      "sourceId": 1797483911,
+      "despawnTimestamp": 1797483911,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-17T05:05:11.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 335,
       "pokemon": "Zangoose",
       "region": "Kanto",
       "location": "Route 14",
-      "secondsAgo": 5786,
+      "secondsAgo": 6094,
       "sourceId": 1797476359
-    },
-    {
-      "monsterId": 375,
-      "pokemon": "Metang",
-      "region": "Johto",
-      "location": "Ice Path",
-      "secondsAgo": 10188,
-      "sourceId": 1797471957
     },
     {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Hoenn",
       "location": "Route 106",
-      "secondsAgo": 5711,
+      "secondsAgo": 6019,
       "sourceId": 1797476434
-    },
-    {
-      "monsterId": 391,
-      "pokemon": "Monferno",
-      "region": "Sinnoh",
-      "location": "Route 211",
-      "secondsAgo": 7379,
-      "sourceId": 1797474766
     }
   ],
   "alpha": {
