@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-18T13:10:49.204Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-18T13:15:51.397Z",
+  "swarms": [
     {
-      "monsterId": 313,
-      "pokemon": "Volbeat",
+      "monsterId": 200,
+      "pokemon": "Misdreavus",
       "region": "Kanto",
-      "location": "Memorial Pillar",
-      "secondsAgo": 7193,
-      "sourceId": 1797592256
-    },
+      "location": "Pokemon Tower",
+      "sourceId": 1797601046,
+      "despawnTimestamp": 1797601046,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T13:37:26.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 474,
       "pokemon": "Porygon-Z",
       "region": "Johto",
       "location": "Team Rocket HQ",
-      "secondsAgo": 19230,
+      "secondsAgo": 19532,
       "sourceId": 1797580219
     },
     {
@@ -23,36 +27,28 @@
       "pokemon": "Sceptile",
       "region": "Hoenn",
       "location": "Route 119",
-      "secondsAgo": 7933,
+      "secondsAgo": 8235,
       "sourceId": 1797591516
-    },
-    {
-      "monsterId": 299,
-      "pokemon": "Nosepass",
-      "region": "Sinnoh",
-      "location": "Oreburgh Gate",
-      "secondsAgo": 4349,
-      "sourceId": 1797595100
     },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Unova",
       "location": "Relic Castle",
-      "secondsAgo": 6579,
+      "secondsAgo": 6881,
       "sourceId": 1797592870
     }
   ],
   "alpha": {
-    "monsterId": 430,
-    "pokemon": "Honchkrow",
+    "monsterId": 164,
+    "pokemon": "Noctowl",
     "region": "Sinnoh",
-    "location": "Route 209",
-    "sourceId": 1797570764,
-    "despawnTimestamp": 1797587864,
+    "location": "Route 210",
+    "sourceId": 1797586984,
+    "despawnTimestamp": 1797604084,
     "hasValuable": false,
-    "timestampUtc": "2026-12-18T05:12:44.000Z",
-    "timestampRaw": "2026-12-18T05:12:44.000Z",
-    "publishedBy": "athxris"
+    "timestampUtc": "2026-12-18T09:43:04.000Z",
+    "timestampRaw": "2026-12-18T09:43:04.000Z",
+    "publishedBy": ""
   }
 }
