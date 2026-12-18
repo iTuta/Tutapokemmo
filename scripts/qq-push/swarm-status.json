@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-18T17:40:51.832Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-18T17:45:49.919Z",
+  "swarms": [
+    {
+      "monsterId": 155,
+      "pokemon": "Cyndaquil",
+      "region": "Johto",
+      "location": "Route 33",
+      "sourceId": 1797617366,
+      "despawnTimestamp": 1797617366,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T18:09:26.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 127,
       "pokemon": "Pinsir",
       "region": "Kanto",
       "location": "Route 11",
-      "secondsAgo": 4508,
+      "secondsAgo": 4806,
       "sourceId": 1797611143
-    },
-    {
-      "monsterId": 158,
-      "pokemon": "Totodile",
-      "region": "Johto",
-      "location": "Route 32",
-      "secondsAgo": 6566,
-      "sourceId": 1797609085
     },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Hoenn",
       "location": "Scorched Slab",
-      "secondsAgo": 2983,
+      "secondsAgo": 3281,
       "sourceId": 1797612668
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 6966,
+      "secondsAgo": 7264,
       "sourceId": 1797608685
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Zangoose",
       "region": "Unova",
       "location": "Route 7",
-      "secondsAgo": 4314,
+      "secondsAgo": 4612,
       "sourceId": 1797611337
     }
   ],
