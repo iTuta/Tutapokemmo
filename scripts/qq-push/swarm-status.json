@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-18T08:25:48.462Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-18T08:30:59.966Z",
+  "swarms": [
     {
-      "monsterId": 214,
-      "pokemon": "Heracross",
+      "monsterId": 409,
+      "pokemon": "Rampardos",
       "region": "Kanto",
-      "location": "Route 16",
-      "secondsAgo": 17525,
-      "sourceId": 1797564823
-    },
+      "location": "Tanoby Ruins",
+      "sourceId": 1797584023,
+      "despawnTimestamp": 1797584022,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T08:53:43.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 474,
       "pokemon": "Porygon-Z",
       "region": "Johto",
       "location": "Team Rocket HQ",
-      "secondsAgo": 2130,
+      "secondsAgo": 2441,
       "sourceId": 1797580218
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Castform",
       "region": "Hoenn",
       "location": "Aqua Hideout",
-      "secondsAgo": 2880,
+      "secondsAgo": 3191,
       "sourceId": 1797579468
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Tropius",
       "region": "Sinnoh",
       "location": "Route 226",
-      "secondsAgo": 9984,
+      "secondsAgo": 10295,
       "sourceId": 1797572364
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Relicanth",
       "region": "Unova",
       "location": "Challenger&#x27;s Cave",
-      "secondsAgo": 2413,
+      "secondsAgo": 2724,
       "sourceId": 1797579935
     }
   ],
