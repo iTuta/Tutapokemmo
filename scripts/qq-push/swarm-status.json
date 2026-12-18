@@ -1,38 +1,45 @@
 {
-  "fetchedAt": "2026-12-18T13:56:28.602Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-18T14:01:04.817Z",
+  "swarms": [
+    {
+      "monsterId": 155,
+      "pokemon": "Cyndaquil",
+      "region": "Johto",
+      "location": "Route 33",
+      "sourceId": 1797603905,
+      "despawnTimestamp": 1797603905,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T14:25:05.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 233,
+      "pokemon": "Porygon2",
+      "region": "Unova",
+      "location": "P2 Laboratory",
+      "sourceId": 1797603729,
+      "despawnTimestamp": 1797603728,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T14:22:09.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 200,
       "pokemon": "Misdreavus",
       "region": "Kanto",
       "location": "Pokemon Tower",
-      "secondsAgo": 2641,
+      "secondsAgo": 2917,
       "sourceId": 1797599547
-    },
-    {
-      "monsterId": 474,
-      "pokemon": "Porygon-Z",
-      "region": "Johto",
-      "location": "Team Rocket HQ",
-      "secondsAgo": 21970,
-      "sourceId": 1797580218
     },
     {
       "monsterId": 254,
       "pokemon": "Sceptile",
       "region": "Hoenn",
       "location": "Route 119",
-      "secondsAgo": 10672,
-      "sourceId": 1797591516
-    },
-    {
-      "monsterId": 637,
-      "pokemon": "Volcarona",
-      "region": "Unova",
-      "location": "Relic Castle",
-      "secondsAgo": 9318,
-      "sourceId": 1797592870
+      "secondsAgo": 10949,
+      "sourceId": 1797591515
     }
   ],
   "alpha": {
