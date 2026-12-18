@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-18T16:21:39.382Z",
+  "fetchedAt": "2026-12-18T16:25:55.396Z",
   "swarms": [
+    {
+      "monsterId": 127,
+      "pokemon": "Pinsir",
+      "region": "Kanto",
+      "location": "Route 11",
+      "sourceId": 1797612642,
+      "despawnTimestamp": 1797612642,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T16:50:42.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
@@ -15,19 +26,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 200,
-      "pokemon": "Misdreavus",
-      "region": "Kanto",
-      "location": "Pokemon Tower",
-      "secondsAgo": 11352,
-      "sourceId": 1797599547
-    },
-    {
       "monsterId": 158,
       "pokemon": "Totodile",
       "region": "Johto",
       "location": "Route 32",
-      "secondsAgo": 1814,
+      "secondsAgo": 2070,
       "sourceId": 1797609085
     },
     {
@@ -35,7 +38,7 @@
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 2213,
+      "secondsAgo": 2469,
       "sourceId": 1797608686
     },
     {
@@ -43,7 +46,7 @@
       "pokemon": "Porygon2",
       "region": "Unova",
       "location": "P2 Laboratory",
-      "secondsAgo": 8669,
+      "secondsAgo": 8925,
       "sourceId": 1797602230
     }
   ],
