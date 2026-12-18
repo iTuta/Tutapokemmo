@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T21:35:52.234Z",
+  "fetchedAt": "2026-12-18T21:40:44.734Z",
   "swarms": [
     {
       "monsterId": 141,
@@ -7,7 +7,7 @@
       "region": "Kanto",
       "location": "Dilford Chamber",
       "sourceId": 1797630078,
-      "despawnTimestamp": 1797630078,
+      "despawnTimestamp": 1797630077,
       "hasValuable": false,
       "timestampUtc": "2026-12-18T21:41:18.000Z",
       "publishedBy": ""
@@ -22,17 +22,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-18T22:00:29.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 317,
-      "pokemon": "Swalot",
-      "region": "Unova",
-      "location": "Route 9",
-      "sourceId": 1797629931,
-      "despawnTimestamp": 1797629931,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-18T21:38:51.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -41,7 +30,7 @@
       "pokemon": "Nincada",
       "region": "Johto",
       "location": "Route 46",
-      "secondsAgo": 4435,
+      "secondsAgo": 4727,
       "sourceId": 1797625317
     },
     {
@@ -49,8 +38,16 @@
       "pokemon": "Chatot",
       "region": "Sinnoh",
       "location": "Route 218",
-      "secondsAgo": 2627,
+      "secondsAgo": 2919,
       "sourceId": 1797627125
+    },
+    {
+      "monsterId": 317,
+      "pokemon": "Swalot",
+      "region": "Unova",
+      "location": "Route 9",
+      "secondsAgo": 1612,
+      "sourceId": 1797628432
     }
   ],
   "alpha": {
