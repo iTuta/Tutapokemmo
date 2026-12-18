@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-18T00:55:59.058Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-18T01:00:50.354Z",
+  "swarms": [
+    {
+      "monsterId": 233,
+      "pokemon": "Porygon2",
+      "region": "Unova",
+      "location": "P2 Laboratory",
+      "sourceId": 1797556941,
+      "despawnTimestamp": 1797556941,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T01:22:21.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Kanto",
       "location": "Canyon Entrance",
-      "secondsAgo": 2070,
-      "sourceId": 1797553289
+      "secondsAgo": 2362,
+      "sourceId": 1797553288
     },
     {
       "monsterId": 241,
       "pokemon": "Miltank",
       "region": "Johto",
       "location": "Route 39",
-      "secondsAgo": 2279,
+      "secondsAgo": 2570,
       "sourceId": 1797553080
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Mime Jr.",
       "region": "Hoenn",
       "location": "Rusturf Tunnel",
-      "secondsAgo": 2336,
+      "secondsAgo": 2627,
       "sourceId": 1797553023
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Drapion",
       "region": "Sinnoh",
       "location": "Route 213",
-      "secondsAgo": 8211,
+      "secondsAgo": 8502,
       "sourceId": 1797547148
-    },
-    {
-      "monsterId": 570,
-      "pokemon": "Zorua",
-      "region": "Unova",
-      "location": "Lostlorn Forest",
-      "secondsAgo": 27384,
-      "sourceId": 1797527975
     }
   ],
   "alpha": {
