@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-18T20:06:15.799Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-18T20:11:25.329Z",
+  "swarms": [
+    {
+      "monsterId": 214,
+      "pokemon": "Heracross",
+      "region": "Unova",
+      "location": "Route 10",
+      "sourceId": 1797625714,
+      "despawnTimestamp": 1797625714,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T20:28:34.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 451,
       "pokemon": "Skorupi",
       "region": "Kanto",
       "location": "Route 9",
-      "secondsAgo": 5019,
-      "sourceId": 1797619356
+      "secondsAgo": 5328,
+      "sourceId": 1797619357
     },
     {
       "monsterId": 155,
       "pokemon": "Cyndaquil",
       "region": "Johto",
       "location": "Route 33",
-      "secondsAgo": 8508,
+      "secondsAgo": 8818,
       "sourceId": 1797615867
     },
     {
@@ -23,16 +35,8 @@
       "pokemon": "Tyranitar",
       "region": "Sinnoh",
       "location": "Stark Mountain",
-      "secondsAgo": 4641,
-      "sourceId": 1797619734
-    },
-    {
-      "monsterId": 369,
-      "pokemon": "Relicanth",
-      "region": "Unova",
-      "location": "Challenger&#x27;s Cave",
-      "secondsAgo": 4685,
-      "sourceId": 1797619690
+      "secondsAgo": 4950,
+      "sourceId": 1797619735
     }
   ],
   "alpha": {
