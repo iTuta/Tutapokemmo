@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-18T11:35:53.074Z",
+  "fetchedAt": "2026-12-18T11:40:55.449Z",
   "swarms": [
-    {
-      "monsterId": 313,
-      "pokemon": "Volbeat",
-      "region": "Kanto",
-      "location": "Memorial Pillar",
-      "sourceId": 1797593755,
-      "despawnTimestamp": 1797593756,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-18T11:35:55.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 313,
+      "pokemon": "Volbeat",
+      "region": "Kanto",
+      "location": "Memorial Pillar",
+      "secondsAgo": 1799,
+      "sourceId": 1797592256
+    },
+    {
       "monsterId": 474,
       "pokemon": "Porygon-Z",
       "region": "Johto",
       "location": "Team Rocket HQ",
-      "secondsAgo": 13534,
+      "secondsAgo": 13836,
       "sourceId": 1797580219
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Sceptile",
       "region": "Hoenn",
       "location": "Route 119",
-      "secondsAgo": 2237,
+      "secondsAgo": 2539,
       "sourceId": 1797591516
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Tropius",
       "region": "Sinnoh",
       "location": "Route 226",
-      "secondsAgo": 21388,
+      "secondsAgo": 21690,
       "sourceId": 1797572365
     }
   ],
