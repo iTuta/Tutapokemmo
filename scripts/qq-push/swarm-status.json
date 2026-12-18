@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-18T02:50:53.717Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-18T02:55:46.508Z",
+  "swarms": [
+    {
+      "monsterId": 193,
+      "pokemon": "Yanma",
+      "region": "Unova",
+      "location": "Pinwheel Forest",
+      "sourceId": 1797563847,
+      "despawnTimestamp": 1797563847,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T03:17:27.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Kanto",
       "location": "Canyon Entrance",
-      "secondsAgo": 8965,
+      "secondsAgo": 9258,
       "sourceId": 1797553288
     },
     {
@@ -15,32 +27,24 @@
       "pokemon": "Miltank",
       "region": "Johto",
       "location": "Route 39",
-      "secondsAgo": 9174,
-      "sourceId": 1797553079
+      "secondsAgo": 9466,
+      "sourceId": 1797553080
     },
     {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Hoenn",
       "location": "Shoal Cave",
-      "secondsAgo": 2214,
-      "sourceId": 1797560039
+      "secondsAgo": 2506,
+      "sourceId": 1797560040
     },
     {
       "monsterId": 388,
       "pokemon": "Grotle",
       "region": "Sinnoh",
       "location": "Sendoff Spring",
-      "secondsAgo": 3764,
+      "secondsAgo": 4057,
       "sourceId": 1797558489
-    },
-    {
-      "monsterId": 233,
-      "pokemon": "Porygon2",
-      "region": "Unova",
-      "location": "P2 Laboratory",
-      "secondsAgo": 6812,
-      "sourceId": 1797555441
     }
   ],
   "alpha": {
