@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-18T07:36:18.261Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-18T07:40:53.154Z",
+  "swarms": [
+    {
+      "monsterId": 351,
+      "pokemon": "Castform",
+      "region": "Hoenn",
+      "location": "Aqua Hideout",
+      "sourceId": 1797580968,
+      "despawnTimestamp": 1797580968,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T08:02:48.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Kanto",
       "location": "Route 16",
-      "secondsAgo": 14554,
+      "secondsAgo": 14829,
       "sourceId": 1797564824
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Lapras",
       "region": "Johto",
       "location": "Union Cave",
-      "secondsAgo": 5357,
+      "secondsAgo": 5632,
       "sourceId": 1797574021
-    },
-    {
-      "monsterId": 415,
-      "pokemon": "Combee",
-      "region": "Hoenn",
-      "location": "Route 117",
-      "secondsAgo": 5495,
-      "sourceId": 1797573883
     },
     {
       "monsterId": 357,
       "pokemon": "Tropius",
       "region": "Sinnoh",
       "location": "Route 226",
-      "secondsAgo": 7013,
+      "secondsAgo": 7288,
       "sourceId": 1797572365
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Skorupi",
       "region": "Unova",
       "location": "Desert Resort",
-      "secondsAgo": 7045,
+      "secondsAgo": 7320,
       "sourceId": 1797572333
     }
   ],
