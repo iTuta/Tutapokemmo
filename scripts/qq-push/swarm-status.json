@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T16:40:52.213Z",
+  "fetchedAt": "2026-12-18T16:45:51.228Z",
   "swarms": [
     {
       "monsterId": 127,
@@ -10,17 +10,6 @@
       "despawnTimestamp": 1797612642,
       "hasValuable": false,
       "timestampUtc": "2026-12-18T16:50:42.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Hoenn",
-      "location": "Route 103",
-      "sourceId": 1797612091,
-      "despawnTimestamp": 1797612091,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-18T16:41:31.000Z",
       "publishedBy": ""
     },
     {
@@ -41,15 +30,23 @@
       "pokemon": "Totodile",
       "region": "Johto",
       "location": "Route 32",
-      "secondsAgo": 2966,
+      "secondsAgo": 3265,
       "sourceId": 1797609086
+    },
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Hoenn",
+      "location": "Route 103",
+      "secondsAgo": 1759,
+      "sourceId": 1797610592
     },
     {
       "monsterId": 455,
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 3366,
+      "secondsAgo": 3665,
       "sourceId": 1797608686
     }
   ],
