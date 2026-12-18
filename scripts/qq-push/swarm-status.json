@@ -1,37 +1,44 @@
 {
-  "fetchedAt": "2026-12-18T00:16:55.873Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-18T00:21:09.966Z",
+  "swarms": [
+    {
+      "monsterId": 241,
+      "pokemon": "Miltank",
+      "region": "Johto",
+      "location": "Route 39",
+      "sourceId": 1797554579,
+      "despawnTimestamp": 1797554578,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T00:42:59.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 439,
+      "pokemon": "Mime Jr.",
+      "region": "Hoenn",
+      "location": "Rusturf Tunnel",
+      "sourceId": 1797554522,
+      "despawnTimestamp": 1797554522,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T00:42:02.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 335,
       "pokemon": "Zangoose",
       "region": "Kanto",
       "location": "Route 14",
-      "secondsAgo": 8256,
+      "secondsAgo": 8510,
       "sourceId": 1797544759
-    },
-    {
-      "monsterId": 155,
-      "pokemon": "Cyndaquil",
-      "region": "Johto",
-      "location": "Route 33",
-      "secondsAgo": 5340,
-      "sourceId": 1797547675
-    },
-    {
-      "monsterId": 299,
-      "pokemon": "Nosepass",
-      "region": "Hoenn",
-      "location": "Granite Cave",
-      "secondsAgo": 11247,
-      "sourceId": 1797541768
     },
     {
       "monsterId": 452,
       "pokemon": "Drapion",
       "region": "Sinnoh",
       "location": "Route 213",
-      "secondsAgo": 5868,
+      "secondsAgo": 6122,
       "sourceId": 1797547147
     },
     {
@@ -39,7 +46,7 @@
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 25041,
+      "secondsAgo": 25295,
       "sourceId": 1797527974
     }
   ],
