@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-18T10:56:33.390Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-18T11:00:59.108Z",
+  "swarms": [
+    {
+      "monsterId": 254,
+      "pokemon": "Sceptile",
+      "region": "Hoenn",
+      "location": "Route 119",
+      "sourceId": 1797593015,
+      "despawnTimestamp": 1797593015,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T11:23:35.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 409,
       "pokemon": "Rampardos",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 8869,
+      "secondsAgo": 9135,
       "sourceId": 1797582524
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Porygon-Z",
       "region": "Johto",
       "location": "Team Rocket HQ",
-      "secondsAgo": 11174,
+      "secondsAgo": 11440,
       "sourceId": 1797580219
-    },
-    {
-      "monsterId": 351,
-      "pokemon": "Castform",
-      "region": "Hoenn",
-      "location": "Aqua Hideout",
-      "secondsAgo": 11924,
-      "sourceId": 1797579469
     },
     {
       "monsterId": 357,
       "pokemon": "Tropius",
       "region": "Sinnoh",
       "location": "Route 226",
-      "secondsAgo": 19028,
+      "secondsAgo": 19294,
       "sourceId": 1797572365
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Relicanth",
       "region": "Unova",
       "location": "Challenger&#x27;s Cave",
-      "secondsAgo": 11457,
+      "secondsAgo": 11723,
       "sourceId": 1797579936
     }
   ],
