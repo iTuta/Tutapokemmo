@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-18T11:55:46.852Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-18T12:00:58.324Z",
+  "swarms": [
+    {
+      "monsterId": 299,
+      "pokemon": "Nosepass",
+      "region": "Sinnoh",
+      "location": "Oreburgh Gate",
+      "sourceId": 1797596599,
+      "despawnTimestamp": 1797596599,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T12:23:19.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 313,
       "pokemon": "Volbeat",
       "region": "Kanto",
       "location": "Memorial Pillar",
-      "secondsAgo": 2690,
+      "secondsAgo": 3002,
       "sourceId": 1797592256
     },
     {
@@ -15,32 +27,24 @@
       "pokemon": "Porygon-Z",
       "region": "Johto",
       "location": "Team Rocket HQ",
-      "secondsAgo": 14728,
-      "sourceId": 1797580218
+      "secondsAgo": 15039,
+      "sourceId": 1797580219
     },
     {
       "monsterId": 254,
       "pokemon": "Sceptile",
       "region": "Hoenn",
       "location": "Route 119",
-      "secondsAgo": 3431,
-      "sourceId": 1797591515
-    },
-    {
-      "monsterId": 357,
-      "pokemon": "Tropius",
-      "region": "Sinnoh",
-      "location": "Route 226",
-      "secondsAgo": 22582,
-      "sourceId": 1797572364
+      "secondsAgo": 3742,
+      "sourceId": 1797591516
     },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Unova",
       "location": "Relic Castle",
-      "secondsAgo": 2077,
-      "sourceId": 1797592869
+      "secondsAgo": 2388,
+      "sourceId": 1797592870
     }
   ],
   "alpha": {
