@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-18T21:40:44.734Z",
+  "fetchedAt": "2026-12-18T21:46:00.635Z",
   "swarms": [
-    {
-      "monsterId": 141,
-      "pokemon": "Kabutops",
-      "region": "Kanto",
-      "location": "Dilford Chamber",
-      "sourceId": 1797630078,
-      "despawnTimestamp": 1797630077,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-18T21:41:18.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 141,
+      "pokemon": "Kabutops",
+      "region": "Kanto",
+      "location": "Dilford Chamber",
+      "secondsAgo": 882,
+      "sourceId": 1797629478
+    },
+    {
       "monsterId": 290,
       "pokemon": "Nincada",
       "region": "Johto",
       "location": "Route 46",
-      "secondsAgo": 4727,
+      "secondsAgo": 5043,
       "sourceId": 1797625317
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Chatot",
       "region": "Sinnoh",
       "location": "Route 218",
-      "secondsAgo": 2919,
+      "secondsAgo": 3235,
       "sourceId": 1797627125
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Swalot",
       "region": "Unova",
       "location": "Route 9",
-      "secondsAgo": 1612,
+      "secondsAgo": 1928,
       "sourceId": 1797628432
     }
   ],
