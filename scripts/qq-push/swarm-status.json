@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T14:01:04.817Z",
+  "fetchedAt": "2026-12-18T14:06:27.691Z",
   "swarms": [
     {
       "monsterId": 155,
@@ -13,12 +13,23 @@
       "publishedBy": ""
     },
     {
+      "monsterId": 455,
+      "pokemon": "Carnivine",
+      "region": "Hoenn",
+      "location": "Route 123",
+      "sourceId": 1797604019,
+      "despawnTimestamp": 1797604018,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-18T14:26:59.000Z",
+      "publishedBy": ""
+    },
+    {
       "monsterId": 233,
       "pokemon": "Porygon2",
       "region": "Unova",
       "location": "P2 Laboratory",
       "sourceId": 1797603729,
-      "despawnTimestamp": 1797603728,
+      "despawnTimestamp": 1797603729,
       "hasValuable": false,
       "timestampUtc": "2026-12-18T14:22:09.000Z",
       "publishedBy": ""
@@ -30,16 +41,8 @@
       "pokemon": "Misdreavus",
       "region": "Kanto",
       "location": "Pokemon Tower",
-      "secondsAgo": 2917,
+      "secondsAgo": 3240,
       "sourceId": 1797599547
-    },
-    {
-      "monsterId": 254,
-      "pokemon": "Sceptile",
-      "region": "Hoenn",
-      "location": "Route 119",
-      "secondsAgo": 10949,
-      "sourceId": 1797591515
     }
   ],
   "alpha": {
