@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-19T13:30:50.056Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-19T13:35:48.375Z",
+  "swarms": [
+    {
+      "monsterId": 281,
+      "pokemon": "Kirlia",
+      "region": "Sinnoh",
+      "location": "Snowpoint Temple",
+      "sourceId": 1797688724,
+      "despawnTimestamp": 1797688724,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T13:58:44.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 46405,
+      "secondsAgo": 46703,
       "sourceId": 1797640645
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Togetic",
       "region": "Johto",
       "location": "Route 27",
-      "secondsAgo": 1976,
+      "secondsAgo": 2274,
       "sourceId": 1797685074
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Murkrow",
       "region": "Hoenn",
       "location": "Jagged Pass",
-      "secondsAgo": 7479,
+      "secondsAgo": 7777,
       "sourceId": 1797679571
-    },
-    {
-      "monsterId": 288,
-      "pokemon": "Vigoroth",
-      "region": "Sinnoh",
-      "location": "Route 215",
-      "secondsAgo": 8023,
-      "sourceId": 1797679027
     },
     {
       "monsterId": 448,
       "pokemon": "Lucario",
       "region": "Unova",
       "location": "Guidance Chamber",
-      "secondsAgo": 7331,
+      "secondsAgo": 7629,
       "sourceId": 1797679719
     }
   ],
