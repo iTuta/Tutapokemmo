@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-19T10:05:49.500Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-19T10:10:50.971Z",
+  "swarms": [
+    {
+      "monsterId": 227,
+      "pokemon": "Skarmory",
+      "region": "Hoenn",
+      "location": "Route 113",
+      "sourceId": 1797676528,
+      "despawnTimestamp": 1797676527,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T10:35:28.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 34104,
+      "secondsAgo": 34405,
       "sourceId": 1797640645
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Misdreavus",
       "region": "Johto",
       "location": "Sprout Tower",
-      "secondsAgo": 6433,
-      "sourceId": 1797668316
-    },
-    {
-      "monsterId": 223,
-      "pokemon": "Remoraid",
-      "region": "Hoenn",
-      "location": "Route 108",
-      "secondsAgo": 27712,
-      "sourceId": 1797647037
+      "secondsAgo": 6735,
+      "sourceId": 1797668315
     },
     {
       "monsterId": 83,
       "pokemon": "Farfetch&#x27;d",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 7560,
+      "secondsAgo": 7861,
       "sourceId": 1797667189
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Heracross",
       "region": "Unova",
       "location": "Route 10",
-      "secondsAgo": 14428,
-      "sourceId": 1797660321
+      "secondsAgo": 14730,
+      "sourceId": 1797660320
     }
   ],
   "alpha": {
