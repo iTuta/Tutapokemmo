@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-19T07:56:06.134Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-19T08:01:00.718Z",
+  "swarms": [
+    {
+      "monsterId": 83,
+      "pokemon": "Farfetch&#x27;d",
+      "region": "Sinnoh",
+      "location": "Route 221",
+      "sourceId": 1797668689,
+      "despawnTimestamp": 1797668688,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T08:24:49.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 26321,
+      "secondsAgo": 26615,
       "sourceId": 1797640645
     },
     {
@@ -15,24 +27,16 @@
       "pokemon": "Porygon-Z",
       "region": "Johto",
       "location": "Team Rocket HQ",
-      "secondsAgo": 8455,
-      "sourceId": 1797658511
-    },
-    {
-      "monsterId": 393,
-      "pokemon": "Piplup",
-      "region": "Sinnoh",
-      "location": "Route 204",
-      "secondsAgo": 16870,
-      "sourceId": 1797650096
+      "secondsAgo": 8750,
+      "sourceId": 1797658510
     },
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Unova",
       "location": "Route 10",
-      "secondsAgo": 6645,
-      "sourceId": 1797660321
+      "secondsAgo": 6940,
+      "sourceId": 1797660320
     }
   ],
   "alpha": {
