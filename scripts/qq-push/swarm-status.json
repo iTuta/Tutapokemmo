@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T19:40:53.657Z",
+  "fetchedAt": "2026-12-19T19:45:45.529Z",
   "swarms": [
-    {
-      "monsterId": 348,
-      "pokemon": "Armaldo",
-      "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "sourceId": 1797709496,
-      "despawnTimestamp": 1797709496,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-19T19:44:56.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 285,
       "pokemon": "Shroomish",
@@ -26,19 +15,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 348,
+      "pokemon": "Armaldo",
+      "region": "Kanto",
+      "location": "Tanoby Ruins",
+      "secondsAgo": 1548,
+      "sourceId": 1797707997
+    },
+    {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Johto",
       "location": "Bell Tower",
-      "secondsAgo": 4358,
-      "sourceId": 1797704895
+      "secondsAgo": 4649,
+      "sourceId": 1797704896
     },
     {
       "monsterId": 450,
       "pokemon": "Hippowdon",
       "region": "Hoenn",
       "location": "Victory Road",
-      "secondsAgo": 16846,
+      "secondsAgo": 17138,
       "sourceId": 1797692407
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "Route 207",
-      "secondsAgo": 9803,
+      "secondsAgo": 10095,
       "sourceId": 1797699450
     }
   ],
