@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-19T21:11:12.227Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-19T21:15:52.385Z",
+  "swarms": [
+    {
+      "monsterId": 449,
+      "pokemon": "Hippopotas",
+      "region": "Sinnoh",
+      "location": "Maniac Tunnel",
+      "sourceId": 1797716181,
+      "despawnTimestamp": 1797716181,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T21:36:21.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 348,
       "pokemon": "Armaldo",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 6675,
+      "secondsAgo": 6955,
       "sourceId": 1797707997
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Volcarona",
       "region": "Johto",
       "location": "Bell Tower",
-      "secondsAgo": 9776,
+      "secondsAgo": 10056,
       "sourceId": 1797704896
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Feebas",
       "region": "Hoenn",
       "location": "Route 130",
-      "secondsAgo": 4821,
+      "secondsAgo": 5101,
       "sourceId": 1797709851
-    },
-    {
-      "monsterId": 424,
-      "pokemon": "Ambipom",
-      "region": "Sinnoh",
-      "location": "Route 216",
-      "secondsAgo": 2947,
-      "sourceId": 1797711725
     },
     {
       "monsterId": 285,
       "pokemon": "Shroomish",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 5712,
+      "secondsAgo": 5992,
       "sourceId": 1797708960
     }
   ],
