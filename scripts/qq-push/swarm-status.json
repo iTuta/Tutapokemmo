@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-19T16:55:45.124Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-19T17:00:54.294Z",
+  "swarms": [
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Sinnoh",
+      "location": "Route 207",
+      "sourceId": 1797700950,
+      "despawnTimestamp": 1797700950,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T17:22:30.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
       "region": "Kanto",
       "location": "Route 7",
-      "secondsAgo": 7234,
+      "secondsAgo": 7543,
       "sourceId": 1797692111
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Croconaw",
       "region": "Johto",
       "location": "Whirl Islands",
-      "secondsAgo": 8020,
+      "secondsAgo": 8329,
       "sourceId": 1797691325
-    },
-    {
-      "monsterId": 113,
-      "pokemon": "Chansey",
-      "region": "Sinnoh",
-      "location": "Trophy Garden",
-      "secondsAgo": 3508,
-      "sourceId": 1797695837
     },
     {
       "monsterId": 369,
       "pokemon": "Relicanth",
       "region": "Unova",
       "location": "Challenger&#x27;s Cave",
-      "secondsAgo": 7019,
+      "secondsAgo": 7328,
       "sourceId": 1797692326
     }
   ],
