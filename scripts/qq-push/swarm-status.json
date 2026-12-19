@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-19T00:35:47.140Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-19T00:40:50.108Z",
+  "swarms": [
     {
-      "monsterId": 141,
-      "pokemon": "Kabutops",
+      "monsterId": 336,
+      "pokemon": "Seviper",
       "region": "Kanto",
-      "location": "Dilford Chamber",
-      "secondsAgo": 11068,
-      "sourceId": 1797629479
-    },
+      "location": "Route 15",
+      "sourceId": 1797642084,
+      "despawnTimestamp": 1797642084,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T01:01:24.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Johto",
       "location": "Bell Tower",
-      "secondsAgo": 1877,
+      "secondsAgo": 2180,
       "sourceId": 1797638670
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Pineco",
       "region": "Hoenn",
       "location": "Route 103",
-      "secondsAgo": 10817,
+      "secondsAgo": 11120,
       "sourceId": 1797629730
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Prinplup",
       "region": "Sinnoh",
       "location": "Route 220",
-      "secondsAgo": 6420,
+      "secondsAgo": 6723,
       "sourceId": 1797634127
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Hippowdon",
       "region": "Unova",
       "location": "Mistralton Cave",
-      "secondsAgo": 4929,
+      "secondsAgo": 5232,
       "sourceId": 1797635618
     }
   ],
