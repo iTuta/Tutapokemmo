@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T15:05:55.799Z",
+  "fetchedAt": "2026-12-19T15:10:45.820Z",
   "swarms": [
     {
       "monsterId": 198,
@@ -10,17 +10,6 @@
       "despawnTimestamp": 1797693609,
       "hasValuable": false,
       "timestampUtc": "2026-12-19T15:20:10.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 159,
-      "pokemon": "Croconaw",
-      "region": "Johto",
-      "location": "Whirl Islands",
-      "sourceId": 1797692824,
-      "despawnTimestamp": 1797692823,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-19T15:07:04.000Z",
       "publishedBy": ""
     },
     {
@@ -48,11 +37,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 159,
+      "pokemon": "Croconaw",
+      "region": "Johto",
+      "location": "Whirl Islands",
+      "secondsAgo": 1721,
+      "sourceId": 1797691324
+    },
+    {
       "monsterId": 281,
       "pokemon": "Kirlia",
       "region": "Sinnoh",
       "location": "Snowpoint Temple",
-      "secondsAgo": 5531,
+      "secondsAgo": 5821,
       "sourceId": 1797687224
     }
   ],
