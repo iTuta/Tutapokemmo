@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-19T19:16:27.640Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-19T19:20:54.525Z",
+  "swarms": [
     {
-      "monsterId": 451,
-      "pokemon": "Skorupi",
+      "monsterId": 348,
+      "pokemon": "Armaldo",
       "region": "Kanto",
-      "location": "Route 9",
-      "secondsAgo": 5710,
-      "sourceId": 1797702077
-    },
+      "location": "Tanoby Ruins",
+      "sourceId": 1797709496,
+      "despawnTimestamp": 1797709496,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T19:44:56.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Johto",
       "location": "Bell Tower",
-      "secondsAgo": 2891,
+      "secondsAgo": 3158,
       "sourceId": 1797704896
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Hippowdon",
       "region": "Hoenn",
       "location": "Victory Road",
-      "secondsAgo": 15380,
+      "secondsAgo": 15647,
       "sourceId": 1797692407
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "Route 207",
-      "secondsAgo": 8337,
+      "secondsAgo": 8604,
       "sourceId": 1797699450
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Seviper",
       "region": "Unova",
       "location": "Route 1",
-      "secondsAgo": 4406,
+      "secondsAgo": 4673,
       "sourceId": 1797703381
     }
   ],
