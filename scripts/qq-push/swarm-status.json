@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T01:01:02.553Z",
+  "fetchedAt": "2026-12-19T01:05:53.539Z",
   "swarms": [
-    {
-      "monsterId": 336,
-      "pokemon": "Seviper",
-      "region": "Kanto",
-      "location": "Route 15",
-      "sourceId": 1797642084,
-      "despawnTimestamp": 1797642084,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-19T01:01:24.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 256,
       "pokemon": "Combusken",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 336,
+      "pokemon": "Seviper",
+      "region": "Kanto",
+      "location": "Route 15",
+      "secondsAgo": 1708,
+      "sourceId": 1797640645
+    },
+    {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Johto",
       "location": "Bell Tower",
-      "secondsAgo": 3393,
+      "secondsAgo": 3684,
       "sourceId": 1797638669
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Prinplup",
       "region": "Sinnoh",
       "location": "Route 220",
-      "secondsAgo": 7936,
+      "secondsAgo": 8227,
       "sourceId": 1797634126
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Hippowdon",
       "region": "Unova",
       "location": "Mistralton Cave",
-      "secondsAgo": 6445,
+      "secondsAgo": 6736,
       "sourceId": 1797635617
     }
   ],
