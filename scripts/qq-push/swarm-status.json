@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T11:25:45.154Z",
+  "fetchedAt": "2026-12-19T11:31:24.646Z",
   "swarms": [
     {
       "monsterId": 370,
@@ -7,9 +7,20 @@
       "region": "Johto",
       "location": "Route 47",
       "sourceId": 1797680804,
-      "despawnTimestamp": 1797680804,
+      "despawnTimestamp": 1797680803,
       "hasValuable": false,
       "timestampUtc": "2026-12-19T11:46:44.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 198,
+      "pokemon": "Murkrow",
+      "region": "Hoenn",
+      "location": "Jagged Pass",
+      "sourceId": 1797681070,
+      "despawnTimestamp": 1797681070,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T11:51:10.000Z",
       "publishedBy": ""
     },
     {
@@ -22,6 +33,17 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-19T11:42:06.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 448,
+      "pokemon": "Lucario",
+      "region": "Unova",
+      "location": "Guidance Chamber",
+      "sourceId": 1797681218,
+      "despawnTimestamp": 1797681218,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T11:53:38.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,24 +52,8 @@
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 38900,
+      "secondsAgo": 39239,
       "sourceId": 1797640645
-    },
-    {
-      "monsterId": 227,
-      "pokemon": "Skarmory",
-      "region": "Hoenn",
-      "location": "Route 113",
-      "secondsAgo": 4516,
-      "sourceId": 1797675029
-    },
-    {
-      "monsterId": 214,
-      "pokemon": "Heracross",
-      "region": "Unova",
-      "location": "Route 10",
-      "secondsAgo": 19224,
-      "sourceId": 1797660321
     }
   ],
   "alpha": {
