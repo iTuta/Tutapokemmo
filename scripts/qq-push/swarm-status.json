@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-19T12:55:44.582Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-19T13:00:56.547Z",
+  "swarms": [
+    {
+      "monsterId": 176,
+      "pokemon": "Togetic",
+      "region": "Johto",
+      "location": "Route 27",
+      "sourceId": 1797686273,
+      "despawnTimestamp": 1797686272,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T13:17:53.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 44299,
+      "secondsAgo": 44611,
       "sourceId": 1797640645
-    },
-    {
-      "monsterId": 370,
-      "pokemon": "Luvdisc",
-      "region": "Johto",
-      "location": "Route 47",
-      "secondsAgo": 5640,
-      "sourceId": 1797679304
     },
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
       "region": "Hoenn",
       "location": "Jagged Pass",
-      "secondsAgo": 5373,
+      "secondsAgo": 5685,
       "sourceId": 1797679571
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Vigoroth",
       "region": "Sinnoh",
       "location": "Route 215",
-      "secondsAgo": 5917,
+      "secondsAgo": 6229,
       "sourceId": 1797679027
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Lucario",
       "region": "Unova",
       "location": "Guidance Chamber",
-      "secondsAgo": 5225,
+      "secondsAgo": 5537,
       "sourceId": 1797679719
     }
   ],
