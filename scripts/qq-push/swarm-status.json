@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-19T05:30:58.827Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-19T05:35:43.918Z",
+  "swarms": [
+    {
+      "monsterId": 474,
+      "pokemon": "Porygon-Z",
+      "region": "Johto",
+      "location": "Team Rocket HQ",
+      "sourceId": 1797660010,
+      "despawnTimestamp": 1797660009,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T06:00:10.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 17613,
+      "secondsAgo": 17898,
       "sourceId": 1797640645
-    },
-    {
-      "monsterId": 570,
-      "pokemon": "Zorua",
-      "region": "Johto",
-      "location": "Route 37",
-      "secondsAgo": 9296,
-      "sourceId": 1797648962
     },
     {
       "monsterId": 223,
       "pokemon": "Remoraid",
       "region": "Hoenn",
       "location": "Route 108",
-      "secondsAgo": 11221,
+      "secondsAgo": 11506,
       "sourceId": 1797647037
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Piplup",
       "region": "Sinnoh",
       "location": "Route 204",
-      "secondsAgo": 8163,
+      "secondsAgo": 8448,
       "sourceId": 1797650095
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Slakoth",
       "region": "Unova",
       "location": "Route 2",
-      "secondsAgo": 6187,
+      "secondsAgo": 6472,
       "sourceId": 1797652071
     }
   ],
