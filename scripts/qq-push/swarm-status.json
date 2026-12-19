@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-19T08:15:55.814Z",
+  "fetchedAt": "2026-12-19T08:21:25.214Z",
   "swarms": [
+    {
+      "monsterId": 200,
+      "pokemon": "Misdreavus",
+      "region": "Johto",
+      "location": "Sprout Tower",
+      "sourceId": 1797669815,
+      "despawnTimestamp": 1797669815,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T08:43:35.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 83,
       "pokemon": "Farfetch&#x27;d",
       "region": "Sinnoh",
       "location": "Route 221",
       "sourceId": 1797668689,
-      "despawnTimestamp": 1797668688,
+      "despawnTimestamp": 1797668689,
       "hasValuable": false,
       "timestampUtc": "2026-12-19T08:24:49.000Z",
       "publishedBy": ""
@@ -19,23 +30,15 @@
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 27510,
+      "secondsAgo": 27840,
       "sourceId": 1797640645
-    },
-    {
-      "monsterId": 474,
-      "pokemon": "Porygon-Z",
-      "region": "Johto",
-      "location": "Team Rocket HQ",
-      "secondsAgo": 9645,
-      "sourceId": 1797658510
     },
     {
       "monsterId": 223,
       "pokemon": "Remoraid",
       "region": "Hoenn",
       "location": "Route 108",
-      "secondsAgo": 21118,
+      "secondsAgo": 21448,
       "sourceId": 1797647037
     },
     {
@@ -43,8 +46,8 @@
       "pokemon": "Heracross",
       "region": "Unova",
       "location": "Route 10",
-      "secondsAgo": 7835,
-      "sourceId": 1797660320
+      "secondsAgo": 8164,
+      "sourceId": 1797660321
     }
   ],
   "alpha": {
