@@ -1,36 +1,13 @@
 {
-  "fetchedAt": "2026-12-19T15:20:48.646Z",
-  "swarms": [
-    {
-      "monsterId": 450,
-      "pokemon": "Hippowdon",
-      "region": "Hoenn",
-      "location": "Victory Road",
-      "sourceId": 1797693907,
-      "despawnTimestamp": 1797693906,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-19T15:25:07.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 369,
-      "pokemon": "Relicanth",
-      "region": "Unova",
-      "location": "Challenger&#x27;s Cave",
-      "sourceId": 1797693825,
-      "despawnTimestamp": 1797693825,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-19T15:23:45.000Z",
-      "publishedBy": ""
-    }
-  ],
+  "fetchedAt": "2026-12-19T15:25:50.689Z",
+  "swarms": [],
   "lastSeen": [
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
       "region": "Kanto",
       "location": "Route 7",
-      "secondsAgo": 1538,
+      "secondsAgo": 1840,
       "sourceId": 1797692110
     },
     {
@@ -38,16 +15,32 @@
       "pokemon": "Croconaw",
       "region": "Johto",
       "location": "Whirl Islands",
-      "secondsAgo": 2324,
+      "secondsAgo": 2626,
       "sourceId": 1797691324
+    },
+    {
+      "monsterId": 450,
+      "pokemon": "Hippowdon",
+      "region": "Hoenn",
+      "location": "Victory Road",
+      "secondsAgo": 1543,
+      "sourceId": 1797692407
     },
     {
       "monsterId": 281,
       "pokemon": "Kirlia",
       "region": "Sinnoh",
       "location": "Snowpoint Temple",
-      "secondsAgo": 6424,
+      "secondsAgo": 6726,
       "sourceId": 1797687224
+    },
+    {
+      "monsterId": 369,
+      "pokemon": "Relicanth",
+      "region": "Unova",
+      "location": "Challenger&#x27;s Cave",
+      "secondsAgo": 1624,
+      "sourceId": 1797692326
     }
   ],
   "alpha": {
