@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-19T22:30:51.516Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-19T22:36:12.447Z",
+  "swarms": [
+    {
+      "monsterId": 291,
+      "pokemon": "Ninjask",
+      "region": "Unova",
+      "location": "Route 11",
+      "sourceId": 1797721028,
+      "despawnTimestamp": 1797721028,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T22:57:08.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 348,
       "pokemon": "Armaldo",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 11454,
+      "secondsAgo": 11775,
       "sourceId": 1797707997
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Feebas",
       "region": "Hoenn",
       "location": "Route 130",
-      "secondsAgo": 9600,
+      "secondsAgo": 9921,
       "sourceId": 1797709851
     },
     {
@@ -23,16 +35,8 @@
       "pokemon": "Hippopotas",
       "region": "Sinnoh",
       "location": "Maniac Tunnel",
-      "secondsAgo": 4769,
+      "secondsAgo": 5090,
       "sourceId": 1797714682
-    },
-    {
-      "monsterId": 285,
-      "pokemon": "Shroomish",
-      "region": "Unova",
-      "location": "Pinwheel Forest",
-      "secondsAgo": 10491,
-      "sourceId": 1797708960
     }
   ],
   "alpha": {
