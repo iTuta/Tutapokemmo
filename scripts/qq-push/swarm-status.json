@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-19T02:56:00.974Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-19T03:01:03.532Z",
+  "swarms": [
+    {
+      "monsterId": 570,
+      "pokemon": "Zorua",
+      "region": "Johto",
+      "location": "Route 37",
+      "sourceId": 1797650462,
+      "despawnTimestamp": 1797650462,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T03:21:02.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 8315,
+      "secondsAgo": 8618,
       "sourceId": 1797640645
-    },
-    {
-      "monsterId": 637,
-      "pokemon": "Volcarona",
-      "region": "Johto",
-      "location": "Bell Tower",
-      "secondsAgo": 10291,
-      "sourceId": 1797638669
     },
     {
       "monsterId": 223,
       "pokemon": "Remoraid",
       "region": "Hoenn",
       "location": "Route 108",
-      "secondsAgo": 1923,
+      "secondsAgo": 2226,
       "sourceId": 1797647037
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Skitty",
       "region": "Sinnoh",
       "location": "Route 204",
-      "secondsAgo": 3157,
+      "secondsAgo": 3460,
       "sourceId": 1797645803
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Hippowdon",
       "region": "Unova",
       "location": "Mistralton Cave",
-      "secondsAgo": 13343,
+      "secondsAgo": 13646,
       "sourceId": 1797635617
     }
   ],
