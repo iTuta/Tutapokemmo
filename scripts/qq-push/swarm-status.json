@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-19T02:20:49.369Z",
+  "fetchedAt": "2026-12-19T02:26:17.224Z",
   "swarms": [
+    {
+      "monsterId": 223,
+      "pokemon": "Remoraid",
+      "region": "Hoenn",
+      "location": "Route 108",
+      "sourceId": 1797648536,
+      "despawnTimestamp": 1797648536,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T02:48:56.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 300,
       "pokemon": "Skitty",
       "region": "Sinnoh",
       "location": "Route 204",
       "sourceId": 1797647303,
-      "despawnTimestamp": 1797647302,
+      "despawnTimestamp": 1797647303,
       "hasValuable": false,
       "timestampUtc": "2026-12-19T02:28:23.000Z",
       "publishedBy": ""
@@ -19,7 +30,7 @@
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 6204,
+      "secondsAgo": 6532,
       "sourceId": 1797640645
     },
     {
@@ -27,16 +38,8 @@
       "pokemon": "Volcarona",
       "region": "Johto",
       "location": "Bell Tower",
-      "secondsAgo": 8180,
-      "sourceId": 1797638669
-    },
-    {
-      "monsterId": 256,
-      "pokemon": "Combusken",
-      "region": "Hoenn",
-      "location": "Route 114",
-      "secondsAgo": 5564,
-      "sourceId": 1797641285
+      "secondsAgo": 8507,
+      "sourceId": 1797638670
     }
   ],
   "alpha": {
