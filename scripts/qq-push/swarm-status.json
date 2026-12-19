@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T03:10:44.909Z",
+  "fetchedAt": "2026-12-19T03:15:57.852Z",
   "swarms": [
     {
       "monsterId": 570,
@@ -11,6 +11,17 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-19T03:21:02.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 393,
+      "pokemon": "Piplup",
+      "region": "Sinnoh",
+      "location": "Route 204",
+      "sourceId": 1797651595,
+      "despawnTimestamp": 1797651594,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T03:39:55.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -19,7 +30,7 @@
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 9199,
+      "secondsAgo": 9512,
       "sourceId": 1797640645
     },
     {
@@ -27,23 +38,15 @@
       "pokemon": "Remoraid",
       "region": "Hoenn",
       "location": "Route 108",
-      "secondsAgo": 2807,
+      "secondsAgo": 3120,
       "sourceId": 1797647037
-    },
-    {
-      "monsterId": 300,
-      "pokemon": "Skitty",
-      "region": "Sinnoh",
-      "location": "Route 204",
-      "secondsAgo": 4041,
-      "sourceId": 1797645803
     },
     {
       "monsterId": 450,
       "pokemon": "Hippowdon",
       "region": "Unova",
       "location": "Mistralton Cave",
-      "secondsAgo": 14227,
+      "secondsAgo": 14540,
       "sourceId": 1797635617
     }
   ],
