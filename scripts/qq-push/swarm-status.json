@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T11:45:49.595Z",
+  "fetchedAt": "2026-12-19T11:50:54.585Z",
   "swarms": [
-    {
-      "monsterId": 370,
-      "pokemon": "Luvdisc",
-      "region": "Johto",
-      "location": "Route 47",
-      "sourceId": 1797680804,
-      "despawnTimestamp": 1797680803,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-19T11:46:44.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
@@ -41,15 +30,23 @@
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 40104,
+      "secondsAgo": 40409,
       "sourceId": 1797640645
+    },
+    {
+      "monsterId": 370,
+      "pokemon": "Luvdisc",
+      "region": "Johto",
+      "location": "Route 47",
+      "secondsAgo": 1750,
+      "sourceId": 1797679304
     },
     {
       "monsterId": 288,
       "pokemon": "Vigoroth",
       "region": "Sinnoh",
       "location": "Route 215",
-      "secondsAgo": 1722,
+      "secondsAgo": 2027,
       "sourceId": 1797679027
     }
   ],
