@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-19T14:41:17.999Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-19T14:45:41.898Z",
+  "swarms": [
+    {
+      "monsterId": 159,
+      "pokemon": "Croconaw",
+      "region": "Johto",
+      "location": "Whirl Islands",
+      "sourceId": 1797692824,
+      "despawnTimestamp": 1797692823,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-19T15:07:04.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Kanto",
       "location": "Route 15",
-      "secondsAgo": 50632,
+      "secondsAgo": 50896,
       "sourceId": 1797640645
-    },
-    {
-      "monsterId": 176,
-      "pokemon": "Togetic",
-      "region": "Johto",
-      "location": "Route 27",
-      "secondsAgo": 6204,
-      "sourceId": 1797685073
     },
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
       "region": "Hoenn",
       "location": "Jagged Pass",
-      "secondsAgo": 11707,
+      "secondsAgo": 11971,
       "sourceId": 1797679570
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Kirlia",
       "region": "Sinnoh",
       "location": "Snowpoint Temple",
-      "secondsAgo": 4053,
+      "secondsAgo": 4317,
       "sourceId": 1797687224
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Aipom",
       "region": "Unova",
       "location": "Cold Storage",
-      "secondsAgo": 2787,
+      "secondsAgo": 3051,
       "sourceId": 1797688490
     }
   ],
