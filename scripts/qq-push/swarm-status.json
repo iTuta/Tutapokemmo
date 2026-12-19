@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T22:55:49.073Z",
+  "fetchedAt": "2026-12-19T23:00:50.819Z",
   "swarms": [
     {
       "monsterId": 214,
@@ -11,26 +11,23 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-19T23:09:20.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 291,
-      "pokemon": "Ninjask",
-      "region": "Unova",
-      "location": "Route 11",
-      "sourceId": 1797721028,
-      "despawnTimestamp": 1797721028,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-19T22:57:08.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
+    {
+      "monsterId": 637,
+      "pokemon": "Volcarona",
+      "region": "Johto",
+      "location": "Bell Tower",
+      "secondsAgo": 16355,
+      "sourceId": 1797704895
+    },
     {
       "monsterId": 349,
       "pokemon": "Feebas",
       "region": "Hoenn",
       "location": "Route 130",
-      "secondsAgo": 11098,
+      "secondsAgo": 11400,
       "sourceId": 1797709850
     },
     {
@@ -38,8 +35,16 @@
       "pokemon": "Hippopotas",
       "region": "Sinnoh",
       "location": "Maniac Tunnel",
-      "secondsAgo": 6267,
+      "secondsAgo": 6569,
       "sourceId": 1797714681
+    },
+    {
+      "monsterId": 291,
+      "pokemon": "Ninjask",
+      "region": "Unova",
+      "location": "Route 11",
+      "secondsAgo": 1721,
+      "sourceId": 1797719529
     }
   ],
   "alpha": {
@@ -52,6 +57,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-19T18:11:09.000Z",
     "timestampRaw": "2026-12-19T18:11:09.000Z",
-    "publishedBy": ""
+    "publishedBy": "lucarioreiser_92328"
   }
 }
