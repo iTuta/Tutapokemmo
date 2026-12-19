@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T18:05:54.328Z",
+  "fetchedAt": "2026-12-19T18:10:53.080Z",
   "swarms": [
-    {
-      "monsterId": 451,
-      "pokemon": "Skorupi",
-      "region": "Kanto",
-      "location": "Route 9",
-      "sourceId": 1797703576,
-      "despawnTimestamp": 1797703576,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-19T18:06:16.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 336,
       "pokemon": "Seviper",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 451,
+      "pokemon": "Skorupi",
+      "region": "Kanto",
+      "location": "Route 9",
+      "secondsAgo": 1776,
+      "sourceId": 1797702077
+    },
+    {
       "monsterId": 159,
       "pokemon": "Croconaw",
       "region": "Johto",
       "location": "Whirl Islands",
-      "secondsAgo": 12229,
+      "secondsAgo": 12528,
       "sourceId": 1797691325
     },
     {
@@ -38,15 +35,15 @@
       "pokemon": "Hippowdon",
       "region": "Hoenn",
       "location": "Victory Road",
-      "secondsAgo": 11147,
-      "sourceId": 1797692407
+      "secondsAgo": 11445,
+      "sourceId": 1797692408
     },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "Route 207",
-      "secondsAgo": 4103,
+      "secondsAgo": 4402,
       "sourceId": 1797699451
     }
   ],
