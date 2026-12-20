@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-20T21:46:10.345Z",
+  "fetchedAt": "2026-12-20T21:51:29.566Z",
   "swarms": [
-    {
-      "monsterId": 128,
-      "pokemon": "Tauros",
-      "region": "Johto",
-      "location": "Route 38",
-      "sourceId": 1797803205,
-      "despawnTimestamp": 1797803205,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-20T21:46:45.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 415,
       "pokemon": "Combee",
       "region": "Hoenn",
       "location": "Route 117",
       "sourceId": 1797803764,
-      "despawnTimestamp": 1797803764,
+      "despawnTimestamp": 1797803763,
       "hasValuable": false,
       "timestampUtc": "2026-12-20T21:56:04.000Z",
       "publishedBy": ""
@@ -30,15 +19,23 @@
       "pokemon": "Wormadam",
       "region": "Kanto",
       "location": "Pattern Bush",
-      "secondsAgo": 8146,
+      "secondsAgo": 8465,
       "sourceId": 1797795024
+    },
+    {
+      "monsterId": 128,
+      "pokemon": "Tauros",
+      "region": "Johto",
+      "location": "Route 38",
+      "secondsAgo": 1783,
+      "sourceId": 1797801706
     },
     {
       "monsterId": 426,
       "pokemon": "Drifblim",
       "region": "Sinnoh",
       "location": "Route 222",
-      "secondsAgo": 3033,
+      "secondsAgo": 3352,
       "sourceId": 1797800137
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Cacnea",
       "region": "Unova",
       "location": "Route 4",
-      "secondsAgo": 15161,
+      "secondsAgo": 15480,
       "sourceId": 1797788009
     }
   ],
