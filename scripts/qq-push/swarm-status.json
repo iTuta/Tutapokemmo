@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-20T02:31:21.242Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-20T02:35:41.064Z",
+  "swarms": [
+    {
+      "monsterId": 115,
+      "pokemon": "Kangaskhan",
+      "region": "Johto",
+      "location": "Dark Cave",
+      "sourceId": 1797735569,
+      "despawnTimestamp": 1797735568,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T02:59:29.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Kanto",
       "location": "Route 2",
-      "secondsAgo": 8581,
+      "secondsAgo": 8840,
       "sourceId": 1797725300
-    },
-    {
-      "monsterId": 637,
-      "pokemon": "Volcarona",
-      "region": "Johto",
-      "location": "Bell Tower",
-      "secondsAgo": 28985,
-      "sourceId": 1797704896
     },
     {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Hoenn",
       "location": "Shoal Cave",
-      "secondsAgo": 7013,
+      "secondsAgo": 7272,
       "sourceId": 1797726868
     },
     {
@@ -31,8 +35,8 @@
       "pokemon": "Infernape",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 4753,
-      "sourceId": 1797729128
+      "secondsAgo": 5013,
+      "sourceId": 1797729127
     }
   ],
   "alpha": {
