@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-20T13:15:51.641Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-20T13:20:53.748Z",
+  "swarms": [
+    {
+      "monsterId": 570,
+      "pokemon": "Zorua",
+      "region": "Unova",
+      "location": "Lostlorn Forest",
+      "sourceId": 1797774182,
+      "despawnTimestamp": 1797774181,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T13:43:02.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 409,
       "pokemon": "Rampardos",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 7948,
+      "secondsAgo": 8250,
       "sourceId": 1797764603
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Finneon",
       "region": "Hoenn",
       "location": "Route 107",
-      "secondsAgo": 8891,
+      "secondsAgo": 9193,
       "sourceId": 1797763660
     },
     {
@@ -23,16 +35,8 @@
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 6100,
+      "secondsAgo": 6402,
       "sourceId": 1797766451
-    },
-    {
-      "monsterId": 312,
-      "pokemon": "Minun",
-      "region": "Unova",
-      "location": "Route 6",
-      "secondsAgo": 6931,
-      "sourceId": 1797765620
     }
   ],
   "alpha": {
