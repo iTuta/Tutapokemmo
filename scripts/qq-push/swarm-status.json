@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-20T18:15:52.754Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-20T18:21:36.010Z",
+  "swarms": [
     {
-      "monsterId": 517,
-      "pokemon": "Munna",
+      "monsterId": 313,
+      "pokemon": "Volbeat",
       "region": "Kanto",
-      "location": "Route 4",
-      "secondsAgo": 6362,
-      "sourceId": 1797784190
-    },
+      "location": "Memorial Pillar",
+      "sourceId": 1797792119,
+      "despawnTimestamp": 1797792118,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T18:41:59.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 160,
       "pokemon": "Feraligatr",
       "region": "Johto",
       "location": "Tohjo Falls",
-      "secondsAgo": 3326,
-      "sourceId": 1797787226
+      "secondsAgo": 3670,
+      "sourceId": 1797787225
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 1615,
+      "secondsAgo": 1958,
       "sourceId": 1797788937
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Chimchar",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 8160,
+      "secondsAgo": 8503,
       "sourceId": 1797782392
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Cacnea",
       "region": "Unova",
       "location": "Route 4",
-      "secondsAgo": 2543,
+      "secondsAgo": 2886,
       "sourceId": 1797788009
     }
   ],
