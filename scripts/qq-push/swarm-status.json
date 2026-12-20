@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-20T20:00:52.513Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-20T20:05:43.026Z",
+  "swarms": [
+    {
+      "monsterId": 158,
+      "pokemon": "Totodile",
+      "region": "Johto",
+      "location": "Route 32",
+      "sourceId": 1797798614,
+      "despawnTimestamp": 1797798613,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T20:30:14.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 413,
       "pokemon": "Wormadam",
       "region": "Kanto",
       "location": "Pattern Bush",
-      "secondsAgo": 1828,
+      "secondsAgo": 2118,
       "sourceId": 1797795024
-    },
-    {
-      "monsterId": 160,
-      "pokemon": "Feraligatr",
-      "region": "Johto",
-      "location": "Tohjo Falls",
-      "secondsAgo": 9626,
-      "sourceId": 1797787226
     },
     {
       "monsterId": 376,
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 7914,
-      "sourceId": 1797788938
+      "secondsAgo": 8205,
+      "sourceId": 1797788937
     },
     {
       "monsterId": 335,
       "pokemon": "Zangoose",
       "region": "Sinnoh",
       "location": "Route 205",
-      "secondsAgo": 1712,
+      "secondsAgo": 2002,
       "sourceId": 1797795140
     }
   ],
