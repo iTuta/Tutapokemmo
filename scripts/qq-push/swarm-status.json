@@ -1,52 +1,49 @@
 {
-  "fetchedAt": "2026-12-20T00:30:54.116Z",
+  "fetchedAt": "2026-12-20T00:36:25.512Z",
   "swarms": [
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Hoenn",
+      "location": "Shoal Cave",
+      "sourceId": 1797728367,
+      "despawnTimestamp": 1797728367,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T00:59:27.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 311,
       "pokemon": "Plusle",
       "region": "Kanto",
       "location": "Route 2",
-      "sourceId": 1797726800,
-      "despawnTimestamp": 1797726800,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-20T00:33:20.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1685,
+      "sourceId": 1797725300
+    },
+    {
+      "monsterId": 637,
+      "pokemon": "Volcarona",
+      "region": "Johto",
+      "location": "Bell Tower",
+      "secondsAgo": 22089,
+      "sourceId": 1797704896
     },
     {
       "monsterId": 113,
       "pokemon": "Chansey",
       "region": "Sinnoh",
       "location": "Trophy Garden",
-      "sourceId": 1797726868,
-      "despawnTimestamp": 1797726868,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-20T00:34:28.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 637,
-      "pokemon": "Volcarona",
-      "region": "Johto",
-      "location": "Bell Tower",
-      "secondsAgo": 21758,
-      "sourceId": 1797704896
-    },
-    {
-      "monsterId": 349,
-      "pokemon": "Feebas",
-      "region": "Hoenn",
-      "location": "Route 130",
-      "secondsAgo": 16803,
-      "sourceId": 1797709851
+      "secondsAgo": 1616,
+      "sourceId": 1797725369
     },
     {
       "monsterId": 291,
       "pokemon": "Ninjask",
       "region": "Unova",
       "location": "Route 11",
-      "secondsAgo": 7125,
+      "secondsAgo": 7456,
       "sourceId": 1797719529
     }
   ],
