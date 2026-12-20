@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-20T19:25:47.301Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-20T19:31:01.698Z",
+  "swarms": [
     {
-      "monsterId": 313,
-      "pokemon": "Volbeat",
+      "monsterId": 413,
+      "pokemon": "Wormadam",
       "region": "Kanto",
-      "location": "Memorial Pillar",
-      "secondsAgo": 4127,
-      "sourceId": 1797790620
-    },
+      "location": "Pattern Bush",
+      "sourceId": 1797796523,
+      "despawnTimestamp": 1797796523,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T19:55:23.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 160,
       "pokemon": "Feraligatr",
       "region": "Johto",
       "location": "Tohjo Falls",
-      "secondsAgo": 7521,
+      "secondsAgo": 7835,
       "sourceId": 1797787226
     },
     {
@@ -23,23 +27,23 @@
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 5809,
-      "sourceId": 1797788938
+      "secondsAgo": 6124,
+      "sourceId": 1797788937
     },
     {
       "monsterId": 390,
       "pokemon": "Chimchar",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 12354,
-      "sourceId": 1797782393
+      "secondsAgo": 12669,
+      "sourceId": 1797782392
     },
     {
       "monsterId": 331,
       "pokemon": "Cacnea",
       "region": "Unova",
       "location": "Route 4",
-      "secondsAgo": 6738,
+      "secondsAgo": 7052,
       "sourceId": 1797788009
     }
   ],
