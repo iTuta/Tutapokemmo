@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-20T05:15:52.485Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-20T05:20:50.732Z",
+  "swarms": [
+    {
+      "monsterId": 429,
+      "pokemon": "Mismagius",
+      "region": "Hoenn",
+      "location": "Route 122",
+      "sourceId": 1797745495,
+      "despawnTimestamp": 1797745495,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T05:44:55.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 137,
       "pokemon": "Porygon",
       "region": "Kanto",
       "location": "Pokemon Mansion",
-      "secondsAgo": 5923,
+      "secondsAgo": 6221,
       "sourceId": 1797737829
     },
     {
@@ -15,31 +27,23 @@
       "pokemon": "Kirlia",
       "region": "Johto",
       "location": "Route 43",
-      "secondsAgo": 5829,
+      "secondsAgo": 6127,
       "sourceId": 1797737923
-    },
-    {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Hoenn",
-      "location": "Shoal Cave",
-      "secondsAgo": 16884,
-      "sourceId": 1797726868
     },
     {
       "monsterId": 392,
       "pokemon": "Infernape",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 14624,
-      "sourceId": 1797729128
+      "secondsAgo": 14923,
+      "sourceId": 1797729127
     },
     {
       "monsterId": 517,
       "pokemon": "Munna",
       "region": "Unova",
       "location": "Dreamyard",
-      "secondsAgo": 1646,
+      "secondsAgo": 1944,
       "sourceId": 1797742106
     }
   ],
