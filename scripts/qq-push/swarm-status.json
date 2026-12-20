@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-20T07:25:42.183Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-20T07:30:53.601Z",
+  "swarms": [
+    {
+      "monsterId": 156,
+      "pokemon": "Quilava",
+      "region": "Johto",
+      "location": "Route 42",
+      "sourceId": 1797753130,
+      "despawnTimestamp": 1797753129,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T07:52:10.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 128,
       "pokemon": "Tauros",
       "region": "Kanto",
       "location": "Route 17",
-      "secondsAgo": 5154,
-      "sourceId": 1797746388
-    },
-    {
-      "monsterId": 281,
-      "pokemon": "Kirlia",
-      "region": "Johto",
-      "location": "Route 43",
-      "secondsAgo": 13619,
-      "sourceId": 1797737923
+      "secondsAgo": 5466,
+      "sourceId": 1797746387
     },
     {
       "monsterId": 429,
       "pokemon": "Mismagius",
       "region": "Hoenn",
       "location": "Route 122",
-      "secondsAgo": 7546,
+      "secondsAgo": 7857,
       "sourceId": 1797743996
     },
     {
@@ -31,8 +35,8 @@
       "pokemon": "Salamence",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 2161,
-      "sourceId": 1797749381
+      "secondsAgo": 2473,
+      "sourceId": 1797749380
     }
   ],
   "alpha": {
