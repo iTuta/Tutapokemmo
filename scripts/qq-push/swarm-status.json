@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-20T14:31:09.576Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-20T14:36:18.135Z",
+  "swarms": [
     {
-      "monsterId": 409,
-      "pokemon": "Rampardos",
+      "monsterId": 313,
+      "pokemon": "Volbeat",
       "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "secondsAgo": 12466,
-      "sourceId": 1797764603
-    },
+      "location": "Memorial Pillar",
+      "sourceId": 1797778615,
+      "despawnTimestamp": 1797778615,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T14:56:55.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 121,
       "pokemon": "Starmie",
       "region": "Johto",
       "location": "Cliff Edge Gate",
-      "secondsAgo": 9177,
+      "secondsAgo": 9486,
       "sourceId": 1797767892
     },
     {
@@ -23,23 +27,23 @@
       "pokemon": "Togekiss",
       "region": "Hoenn",
       "location": "Sky Pillar",
-      "secondsAgo": 1612,
-      "sourceId": 1797775457
+      "secondsAgo": 1920,
+      "sourceId": 1797775458
     },
     {
       "monsterId": 455,
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 10618,
-      "sourceId": 1797766451
+      "secondsAgo": 10926,
+      "sourceId": 1797766452
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 4386,
+      "secondsAgo": 4695,
       "sourceId": 1797772683
     }
   ],
