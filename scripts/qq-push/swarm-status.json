@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T15:55:48.973Z",
+  "fetchedAt": "2026-12-20T16:01:00.904Z",
   "swarms": [
     {
       "monsterId": 253,
@@ -11,6 +11,17 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-20T16:11:42.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 390,
+      "pokemon": "Chimchar",
+      "region": "Sinnoh",
+      "location": "Route 211",
+      "sourceId": 1797783892,
+      "despawnTimestamp": 1797783891,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T16:24:52.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -19,7 +30,7 @@
       "pokemon": "Volbeat",
       "region": "Kanto",
       "location": "Memorial Pillar",
-      "secondsAgo": 5033,
+      "secondsAgo": 5345,
       "sourceId": 1797777115
     },
     {
@@ -27,23 +38,15 @@
       "pokemon": "Starmie",
       "region": "Johto",
       "location": "Cliff Edge Gate",
-      "secondsAgo": 14257,
+      "secondsAgo": 14569,
       "sourceId": 1797767891
-    },
-    {
-      "monsterId": 392,
-      "pokemon": "Infernape",
-      "region": "Sinnoh",
-      "location": "Route 221",
-      "secondsAgo": 4004,
-      "sourceId": 1797778144
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 9466,
+      "secondsAgo": 9778,
       "sourceId": 1797772682
     }
   ],
