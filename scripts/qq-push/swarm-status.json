@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-20T17:16:08.873Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-20T17:20:59.379Z",
+  "swarms": [
+    {
+      "monsterId": 160,
+      "pokemon": "Feraligatr",
+      "region": "Johto",
+      "location": "Tohjo Falls",
+      "sourceId": 1797788725,
+      "despawnTimestamp": 1797788725,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T17:45:25.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 517,
       "pokemon": "Munna",
       "region": "Kanto",
       "location": "Route 4",
-      "secondsAgo": 2778,
+      "secondsAgo": 3069,
       "sourceId": 1797784190
-    },
-    {
-      "monsterId": 121,
-      "pokemon": "Starmie",
-      "region": "Johto",
-      "location": "Cliff Edge Gate",
-      "secondsAgo": 19077,
-      "sourceId": 1797767891
     },
     {
       "monsterId": 253,
       "pokemon": "Grovyle",
       "region": "Hoenn",
       "location": "Route 118",
-      "secondsAgo": 5066,
+      "secondsAgo": 5357,
       "sourceId": 1797781902
     },
     {
@@ -31,15 +35,15 @@
       "pokemon": "Chimchar",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 4576,
-      "sourceId": 1797782392
+      "secondsAgo": 4866,
+      "sourceId": 1797782393
     },
     {
       "monsterId": 448,
       "pokemon": "Lucario",
       "region": "Unova",
       "location": "Guidance Chamber",
-      "secondsAgo": 3190,
+      "secondsAgo": 3481,
       "sourceId": 1797783778
     }
   ],
