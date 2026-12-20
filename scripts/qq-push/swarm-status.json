@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-20T19:51:13.804Z",
+  "fetchedAt": "2026-12-20T19:55:43.650Z",
   "swarms": [
-    {
-      "monsterId": 413,
-      "pokemon": "Wormadam",
-      "region": "Kanto",
-      "location": "Pattern Bush",
-      "sourceId": 1797796523,
-      "despawnTimestamp": 1797796523,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-20T19:55:23.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 335,
       "pokemon": "Zangoose",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 413,
+      "pokemon": "Wormadam",
+      "region": "Kanto",
+      "location": "Pattern Bush",
+      "secondsAgo": 1519,
+      "sourceId": 1797795024
+    },
+    {
       "monsterId": 160,
       "pokemon": "Feraligatr",
       "region": "Johto",
       "location": "Tohjo Falls",
-      "secondsAgo": 9047,
+      "secondsAgo": 9317,
       "sourceId": 1797787226
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Metagross",
       "region": "Hoenn",
       "location": "Meteor Falls",
-      "secondsAgo": 7336,
+      "secondsAgo": 7606,
       "sourceId": 1797788937
     }
   ],
