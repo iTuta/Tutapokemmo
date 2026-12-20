@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-20T17:40:55.340Z",
+  "fetchedAt": "2026-12-20T17:45:54.230Z",
   "swarms": [
-    {
-      "monsterId": 160,
-      "pokemon": "Feraligatr",
-      "region": "Johto",
-      "location": "Tohjo Falls",
-      "sourceId": 1797788725,
-      "despawnTimestamp": 1797788725,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-20T17:45:25.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 331,
       "pokemon": "Cacnea",
       "region": "Unova",
       "location": "Route 4",
       "sourceId": 1797789509,
-      "despawnTimestamp": 1797789508,
+      "despawnTimestamp": 1797789509,
       "hasValuable": false,
       "timestampUtc": "2026-12-20T17:58:29.000Z",
       "publishedBy": ""
@@ -30,23 +19,31 @@
       "pokemon": "Munna",
       "region": "Kanto",
       "location": "Route 4",
-      "secondsAgo": 4265,
+      "secondsAgo": 4564,
       "sourceId": 1797784190
+    },
+    {
+      "monsterId": 160,
+      "pokemon": "Feraligatr",
+      "region": "Johto",
+      "location": "Tohjo Falls",
+      "secondsAgo": 1528,
+      "sourceId": 1797787226
     },
     {
       "monsterId": 253,
       "pokemon": "Grovyle",
       "region": "Hoenn",
       "location": "Route 118",
-      "secondsAgo": 6553,
-      "sourceId": 1797781902
+      "secondsAgo": 6851,
+      "sourceId": 1797781903
     },
     {
       "monsterId": 390,
       "pokemon": "Chimchar",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 6062,
+      "secondsAgo": 6361,
       "sourceId": 1797782393
     }
   ],
