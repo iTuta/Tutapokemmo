@@ -1,13 +1,36 @@
 {
-  "fetchedAt": "2026-12-20T07:55:52.306Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-20T08:01:35.469Z",
+  "swarms": [
+    {
+      "monsterId": 185,
+      "pokemon": "Sudowoodo",
+      "region": "Hoenn",
+      "location": "Battle Frontier",
+      "sourceId": 1797755061,
+      "despawnTimestamp": 1797755060,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T08:24:21.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 233,
+      "pokemon": "Porygon2",
+      "region": "Unova",
+      "location": "P2 Laboratory",
+      "sourceId": 1797755119,
+      "despawnTimestamp": 1797755119,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T08:25:19.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 128,
       "pokemon": "Tauros",
       "region": "Kanto",
       "location": "Route 17",
-      "secondsAgo": 6964,
+      "secondsAgo": 7307,
       "sourceId": 1797746388
     },
     {
@@ -15,24 +38,8 @@
       "pokemon": "Quilava",
       "region": "Johto",
       "location": "Route 42",
-      "secondsAgo": 1721,
+      "secondsAgo": 2064,
       "sourceId": 1797751631
-    },
-    {
-      "monsterId": 429,
-      "pokemon": "Mismagius",
-      "region": "Hoenn",
-      "location": "Route 122",
-      "secondsAgo": 9356,
-      "sourceId": 1797743996
-    },
-    {
-      "monsterId": 373,
-      "pokemon": "Salamence",
-      "region": "Unova",
-      "location": "Dragonspiral Tower",
-      "secondsAgo": 3971,
-      "sourceId": 1797749381
     }
   ],
   "alpha": {
