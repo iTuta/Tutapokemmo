@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-20T11:25:52.221Z",
+  "fetchedAt": "2026-12-20T11:30:55.396Z",
   "swarms": [
-    {
-      "monsterId": 409,
-      "pokemon": "Rampardos",
-      "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "sourceId": 1797766103,
-      "despawnTimestamp": 1797766103,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-20T11:28:23.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 312,
       "pokemon": "Minun",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 409,
+      "pokemon": "Rampardos",
+      "region": "Kanto",
+      "location": "Tanoby Ruins",
+      "secondsAgo": 1651,
+      "sourceId": 1797764604
+    },
+    {
       "monsterId": 372,
       "pokemon": "Shelgon",
       "region": "Johto",
       "location": "Dragon&#x27;s Den",
-      "secondsAgo": 3273,
+      "secondsAgo": 3576,
       "sourceId": 1797762679
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Finneon",
       "region": "Hoenn",
       "location": "Route 107",
-      "secondsAgo": 2292,
+      "secondsAgo": 2595,
       "sourceId": 1797763660
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Infernape",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 36824,
+      "secondsAgo": 37127,
       "sourceId": 1797729128
     }
   ],
