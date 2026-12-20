@@ -1,29 +1,36 @@
 {
-  "fetchedAt": "2026-12-20T03:35:42.905Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-20T03:40:52.087Z",
+  "swarms": [
     {
-      "monsterId": 311,
-      "pokemon": "Plusle",
+      "monsterId": 137,
+      "pokemon": "Porygon",
       "region": "Kanto",
-      "location": "Route 2",
-      "secondsAgo": 12442,
-      "sourceId": 1797725300
+      "location": "Pokemon Mansion",
+      "sourceId": 1797739328,
+      "despawnTimestamp": 1797739328,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T04:02:08.000Z",
+      "publishedBy": ""
     },
     {
-      "monsterId": 115,
-      "pokemon": "Kangaskhan",
+      "monsterId": 281,
+      "pokemon": "Kirlia",
       "region": "Johto",
-      "location": "Dark Cave",
-      "secondsAgo": 3673,
-      "sourceId": 1797734069
-    },
+      "location": "Route 43",
+      "sourceId": 1797739422,
+      "despawnTimestamp": 1797739423,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T04:03:42.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Hoenn",
       "location": "Shoal Cave",
-      "secondsAgo": 10874,
+      "secondsAgo": 11184,
       "sourceId": 1797726868
     },
     {
@@ -31,15 +38,15 @@
       "pokemon": "Infernape",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 8615,
-      "sourceId": 1797729127
+      "secondsAgo": 8924,
+      "sourceId": 1797729128
     },
     {
       "monsterId": 291,
       "pokemon": "Ninjask",
       "region": "Unova",
       "location": "Route 11",
-      "secondsAgo": 18213,
+      "secondsAgo": 18523,
       "sourceId": 1797719529
     }
   ],
