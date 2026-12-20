@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T10:46:31.967Z",
+  "fetchedAt": "2026-12-20T10:50:41.930Z",
   "swarms": [
     {
       "monsterId": 372,
@@ -11,6 +11,17 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-20T10:56:18.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 456,
+      "pokemon": "Finneon",
+      "region": "Hoenn",
+      "location": "Route 107",
+      "sourceId": 1797765159,
+      "despawnTimestamp": 1797765158,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-20T11:12:39.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -19,23 +30,15 @@
       "pokemon": "Tauros",
       "region": "Kanto",
       "location": "Route 17",
-      "secondsAgo": 17204,
+      "secondsAgo": 17454,
       "sourceId": 1797746387
-    },
-    {
-      "monsterId": 185,
-      "pokemon": "Sudowoodo",
-      "region": "Hoenn",
-      "location": "Battle Frontier",
-      "secondsAgo": 10030,
-      "sourceId": 1797753561
     },
     {
       "monsterId": 392,
       "pokemon": "Infernape",
       "region": "Sinnoh",
       "location": "Route 221",
-      "secondsAgo": 34464,
+      "secondsAgo": 34714,
       "sourceId": 1797729127
     },
     {
@@ -43,7 +46,7 @@
       "pokemon": "Porygon2",
       "region": "Unova",
       "location": "P2 Laboratory",
-      "secondsAgo": 9972,
+      "secondsAgo": 10222,
       "sourceId": 1797753619
     }
   ],
