@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-21T08:05:52.715Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-21T08:10:55.542Z",
+  "swarms": [
     {
-      "monsterId": 242,
-      "pokemon": "Blissey",
+      "monsterId": 441,
+      "pokemon": "Chatot",
       "region": "Kanto",
-      "location": "Three Island",
-      "secondsAgo": 8257,
-      "sourceId": 1797832095
-    },
+      "location": "Treasure Beach",
+      "sourceId": 1797841867,
+      "despawnTimestamp": 1797841867,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T08:31:07.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 157,
       "pokemon": "Typhlosion",
       "region": "Johto",
       "location": "Route 45",
-      "secondsAgo": 6135,
+      "secondsAgo": 6438,
       "sourceId": 1797834217
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Combusken",
       "region": "Hoenn",
       "location": "Route 114",
-      "secondsAgo": 12748,
+      "secondsAgo": 13051,
       "sourceId": 1797827604
     },
     {
@@ -31,8 +35,8 @@
       "pokemon": "Chimecho",
       "region": "Sinnoh",
       "location": "Acuity Lakefront",
-      "secondsAgo": 6107,
-      "sourceId": 1797834245
+      "secondsAgo": 6409,
+      "sourceId": 1797834246
     }
   ],
   "alpha": {
