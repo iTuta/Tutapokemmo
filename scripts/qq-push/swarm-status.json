@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T18:55:54.526Z",
+  "fetchedAt": "2026-12-21T19:01:01.836Z",
   "swarms": [
     {
       "monsterId": 161,
@@ -22,17 +22,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-21T19:20:21.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 241,
-      "pokemon": "Miltank",
-      "region": "Sinnoh",
-      "location": "Route 214",
-      "sourceId": 1797879420,
-      "despawnTimestamp": 1797879420,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-21T18:57:00.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -41,15 +30,23 @@
       "pokemon": "Kecleon",
       "region": "Hoenn",
       "location": "Route 120",
-      "secondsAgo": 4622,
+      "secondsAgo": 4929,
       "sourceId": 1797874732
+    },
+    {
+      "monsterId": 241,
+      "pokemon": "Miltank",
+      "region": "Sinnoh",
+      "location": "Route 214",
+      "secondsAgo": 1741,
+      "sourceId": 1797877920
     },
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Unova",
       "location": "Route 1",
-      "secondsAgo": 2169,
+      "secondsAgo": 2476,
       "sourceId": 1797877185
     }
   ],
