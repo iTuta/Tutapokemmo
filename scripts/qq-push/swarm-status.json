@@ -1,45 +1,38 @@
 {
-  "fetchedAt": "2026-12-21T04:55:50.402Z",
-  "swarms": [
-    {
-      "monsterId": 256,
-      "pokemon": "Combusken",
-      "region": "Hoenn",
-      "location": "Route 114",
-      "sourceId": 1797829104,
-      "despawnTimestamp": 1797829104,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-21T04:58:24.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 312,
-      "pokemon": "Minun",
-      "region": "Unova",
-      "location": "Route 6",
-      "sourceId": 1797829229,
-      "despawnTimestamp": 1797829229,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-21T05:00:29.000Z",
-      "publishedBy": ""
-    }
-  ],
+  "fetchedAt": "2026-12-21T05:01:00.485Z",
+  "swarms": [],
   "lastSeen": [
     {
       "monsterId": 411,
       "pokemon": "Bastiodon",
       "region": "Kanto",
       "location": "Monean Chamber",
-      "secondsAgo": 6177,
+      "secondsAgo": 6487,
       "sourceId": 1797822773
+    },
+    {
+      "monsterId": 256,
+      "pokemon": "Combusken",
+      "region": "Hoenn",
+      "location": "Route 114",
+      "secondsAgo": 1656,
+      "sourceId": 1797827604
     },
     {
       "monsterId": 193,
       "pokemon": "Yanma",
       "region": "Sinnoh",
       "location": "Route 205",
-      "secondsAgo": 6165,
+      "secondsAgo": 6475,
       "sourceId": 1797822785
+    },
+    {
+      "monsterId": 312,
+      "pokemon": "Minun",
+      "region": "Unova",
+      "location": "Route 6",
+      "secondsAgo": 1530,
+      "sourceId": 1797827730
     }
   ],
   "alpha": {
