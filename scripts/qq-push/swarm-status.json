@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-21T05:46:00.869Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-21T05:50:53.612Z",
+  "swarms": [
     {
-      "monsterId": 411,
-      "pokemon": "Bastiodon",
+      "monsterId": 242,
+      "pokemon": "Blissey",
       "region": "Kanto",
-      "location": "Monean Chamber",
-      "secondsAgo": 9187,
-      "sourceId": 1797822773
-    },
+      "location": "Three Island",
+      "sourceId": 1797833594,
+      "despawnTimestamp": 1797833594,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T06:13:14.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 372,
       "pokemon": "Shelgon",
       "region": "Johto",
       "location": "Dragon&#x27;s Den",
-      "secondsAgo": 6643,
-      "sourceId": 1797825317
+      "secondsAgo": 6935,
+      "sourceId": 1797825318
     },
     {
       "monsterId": 256,
       "pokemon": "Combusken",
       "region": "Hoenn",
       "location": "Route 114",
-      "secondsAgo": 4356,
+      "secondsAgo": 4649,
       "sourceId": 1797827604
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Snorlax",
       "region": "Sinnoh",
       "location": "Victory Road",
-      "secondsAgo": 1820,
+      "secondsAgo": 2113,
       "sourceId": 1797830140
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Minun",
       "region": "Unova",
       "location": "Route 6",
-      "secondsAgo": 4231,
-      "sourceId": 1797827729
+      "secondsAgo": 4523,
+      "sourceId": 1797827730
     }
   ],
   "alpha": {
