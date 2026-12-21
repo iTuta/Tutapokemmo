@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-21T15:15:54.301Z",
+  "fetchedAt": "2026-12-21T15:21:04.624Z",
   "swarms": [
-    {
-      "monsterId": 357,
-      "pokemon": "Tropius",
-      "region": "Kanto",
-      "location": "Bond Bridge",
-      "sourceId": 1797866214,
-      "despawnTimestamp": 1797866214,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-21T15:16:54.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 358,
       "pokemon": "Chimecho",
@@ -26,19 +15,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 357,
+      "pokemon": "Tropius",
+      "region": "Kanto",
+      "location": "Bond Bridge",
+      "secondsAgo": 1749,
+      "sourceId": 1797864715
+    },
+    {
       "monsterId": 438,
       "pokemon": "Bonsly",
       "region": "Johto",
       "location": "Ilex Forest",
-      "secondsAgo": 7771,
-      "sourceId": 1797858383
+      "secondsAgo": 8082,
+      "sourceId": 1797858382
     },
     {
       "monsterId": 331,
       "pokemon": "Cacnea",
       "region": "Hoenn",
       "location": "Route 111",
-      "secondsAgo": 4741,
+      "secondsAgo": 5051,
       "sourceId": 1797861413
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Minun",
       "region": "Unova",
       "location": "Route 6",
-      "secondsAgo": 38424,
+      "secondsAgo": 38734,
       "sourceId": 1797827730
     }
   ],
