@@ -1,21 +1,36 @@
 {
-  "fetchedAt": "2026-12-21T03:10:51.870Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-21T03:15:46.579Z",
+  "swarms": [
     {
-      "monsterId": 453,
-      "pokemon": "Croagunk",
+      "monsterId": 411,
+      "pokemon": "Bastiodon",
       "region": "Kanto",
-      "location": "Route 6",
-      "secondsAgo": 8595,
-      "sourceId": 1797814056
+      "location": "Monean Chamber",
+      "sourceId": 1797824272,
+      "despawnTimestamp": 1797824272,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T03:37:52.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 193,
+      "pokemon": "Yanma",
+      "region": "Sinnoh",
+      "location": "Route 205",
+      "sourceId": 1797824285,
+      "despawnTimestamp": 1797824284,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T03:38:05.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 154,
       "pokemon": "Meganium",
       "region": "Johto",
       "location": "Route 48",
-      "secondsAgo": 4381,
+      "secondsAgo": 4676,
       "sourceId": 1797818270
     },
     {
@@ -23,24 +38,16 @@
       "pokemon": "Corsola",
       "region": "Hoenn",
       "location": "Route 128",
-      "secondsAgo": 6986,
+      "secondsAgo": 7281,
       "sourceId": 1797815665
-    },
-    {
-      "monsterId": 449,
-      "pokemon": "Hippopotas",
-      "region": "Sinnoh",
-      "location": "Maniac Tunnel",
-      "secondsAgo": 5299,
-      "sourceId": 1797817352
     },
     {
       "monsterId": 247,
       "pokemon": "Pupitar",
       "region": "Unova",
       "location": "Twist Mountain",
-      "secondsAgo": 8444,
-      "sourceId": 1797814207
+      "secondsAgo": 8738,
+      "sourceId": 1797814208
     }
   ],
   "alpha": {
