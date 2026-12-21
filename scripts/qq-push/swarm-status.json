@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-21T16:36:15.596Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-21T16:43:09.434Z",
+  "swarms": [
+    {
+      "monsterId": 438,
+      "pokemon": "Bonsly",
+      "region": "Sinnoh",
+      "location": "Eterna Forest",
+      "sourceId": 1797872785,
+      "despawnTimestamp": 1797872784,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T17:06:25.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 357,
       "pokemon": "Tropius",
       "region": "Kanto",
       "location": "Bond Bridge",
-      "secondsAgo": 6260,
+      "secondsAgo": 6674,
       "sourceId": 1797864715
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Nincada",
       "region": "Johto",
       "location": "Route 46",
-      "secondsAgo": 3787,
+      "secondsAgo": 4201,
       "sourceId": 1797867188
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Cacnea",
       "region": "Hoenn",
       "location": "Route 111",
-      "secondsAgo": 9562,
+      "secondsAgo": 9976,
       "sourceId": 1797861413
-    },
-    {
-      "monsterId": 358,
-      "pokemon": "Chimecho",
-      "region": "Sinnoh",
-      "location": "Acuity Lakefront",
-      "secondsAgo": 5403,
-      "sourceId": 1797865572
     },
     {
       "monsterId": 457,
       "pokemon": "Lumineon",
       "region": "Unova",
       "location": "Route 17",
-      "secondsAgo": 3768,
+      "secondsAgo": 4182,
       "sourceId": 1797867207
     }
   ],
