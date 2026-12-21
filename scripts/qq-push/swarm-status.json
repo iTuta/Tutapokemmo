@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-21T18:20:46.526Z",
+  "fetchedAt": "2026-12-21T18:26:26.276Z",
   "swarms": [
-    {
-      "monsterId": 8,
-      "pokemon": "Wartortle",
-      "region": "Kanto",
-      "location": "Seafoam Islands",
-      "sourceId": 1797877418,
-      "despawnTimestamp": 1797877418,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-21T18:23:38.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 336,
       "pokemon": "Seviper",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 8,
+      "pokemon": "Wartortle",
+      "region": "Kanto",
+      "location": "Seafoam Islands",
+      "secondsAgo": 1667,
+      "sourceId": 1797875919
+    },
+    {
       "monsterId": 290,
       "pokemon": "Nincada",
       "region": "Johto",
       "location": "Route 46",
-      "secondsAgo": 10058,
+      "secondsAgo": 10398,
       "sourceId": 1797867188
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Kecleon",
       "region": "Hoenn",
       "location": "Route 120",
-      "secondsAgo": 2514,
+      "secondsAgo": 2854,
       "sourceId": 1797874732
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Bonsly",
       "region": "Sinnoh",
       "location": "Eterna Forest",
-      "secondsAgo": 5961,
+      "secondsAgo": 6301,
       "sourceId": 1797871285
     }
   ],
