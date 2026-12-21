@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-21T05:10:50.439Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-21T05:15:56.351Z",
+  "swarms": [
+    {
+      "monsterId": 143,
+      "pokemon": "Snorlax",
+      "region": "Sinnoh",
+      "location": "Victory Road",
+      "sourceId": 1797831640,
+      "despawnTimestamp": 1797831640,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T05:40:40.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 411,
       "pokemon": "Bastiodon",
       "region": "Kanto",
       "location": "Monean Chamber",
-      "secondsAgo": 7077,
+      "secondsAgo": 7383,
       "sourceId": 1797822773
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Combusken",
       "region": "Hoenn",
       "location": "Route 114",
-      "secondsAgo": 2246,
-      "sourceId": 1797827604
-    },
-    {
-      "monsterId": 193,
-      "pokemon": "Yanma",
-      "region": "Sinnoh",
-      "location": "Route 205",
-      "secondsAgo": 7065,
-      "sourceId": 1797822785
+      "secondsAgo": 2551,
+      "sourceId": 1797827605
     },
     {
       "monsterId": 312,
       "pokemon": "Minun",
       "region": "Unova",
       "location": "Route 6",
-      "secondsAgo": 2120,
+      "secondsAgo": 2426,
       "sourceId": 1797827730
     }
   ],
