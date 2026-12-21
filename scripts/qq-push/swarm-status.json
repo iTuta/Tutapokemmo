@@ -1,21 +1,36 @@
 {
-  "fetchedAt": "2026-12-21T00:45:46.597Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-21T00:50:51.645Z",
+  "swarms": [
     {
-      "monsterId": 319,
-      "pokemon": "Sharpedo",
+      "monsterId": 453,
+      "pokemon": "Croagunk",
       "region": "Kanto",
-      "location": "Water Labyrinth",
-      "secondsAgo": 6266,
-      "sourceId": 1797807680
+      "location": "Route 6",
+      "sourceId": 1797815556,
+      "despawnTimestamp": 1797815555,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T01:12:36.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 247,
+      "pokemon": "Pupitar",
+      "region": "Unova",
+      "location": "Twist Mountain",
+      "sourceId": 1797815707,
+      "despawnTimestamp": 1797815707,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T01:15:07.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 115,
       "pokemon": "Kangaskhan",
       "region": "Johto",
       "location": "Dark Cave",
-      "secondsAgo": 3719,
+      "secondsAgo": 4024,
       "sourceId": 1797810227
     },
     {
@@ -23,7 +38,7 @@
       "pokemon": "Combee",
       "region": "Hoenn",
       "location": "Route 117",
-      "secondsAgo": 11682,
+      "secondsAgo": 11987,
       "sourceId": 1797802264
     },
     {
@@ -31,16 +46,8 @@
       "pokemon": "Snorlax",
       "region": "Sinnoh",
       "location": "Victory Road",
-      "secondsAgo": 10298,
+      "secondsAgo": 10603,
       "sourceId": 1797803648
-    },
-    {
-      "monsterId": 331,
-      "pokemon": "Cacnea",
-      "region": "Unova",
-      "location": "Route 4",
-      "secondsAgo": 25937,
-      "sourceId": 1797788009
     }
   ],
   "alpha": {
