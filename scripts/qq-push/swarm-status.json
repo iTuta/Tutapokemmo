@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-21T11:10:54.860Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-21T11:16:28.366Z",
+  "swarms": [
     {
-      "monsterId": 214,
-      "pokemon": "Heracross",
+      "monsterId": 143,
+      "pokemon": "Snorlax",
       "region": "Kanto",
-      "location": "Route 16",
-      "secondsAgo": 5642,
-      "sourceId": 1797845812
-    },
+      "location": "Cerulean Cave",
+      "sourceId": 1797852976,
+      "despawnTimestamp": 1797852976,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T11:36:16.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 156,
       "pokemon": "Quilava",
       "region": "Johto",
       "location": "Route 42",
-      "secondsAgo": 4399,
-      "sourceId": 1797847055
+      "secondsAgo": 4732,
+      "sourceId": 1797847056
     },
     {
       "monsterId": 256,
       "pokemon": "Combusken",
       "region": "Hoenn",
       "location": "Route 114",
-      "secondsAgo": 23850,
-      "sourceId": 1797827604
+      "secondsAgo": 24183,
+      "sourceId": 1797827605
     },
     {
       "monsterId": 395,
       "pokemon": "Empoleon",
       "region": "Sinnoh",
       "location": "Lake Acuity",
-      "secondsAgo": 4959,
+      "secondsAgo": 5293,
       "sourceId": 1797846495
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Minun",
       "region": "Unova",
       "location": "Route 6",
-      "secondsAgo": 23725,
-      "sourceId": 1797827729
+      "secondsAgo": 24058,
+      "sourceId": 1797827730
     }
   ],
   "alpha": {
