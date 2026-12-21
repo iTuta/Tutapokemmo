@@ -1,13 +1,36 @@
 {
-  "fetchedAt": "2026-12-21T13:56:28.754Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-21T14:01:21.926Z",
+  "swarms": [
+    {
+      "monsterId": 331,
+      "pokemon": "Cacnea",
+      "region": "Hoenn",
+      "location": "Route 111",
+      "sourceId": 1797862912,
+      "despawnTimestamp": 1797862911,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T14:21:52.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 162,
+      "pokemon": "Furret",
+      "region": "Sinnoh",
+      "location": "Route 208",
+      "sourceId": 1797862978,
+      "despawnTimestamp": 1797862977,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T14:22:58.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 143,
       "pokemon": "Snorlax",
       "region": "Kanto",
       "location": "Cerulean Cave",
-      "secondsAgo": 9912,
+      "secondsAgo": 10205,
       "sourceId": 1797851476
     },
     {
@@ -15,24 +38,8 @@
       "pokemon": "Bonsly",
       "region": "Johto",
       "location": "Ilex Forest",
-      "secondsAgo": 3006,
+      "secondsAgo": 3299,
       "sourceId": 1797858382
-    },
-    {
-      "monsterId": 256,
-      "pokemon": "Combusken",
-      "region": "Hoenn",
-      "location": "Route 114",
-      "secondsAgo": 33784,
-      "sourceId": 1797827604
-    },
-    {
-      "monsterId": 395,
-      "pokemon": "Empoleon",
-      "region": "Sinnoh",
-      "location": "Lake Acuity",
-      "secondsAgo": 14893,
-      "sourceId": 1797846495
     }
   ],
   "alpha": {
