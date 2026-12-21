@@ -1,45 +1,52 @@
 {
-  "fetchedAt": "2026-12-21T06:20:52.088Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-21T06:29:49.189Z",
+  "swarms": [
+    {
+      "monsterId": 157,
+      "pokemon": "Typhlosion",
+      "region": "Johto",
+      "location": "Route 45",
+      "sourceId": 1797835716,
+      "despawnTimestamp": 1797835716,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T06:48:36.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 358,
+      "pokemon": "Chimecho",
+      "region": "Sinnoh",
+      "location": "Acuity Lakefront",
+      "sourceId": 1797835745,
+      "despawnTimestamp": 1797835745,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T06:49:05.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 1957,
+      "secondsAgo": 2494,
       "sourceId": 1797832095
-    },
-    {
-      "monsterId": 372,
-      "pokemon": "Shelgon",
-      "region": "Johto",
-      "location": "Dragon&#x27;s Den",
-      "secondsAgo": 8734,
-      "sourceId": 1797825318
     },
     {
       "monsterId": 256,
       "pokemon": "Combusken",
       "region": "Hoenn",
       "location": "Route 114",
-      "secondsAgo": 6447,
+      "secondsAgo": 6984,
       "sourceId": 1797827605
-    },
-    {
-      "monsterId": 143,
-      "pokemon": "Snorlax",
-      "region": "Sinnoh",
-      "location": "Victory Road",
-      "secondsAgo": 3911,
-      "sourceId": 1797830141
     },
     {
       "monsterId": 312,
       "pokemon": "Minun",
       "region": "Unova",
       "location": "Route 6",
-      "secondsAgo": 6322,
+      "secondsAgo": 6859,
       "sourceId": 1797827730
     }
   ],
