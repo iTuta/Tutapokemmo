@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T18:50:58.385Z",
+  "fetchedAt": "2026-12-21T18:55:54.526Z",
   "swarms": [
     {
       "monsterId": 161,
@@ -7,9 +7,20 @@
       "region": "Kanto",
       "location": "Route 1",
       "sourceId": 1797880533,
-      "despawnTimestamp": 1797880533,
+      "despawnTimestamp": 1797880532,
       "hasValuable": false,
       "timestampUtc": "2026-12-21T19:15:33.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 281,
+      "pokemon": "Kirlia",
+      "region": "Johto",
+      "location": "Route 43",
+      "sourceId": 1797880821,
+      "despawnTimestamp": 1797880821,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T19:20:21.000Z",
       "publishedBy": ""
     },
     {
@@ -26,19 +37,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 290,
-      "pokemon": "Nincada",
-      "region": "Johto",
-      "location": "Route 46",
-      "secondsAgo": 11870,
-      "sourceId": 1797867188
-    },
-    {
       "monsterId": 352,
       "pokemon": "Kecleon",
       "region": "Hoenn",
       "location": "Route 120",
-      "secondsAgo": 4326,
+      "secondsAgo": 4622,
       "sourceId": 1797874732
     },
     {
@@ -46,7 +49,7 @@
       "pokemon": "Seviper",
       "region": "Unova",
       "location": "Route 1",
-      "secondsAgo": 1873,
+      "secondsAgo": 2169,
       "sourceId": 1797877185
     }
   ],
