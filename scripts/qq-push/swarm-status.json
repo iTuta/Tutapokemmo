@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-21T21:35:55.118Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-21T21:40:57.864Z",
+  "swarms": [
+    {
+      "monsterId": 335,
+      "pokemon": "Zangoose",
+      "region": "Unova",
+      "location": "Route 7",
+      "sourceId": 1797890513,
+      "despawnTimestamp": 1797890512,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T22:01:53.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 161,
       "pokemon": "Sentret",
       "region": "Kanto",
       "location": "Route 1",
-      "secondsAgo": 9921,
-      "sourceId": 1797879034
+      "secondsAgo": 10224,
+      "sourceId": 1797879033
     },
     {
       "monsterId": 281,
       "pokemon": "Kirlia",
       "region": "Johto",
       "location": "Route 43",
-      "secondsAgo": 9633,
+      "secondsAgo": 9935,
       "sourceId": 1797879322
     },
     {
@@ -23,24 +35,16 @@
       "pokemon": "Kecleon",
       "region": "Hoenn",
       "location": "Route 120",
-      "secondsAgo": 14222,
-      "sourceId": 1797874733
+      "secondsAgo": 14525,
+      "sourceId": 1797874732
     },
     {
       "monsterId": 241,
       "pokemon": "Miltank",
       "region": "Sinnoh",
       "location": "Route 214",
-      "secondsAgo": 11034,
-      "sourceId": 1797877921
-    },
-    {
-      "monsterId": 193,
-      "pokemon": "Yanma",
-      "region": "Unova",
-      "location": "Pinwheel Forest",
-      "secondsAgo": 8423,
-      "sourceId": 1797880532
+      "secondsAgo": 11337,
+      "sourceId": 1797877920
     }
   ],
   "alpha": {
