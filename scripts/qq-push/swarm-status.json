@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-21T19:10:55.917Z",
+  "fetchedAt": "2026-12-21T19:15:53.201Z",
   "swarms": [
-    {
-      "monsterId": 161,
-      "pokemon": "Sentret",
-      "region": "Kanto",
-      "location": "Route 1",
-      "sourceId": 1797880533,
-      "despawnTimestamp": 1797880532,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-21T19:15:33.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 281,
       "pokemon": "Kirlia",
@@ -22,32 +11,43 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-21T19:20:21.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 193,
+      "pokemon": "Yanma",
+      "region": "Unova",
+      "location": "Pinwheel Forest",
+      "sourceId": 1797882031,
+      "despawnTimestamp": 1797882031,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T19:40:31.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
+    {
+      "monsterId": 161,
+      "pokemon": "Sentret",
+      "region": "Kanto",
+      "location": "Route 1",
+      "secondsAgo": 1519,
+      "sourceId": 1797879034
+    },
     {
       "monsterId": 352,
       "pokemon": "Kecleon",
       "region": "Hoenn",
       "location": "Route 120",
-      "secondsAgo": 5523,
-      "sourceId": 1797874732
+      "secondsAgo": 5820,
+      "sourceId": 1797874733
     },
     {
       "monsterId": 241,
       "pokemon": "Miltank",
       "region": "Sinnoh",
       "location": "Route 214",
-      "secondsAgo": 2335,
-      "sourceId": 1797877920
-    },
-    {
-      "monsterId": 336,
-      "pokemon": "Seviper",
-      "region": "Unova",
-      "location": "Route 1",
-      "secondsAgo": 3070,
-      "sourceId": 1797877185
+      "secondsAgo": 2632,
+      "sourceId": 1797877921
     }
   ],
   "alpha": {
