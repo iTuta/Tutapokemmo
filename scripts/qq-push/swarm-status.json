@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-21T23:30:57.607Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-21T23:35:45.448Z",
+  "swarms": [
+    {
+      "monsterId": 212,
+      "pokemon": "Scizor",
+      "region": "Unova",
+      "location": "Route 14",
+      "sourceId": 1797897445,
+      "despawnTimestamp": 1797897445,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-21T23:57:25.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 127,
       "pokemon": "Pinsir",
       "region": "Kanto",
       "location": "Route 11",
-      "secondsAgo": 3153,
-      "sourceId": 1797892704
+      "secondsAgo": 3440,
+      "sourceId": 1797892705
     },
     {
       "monsterId": 339,
       "pokemon": "Barboach",
       "region": "Johto",
       "location": "Slowpoke Well",
-      "secondsAgo": 5310,
+      "secondsAgo": 5598,
       "sourceId": 1797890547
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Kecleon",
       "region": "Hoenn",
       "location": "Route 120",
-      "secondsAgo": 21125,
+      "secondsAgo": 21413,
       "sourceId": 1797874732
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Tauros",
       "region": "Sinnoh",
       "location": "Valor Lakefront",
-      "secondsAgo": 3947,
+      "secondsAgo": 4235,
       "sourceId": 1797891910
-    },
-    {
-      "monsterId": 335,
-      "pokemon": "Zangoose",
-      "region": "Unova",
-      "location": "Route 7",
-      "secondsAgo": 6844,
-      "sourceId": 1797889013
     }
   ],
   "alpha": {
