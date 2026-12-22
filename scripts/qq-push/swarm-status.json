@@ -1,36 +1,13 @@
 {
-  "fetchedAt": "2026-12-22T07:10:56.748Z",
-  "swarms": [
-    {
-      "monsterId": 453,
-      "pokemon": "Croagunk",
-      "region": "Hoenn",
-      "location": "Route 121",
-      "sourceId": 1797923755,
-      "despawnTimestamp": 1797923755,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-22T07:15:55.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 359,
-      "pokemon": "Absol",
-      "region": "Sinnoh",
-      "location": "Mt. Coronet",
-      "sourceId": 1797923741,
-      "despawnTimestamp": 1797923740,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-22T07:15:41.000Z",
-      "publishedBy": ""
-    }
-  ],
+  "fetchedAt": "2026-12-22T07:16:37.206Z",
+  "swarms": [],
   "lastSeen": [
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
       "region": "Kanto",
       "location": "Route 7",
-      "secondsAgo": 7292,
+      "secondsAgo": 7633,
       "sourceId": 1797916164
     },
     {
@@ -38,15 +15,31 @@
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 9668,
-      "sourceId": 1797913788
+      "secondsAgo": 10008,
+      "sourceId": 1797913789
+    },
+    {
+      "monsterId": 453,
+      "pokemon": "Croagunk",
+      "region": "Hoenn",
+      "location": "Route 121",
+      "secondsAgo": 1541,
+      "sourceId": 1797922256
+    },
+    {
+      "monsterId": 359,
+      "pokemon": "Absol",
+      "region": "Sinnoh",
+      "location": "Mt. Coronet",
+      "secondsAgo": 1555,
+      "sourceId": 1797922242
     },
     {
       "monsterId": 229,
       "pokemon": "Houndoom",
       "region": "Unova",
       "location": "Route 15",
-      "secondsAgo": 2290,
+      "secondsAgo": 2631,
       "sourceId": 1797921166
     }
   ],
