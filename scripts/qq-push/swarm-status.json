@@ -1,37 +1,44 @@
 {
-  "fetchedAt": "2026-12-22T05:05:46.492Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-22T05:10:53.533Z",
+  "swarms": [
     {
-      "monsterId": 1,
-      "pokemon": "Bulbasaur",
+      "monsterId": 198,
+      "pokemon": "Murkrow",
       "region": "Kanto",
-      "location": "Viridian Forest",
-      "secondsAgo": 8970,
-      "sourceId": 1797906976
+      "location": "Route 7",
+      "sourceId": 1797917663,
+      "despawnTimestamp": 1797917663,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T05:34:23.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 450,
+      "pokemon": "Hippowdon",
+      "region": "Hoenn",
+      "location": "Victory Road",
+      "sourceId": 1797917674,
+      "despawnTimestamp": 1797917673,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T05:34:34.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 469,
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 2158,
+      "secondsAgo": 2465,
       "sourceId": 1797913788
-    },
-    {
-      "monsterId": 254,
-      "pokemon": "Sceptile",
-      "region": "Hoenn",
-      "location": "Route 119",
-      "secondsAgo": 8734,
-      "sourceId": 1797907212
     },
     {
       "monsterId": 128,
       "pokemon": "Tauros",
       "region": "Sinnoh",
       "location": "Valor Lakefront",
-      "secondsAgo": 24036,
+      "secondsAgo": 24343,
       "sourceId": 1797891910
     },
     {
@@ -39,7 +46,7 @@
       "pokemon": "Illumise",
       "region": "Unova",
       "location": "Moor of Icirrus",
-      "secondsAgo": 1833,
+      "secondsAgo": 2140,
       "sourceId": 1797914113
     }
   ],
