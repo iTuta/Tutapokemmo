@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-22T12:10:47.162Z",
+  "fetchedAt": "2026-12-22T12:15:52.129Z",
   "swarms": [
-    {
-      "monsterId": 141,
-      "pokemon": "Kabutops",
-      "region": "Kanto",
-      "location": "Tanoby Ruins",
-      "sourceId": 1797941614,
-      "despawnTimestamp": 1797941614,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-22T12:13:34.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 448,
       "pokemon": "Lucario",
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 141,
+      "pokemon": "Kabutops",
+      "region": "Kanto",
+      "location": "Tanoby Ruins",
+      "secondsAgo": 1637,
+      "sourceId": 1797940115
+    },
+    {
       "monsterId": 453,
       "pokemon": "Croagunk",
       "region": "Hoenn",
       "location": "Route 121",
-      "secondsAgo": 19191,
+      "secondsAgo": 19496,
       "sourceId": 1797922256
     },
     {
@@ -49,7 +46,7 @@
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 16994,
+      "secondsAgo": 17299,
       "sourceId": 1797924453
     }
   ],
