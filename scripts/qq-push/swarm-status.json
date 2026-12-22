@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-22T08:45:50.644Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-22T08:51:04.466Z",
+  "swarms": [
+    {
+      "monsterId": 115,
+      "pokemon": "Kangaskhan",
+      "region": "Unova",
+      "location": "Wellspring Cave",
+      "sourceId": 1797930925,
+      "despawnTimestamp": 1797930925,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T09:15:25.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
       "region": "Kanto",
       "location": "Route 7",
-      "secondsAgo": 12986,
+      "secondsAgo": 13300,
       "sourceId": 1797916164
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Croagunk",
       "region": "Hoenn",
       "location": "Route 121",
-      "secondsAgo": 6894,
+      "secondsAgo": 7208,
       "sourceId": 1797922256
     },
     {
@@ -23,16 +35,8 @@
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 4697,
+      "secondsAgo": 5011,
       "sourceId": 1797924453
-    },
-    {
-      "monsterId": 229,
-      "pokemon": "Houndoom",
-      "region": "Unova",
-      "location": "Route 15",
-      "secondsAgo": 7984,
-      "sourceId": 1797921166
     }
   ],
   "alpha": {
