@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-22T06:30:55.219Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-22T06:35:49.133Z",
+  "swarms": [
+    {
+      "monsterId": 229,
+      "pokemon": "Houndoom",
+      "region": "Unova",
+      "location": "Route 15",
+      "sourceId": 1797922665,
+      "despawnTimestamp": 1797922665,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T06:57:45.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
       "region": "Kanto",
       "location": "Route 7",
-      "secondsAgo": 4891,
+      "secondsAgo": 5185,
       "sourceId": 1797916164
     },
     {
@@ -15,15 +27,15 @@
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 7267,
-      "sourceId": 1797913788
+      "secondsAgo": 7560,
+      "sourceId": 1797913789
     },
     {
       "monsterId": 450,
       "pokemon": "Hippowdon",
       "region": "Hoenn",
       "location": "Victory Road",
-      "secondsAgo": 4880,
+      "secondsAgo": 5174,
       "sourceId": 1797916175
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Tauros",
       "region": "Sinnoh",
       "location": "Valor Lakefront",
-      "secondsAgo": 29145,
+      "secondsAgo": 29439,
       "sourceId": 1797891910
-    },
-    {
-      "monsterId": 314,
-      "pokemon": "Illumise",
-      "region": "Unova",
-      "location": "Moor of Icirrus",
-      "secondsAgo": 6941,
-      "sourceId": 1797914114
     }
   ],
   "alpha": {
