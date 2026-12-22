@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-22T14:31:01.365Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-22T14:36:26.398Z",
+  "swarms": [
+    {
+      "monsterId": 288,
+      "pokemon": "Vigoroth",
+      "region": "Johto",
+      "location": "Ruins of Alph",
+      "sourceId": 1797951666,
+      "despawnTimestamp": 1797951666,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T15:01:06.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 141,
       "pokemon": "Kabutops",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 9746,
+      "secondsAgo": 10071,
       "sourceId": 1797940115
-    },
-    {
-      "monsterId": 637,
-      "pokemon": "Volcarona",
-      "region": "Johto",
-      "location": "Bell Tower",
-      "secondsAgo": 3227,
-      "sourceId": 1797946634
     },
     {
       "monsterId": 369,
       "pokemon": "Relicanth",
       "region": "Hoenn",
       "location": "Route 126",
-      "secondsAgo": 6665,
+      "secondsAgo": 6990,
       "sourceId": 1797943196
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 25408,
+      "secondsAgo": 25733,
       "sourceId": 1797924453
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Aipom",
       "region": "Unova",
       "location": "Cold Storage",
-      "secondsAgo": 3157,
+      "secondsAgo": 3482,
       "sourceId": 1797946704
     }
   ],
