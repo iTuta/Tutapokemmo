@@ -1,37 +1,44 @@
 {
-  "fetchedAt": "2026-12-22T02:35:57.188Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-22T02:40:51.255Z",
+  "swarms": [
     {
-      "monsterId": 336,
-      "pokemon": "Seviper",
+      "monsterId": 1,
+      "pokemon": "Bulbasaur",
       "region": "Kanto",
-      "location": "Route 15",
-      "secondsAgo": 5988,
-      "sourceId": 1797900969
+      "location": "Viridian Forest",
+      "sourceId": 1797908475,
+      "despawnTimestamp": 1797908475,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T03:01:15.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 254,
+      "pokemon": "Sceptile",
+      "region": "Hoenn",
+      "location": "Route 119",
+      "sourceId": 1797908711,
+      "despawnTimestamp": 1797908711,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T03:05:11.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 320,
       "pokemon": "Wailmer",
       "region": "Johto",
       "location": "Route 40",
-      "secondsAgo": 5993,
+      "secondsAgo": 6287,
       "sourceId": 1797900964
-    },
-    {
-      "monsterId": 442,
-      "pokemon": "Spiritomb",
-      "region": "Hoenn",
-      "location": "Abandoned Ship",
-      "secondsAgo": 9688,
-      "sourceId": 1797897269
     },
     {
       "monsterId": 128,
       "pokemon": "Tauros",
       "region": "Sinnoh",
       "location": "Valor Lakefront",
-      "secondsAgo": 15047,
+      "secondsAgo": 15341,
       "sourceId": 1797891910
     },
     {
@@ -39,7 +46,7 @@
       "pokemon": "Corsola",
       "region": "Unova",
       "location": "Undella Bay",
-      "secondsAgo": 5938,
+      "secondsAgo": 6232,
       "sourceId": 1797901019
     }
   ],
