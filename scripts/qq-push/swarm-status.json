@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-22T07:26:28.513Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-22T07:31:08.666Z",
+  "swarms": [
+    {
+      "monsterId": 122,
+      "pokemon": "Mr. Mime",
+      "region": "Sinnoh",
+      "location": "Route 224",
+      "sourceId": 1797925952,
+      "despawnTimestamp": 1797925952,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T07:52:32.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
       "region": "Kanto",
       "location": "Route 7",
-      "secondsAgo": 8224,
+      "secondsAgo": 8504,
       "sourceId": 1797916164
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Yanmega",
       "region": "Johto",
       "location": "Route 44",
-      "secondsAgo": 10600,
+      "secondsAgo": 10880,
       "sourceId": 1797913788
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Croagunk",
       "region": "Hoenn",
       "location": "Route 121",
-      "secondsAgo": 2132,
+      "secondsAgo": 2412,
       "sourceId": 1797922256
-    },
-    {
-      "monsterId": 359,
-      "pokemon": "Absol",
-      "region": "Sinnoh",
-      "location": "Mt. Coronet",
-      "secondsAgo": 2146,
-      "sourceId": 1797922242
     },
     {
       "monsterId": 229,
       "pokemon": "Houndoom",
       "region": "Unova",
       "location": "Route 15",
-      "secondsAgo": 3222,
+      "secondsAgo": 3502,
       "sourceId": 1797921166
     }
   ],
