@@ -1,44 +1,29 @@
 {
-  "fetchedAt": "2026-12-22T14:01:03.404Z",
-  "swarms": [
-    {
-      "monsterId": 637,
-      "pokemon": "Volcarona",
-      "region": "Johto",
-      "location": "Bell Tower",
-      "sourceId": 1797948133,
-      "despawnTimestamp": 1797948133,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-22T14:02:13.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 190,
-      "pokemon": "Aipom",
-      "region": "Unova",
-      "location": "Cold Storage",
-      "sourceId": 1797948203,
-      "despawnTimestamp": 1797948203,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-22T14:03:23.000Z",
-      "publishedBy": ""
-    }
-  ],
+  "fetchedAt": "2026-12-22T14:05:49.233Z",
+  "swarms": [],
   "lastSeen": [
     {
       "monsterId": 141,
       "pokemon": "Kabutops",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 7948,
+      "secondsAgo": 8234,
       "sourceId": 1797940115
+    },
+    {
+      "monsterId": 637,
+      "pokemon": "Volcarona",
+      "region": "Johto",
+      "location": "Bell Tower",
+      "secondsAgo": 1715,
+      "sourceId": 1797946634
     },
     {
       "monsterId": 369,
       "pokemon": "Relicanth",
       "region": "Hoenn",
       "location": "Route 126",
-      "secondsAgo": 4867,
+      "secondsAgo": 5153,
       "sourceId": 1797943196
     },
     {
@@ -46,8 +31,16 @@
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 23610,
+      "secondsAgo": 23896,
       "sourceId": 1797924453
+    },
+    {
+      "monsterId": 190,
+      "pokemon": "Aipom",
+      "region": "Unova",
+      "location": "Cold Storage",
+      "secondsAgo": 1645,
+      "sourceId": 1797946704
     }
   ],
   "alpha": {
