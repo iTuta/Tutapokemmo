@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-22T19:35:49.110Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-22T19:40:53.532Z",
+  "swarms": [
+    {
+      "monsterId": 248,
+      "pokemon": "Tyranitar",
+      "region": "Sinnoh",
+      "location": "Stark Mountain",
+      "sourceId": 1797969826,
+      "despawnTimestamp": 1797969826,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T20:03:46.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 142,
       "pokemon": "Aerodactyl",
       "region": "Kanto",
       "location": "Rixy Chamber",
-      "secondsAgo": 7558,
-      "sourceId": 1797960591
+      "secondsAgo": 7863,
+      "sourceId": 1797960590
     },
     {
       "monsterId": 154,
       "pokemon": "Meganium",
       "region": "Johto",
       "location": "Route 48",
-      "secondsAgo": 8577,
-      "sourceId": 1797959572
-    },
-    {
-      "monsterId": 394,
-      "pokemon": "Prinplup",
-      "region": "Sinnoh",
-      "location": "Route 220",
-      "secondsAgo": 7089,
-      "sourceId": 1797961060
+      "secondsAgo": 8882,
+      "sourceId": 1797959571
     },
     {
       "monsterId": 317,
       "pokemon": "Swalot",
       "region": "Unova",
       "location": "Route 9",
-      "secondsAgo": 1760,
+      "secondsAgo": 2064,
       "sourceId": 1797966389
     }
   ],
