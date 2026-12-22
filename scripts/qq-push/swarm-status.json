@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-22T12:35:44.883Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-22T12:41:01.692Z",
+  "swarms": [
+    {
+      "monsterId": 369,
+      "pokemon": "Relicanth",
+      "region": "Hoenn",
+      "location": "Route 126",
+      "sourceId": 1797944695,
+      "despawnTimestamp": 1797944694,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T13:04:55.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 141,
       "pokemon": "Kabutops",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 2830,
+      "secondsAgo": 3147,
       "sourceId": 1797940114
     },
     {
@@ -15,23 +27,15 @@
       "pokemon": "Lucario",
       "region": "Johto",
       "location": "Mt. Silver Cave",
-      "secondsAgo": 1734,
+      "secondsAgo": 2051,
       "sourceId": 1797941210
-    },
-    {
-      "monsterId": 453,
-      "pokemon": "Croagunk",
-      "region": "Hoenn",
-      "location": "Route 121",
-      "secondsAgo": 20689,
-      "sourceId": 1797922255
     },
     {
       "monsterId": 122,
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 18491,
+      "secondsAgo": 18808,
       "sourceId": 1797924453
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Zorua",
       "region": "Unova",
       "location": "Lostlorn Forest",
-      "secondsAgo": 2502,
+      "secondsAgo": 2819,
       "sourceId": 1797940442
     }
   ],
