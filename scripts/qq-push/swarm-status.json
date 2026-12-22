@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-22T20:35:53.459Z",
+  "fetchedAt": "2026-12-22T20:45:57.692Z",
   "swarms": [
+    {
+      "monsterId": 328,
+      "pokemon": "Trapinch",
+      "region": "Kanto",
+      "location": "Diglett&#x27;s Cave",
+      "sourceId": 1797973585,
+      "despawnTimestamp": 1797973584,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T21:06:25.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 128,
       "pokemon": "Tauros",
       "region": "Johto",
       "location": "Route 38",
       "sourceId": 1797972401,
-      "despawnTimestamp": 1797972401,
+      "despawnTimestamp": 1797972400,
       "hasValuable": false,
       "timestampUtc": "2026-12-22T20:46:41.000Z",
       "publishedBy": ""
@@ -15,19 +26,19 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 142,
-      "pokemon": "Aerodactyl",
-      "region": "Kanto",
-      "location": "Rixy Chamber",
-      "secondsAgo": 11163,
-      "sourceId": 1797960590
+      "monsterId": 253,
+      "pokemon": "Grovyle",
+      "region": "Hoenn",
+      "location": "Route 118",
+      "secondsAgo": 11400,
+      "sourceId": 1797960957
     },
     {
       "monsterId": 248,
       "pokemon": "Tyranitar",
       "region": "Sinnoh",
       "location": "Stark Mountain",
-      "secondsAgo": 3426,
+      "secondsAgo": 4030,
       "sourceId": 1797968327
     },
     {
@@ -35,8 +46,8 @@
       "pokemon": "Swalot",
       "region": "Unova",
       "location": "Route 9",
-      "secondsAgo": 5364,
-      "sourceId": 1797966389
+      "secondsAgo": 5969,
+      "sourceId": 1797966388
     }
   ],
   "alpha": {
@@ -49,6 +60,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-22T15:57:21.000Z",
     "timestampRaw": "2026-12-22T15:57:21.000Z",
-    "publishedBy": ""
+    "publishedBy": "tsoyushi_"
   }
 }
