@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T14:55:52.984Z",
+  "fetchedAt": "2026-12-22T15:01:30.823Z",
   "swarms": [
     {
       "monsterId": 299,
@@ -10,17 +10,6 @@
       "despawnTimestamp": 1797952665,
       "hasValuable": false,
       "timestampUtc": "2026-12-22T15:17:46.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 288,
-      "pokemon": "Vigoroth",
-      "region": "Johto",
-      "location": "Ruins of Alph",
-      "sourceId": 1797951666,
-      "despawnTimestamp": 1797951665,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-22T15:01:06.000Z",
       "publishedBy": ""
     },
     {
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 288,
+      "pokemon": "Vigoroth",
+      "region": "Johto",
+      "location": "Ruins of Alph",
+      "secondsAgo": 1524,
+      "sourceId": 1797950166
+    },
+    {
       "monsterId": 369,
       "pokemon": "Relicanth",
       "region": "Hoenn",
       "location": "Route 126",
-      "secondsAgo": 8157,
+      "secondsAgo": 8495,
       "sourceId": 1797943195
     },
     {
@@ -49,7 +46,7 @@
       "pokemon": "Aipom",
       "region": "Unova",
       "location": "Cold Storage",
-      "secondsAgo": 4649,
+      "secondsAgo": 4987,
       "sourceId": 1797946703
     }
   ],
