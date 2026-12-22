@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-22T04:25:55.825Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-22T04:31:28.176Z",
+  "swarms": [
+    {
+      "monsterId": 469,
+      "pokemon": "Yanmega",
+      "region": "Johto",
+      "location": "Route 44",
+      "sourceId": 1797915288,
+      "despawnTimestamp": 1797915288,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T04:54:48.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 1,
       "pokemon": "Bulbasaur",
       "region": "Kanto",
       "location": "Viridian Forest",
-      "secondsAgo": 6580,
-      "sourceId": 1797906975
-    },
-    {
-      "monsterId": 320,
-      "pokemon": "Wailmer",
-      "region": "Johto",
-      "location": "Route 40",
-      "secondsAgo": 12591,
-      "sourceId": 1797900964
+      "secondsAgo": 6912,
+      "sourceId": 1797906976
     },
     {
       "monsterId": 254,
       "pokemon": "Sceptile",
       "region": "Hoenn",
       "location": "Route 119",
-      "secondsAgo": 6343,
+      "secondsAgo": 6676,
       "sourceId": 1797907212
     },
     {
@@ -31,8 +35,8 @@
       "pokemon": "Corsola",
       "region": "Unova",
       "location": "Undella Bay",
-      "secondsAgo": 12537,
-      "sourceId": 1797901018
+      "secondsAgo": 12869,
+      "sourceId": 1797901019
     }
   ],
   "alpha": {
