@@ -1,29 +1,47 @@
 {
-  "fetchedAt": "2026-12-22T00:55:40.681Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-22T01:01:00.446Z",
+  "swarms": [
     {
-      "monsterId": 127,
-      "pokemon": "Pinsir",
+      "monsterId": 336,
+      "pokemon": "Seviper",
       "region": "Kanto",
-      "location": "Route 11",
-      "secondsAgo": 8236,
-      "sourceId": 1797892704
+      "location": "Route 15",
+      "sourceId": 1797902468,
+      "despawnTimestamp": 1797902468,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T01:21:08.000Z",
+      "publishedBy": ""
     },
     {
-      "monsterId": 339,
-      "pokemon": "Barboach",
+      "monsterId": 320,
+      "pokemon": "Wailmer",
       "region": "Johto",
-      "location": "Slowpoke Well",
-      "secondsAgo": 10393,
-      "sourceId": 1797890547
+      "location": "Route 40",
+      "sourceId": 1797902464,
+      "despawnTimestamp": 1797902463,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T01:21:04.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 222,
+      "pokemon": "Corsola",
+      "region": "Unova",
+      "location": "Undella Bay",
+      "sourceId": 1797902518,
+      "despawnTimestamp": 1797902518,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T01:21:58.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Hoenn",
       "location": "Abandoned Ship",
-      "secondsAgo": 3671,
+      "secondsAgo": 3991,
       "sourceId": 1797897269
     },
     {
@@ -31,16 +49,8 @@
       "pokemon": "Tauros",
       "region": "Sinnoh",
       "location": "Valor Lakefront",
-      "secondsAgo": 9031,
-      "sourceId": 1797891909
-    },
-    {
-      "monsterId": 212,
-      "pokemon": "Scizor",
-      "region": "Unova",
-      "location": "Route 14",
-      "secondsAgo": 4995,
-      "sourceId": 1797895945
+      "secondsAgo": 9350,
+      "sourceId": 1797891910
     }
   ],
   "alpha": {
