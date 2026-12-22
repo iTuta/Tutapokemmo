@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-22T02:55:44.635Z",
+  "fetchedAt": "2026-12-22T03:01:47.511Z",
   "swarms": [
-    {
-      "monsterId": 1,
-      "pokemon": "Bulbasaur",
-      "region": "Kanto",
-      "location": "Viridian Forest",
-      "sourceId": 1797908475,
-      "despawnTimestamp": 1797908475,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-22T03:01:15.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 254,
       "pokemon": "Sceptile",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 1,
+      "pokemon": "Bulbasaur",
+      "region": "Kanto",
+      "location": "Viridian Forest",
+      "secondsAgo": 1531,
+      "sourceId": 1797906976
+    },
+    {
       "monsterId": 320,
       "pokemon": "Wailmer",
       "region": "Johto",
       "location": "Route 40",
-      "secondsAgo": 7180,
+      "secondsAgo": 7543,
       "sourceId": 1797900964
     },
     {
@@ -38,15 +35,15 @@
       "pokemon": "Tauros",
       "region": "Sinnoh",
       "location": "Valor Lakefront",
-      "secondsAgo": 16235,
-      "sourceId": 1797891909
+      "secondsAgo": 16597,
+      "sourceId": 1797891910
     },
     {
       "monsterId": 222,
       "pokemon": "Corsola",
       "region": "Unova",
       "location": "Undella Bay",
-      "secondsAgo": 7125,
+      "secondsAgo": 7488,
       "sourceId": 1797901019
     }
   ],
