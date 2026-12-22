@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:06:04.819Z",
+  "fetchedAt": "2026-12-22T12:10:47.162Z",
   "swarms": [
     {
       "monsterId": 141,
@@ -7,9 +7,20 @@
       "region": "Kanto",
       "location": "Tanoby Ruins",
       "sourceId": 1797941614,
-      "despawnTimestamp": 1797941613,
+      "despawnTimestamp": 1797941614,
       "hasValuable": false,
       "timestampUtc": "2026-12-22T12:13:34.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 448,
+      "pokemon": "Lucario",
+      "region": "Johto",
+      "location": "Mt. Silver Cave",
+      "sourceId": 1797942710,
+      "despawnTimestamp": 1797942710,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-22T12:31:50.000Z",
       "publishedBy": ""
     },
     {
@@ -18,7 +29,7 @@
       "region": "Unova",
       "location": "Lostlorn Forest",
       "sourceId": 1797941942,
-      "despawnTimestamp": 1797941941,
+      "despawnTimestamp": 1797941942,
       "hasValuable": false,
       "timestampUtc": "2026-12-22T12:19:02.000Z",
       "publishedBy": ""
@@ -26,27 +37,19 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 469,
-      "pokemon": "Yanmega",
-      "region": "Johto",
-      "location": "Route 44",
-      "secondsAgo": 27376,
-      "sourceId": 1797913788
-    },
-    {
       "monsterId": 453,
       "pokemon": "Croagunk",
       "region": "Hoenn",
       "location": "Route 121",
-      "secondsAgo": 18909,
-      "sourceId": 1797922255
+      "secondsAgo": 19191,
+      "sourceId": 1797922256
     },
     {
       "monsterId": 122,
       "pokemon": "Mr. Mime",
       "region": "Sinnoh",
       "location": "Route 224",
-      "secondsAgo": 16711,
+      "secondsAgo": 16994,
       "sourceId": 1797924453
     }
   ],
