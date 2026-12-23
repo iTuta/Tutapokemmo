@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-23T12:55:48.029Z",
+  "fetchedAt": "2026-12-23T13:03:10.509Z",
   "swarms": [
-    {
-      "monsterId": 6,
-      "pokemon": "Charizard",
-      "region": "Kanto",
-      "location": "Mt. Ember",
-      "sourceId": 1798030635,
-      "despawnTimestamp": 1798030634,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-23T12:57:15.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 113,
       "pokemon": "Chansey",
@@ -26,19 +15,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 6,
+      "pokemon": "Charizard",
+      "region": "Kanto",
+      "location": "Mt. Ember",
+      "secondsAgo": 1855,
+      "sourceId": 1798029135
+    },
+    {
       "monsterId": 153,
       "pokemon": "Bayleef",
       "region": "Johto",
       "location": "National Park",
-      "secondsAgo": 3404,
-      "sourceId": 1798027143
+      "secondsAgo": 3846,
+      "sourceId": 1798027144
     },
     {
       "monsterId": 570,
       "pokemon": "Zorua",
       "region": "Hoenn",
       "location": "Route 101",
-      "secondsAgo": 2573,
+      "secondsAgo": 3016,
       "sourceId": 1798027974
     },
     {
@@ -46,8 +43,8 @@
       "pokemon": "Cacnea",
       "region": "Unova",
       "location": "Route 4",
-      "secondsAgo": 6572,
-      "sourceId": 1798023975
+      "secondsAgo": 7014,
+      "sourceId": 1798023976
     }
   ],
   "alpha": {
