@@ -1,38 +1,42 @@
 {
-  "fetchedAt": "2026-12-23T15:56:25.509Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-23T16:01:13.075Z",
+  "swarms": [
+    {
+      "monsterId": 321,
+      "pokemon": "Wailord",
+      "region": "Hoenn",
+      "location": "Route 129",
+      "sourceId": 1798043017,
+      "despawnTimestamp": 1798043017,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T16:23:37.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 6,
       "pokemon": "Charizard",
       "region": "Kanto",
       "location": "Mt. Ember",
-      "secondsAgo": 12250,
-      "sourceId": 1798029135
+      "secondsAgo": 12537,
+      "sourceId": 1798029136
     },
     {
       "monsterId": 319,
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 4795,
+      "secondsAgo": 5083,
       "sourceId": 1798036590
-    },
-    {
-      "monsterId": 352,
-      "pokemon": "Kecleon",
-      "region": "Hoenn",
-      "location": "Route 120",
-      "secondsAgo": 5975,
-      "sourceId": 1798035410
     },
     {
       "monsterId": 113,
       "pokemon": "Chansey",
       "region": "Sinnoh",
       "location": "Trophy Garden",
-      "secondsAgo": 10845,
-      "sourceId": 1798030540
+      "secondsAgo": 11132,
+      "sourceId": 1798030541
     }
   ],
   "alpha": {
