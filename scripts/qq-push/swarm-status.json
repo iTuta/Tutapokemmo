@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-23T01:55:54.638Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-23T02:00:53.694Z",
+  "swarms": [
+    {
+      "monsterId": 291,
+      "pokemon": "Ninjask",
+      "region": "Unova",
+      "location": "Route 11",
+      "sourceId": 1797992699,
+      "despawnTimestamp": 1797992698,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T02:24:59.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 152,
       "pokemon": "Chikorita",
       "region": "Johto",
       "location": "Route 31",
-      "secondsAgo": 7325,
+      "secondsAgo": 7624,
       "sourceId": 1797983629
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Volcarona",
       "region": "Hoenn",
       "location": "Scorched Slab",
-      "secondsAgo": 6296,
+      "secondsAgo": 6595,
       "sourceId": 1797984658
     },
     {
@@ -23,16 +35,8 @@
       "pokemon": "Skarmory",
       "region": "Sinnoh",
       "location": "Route 227",
-      "secondsAgo": 4687,
+      "secondsAgo": 4986,
       "sourceId": 1797986267
-    },
-    {
-      "monsterId": 193,
-      "pokemon": "Yanma",
-      "region": "Unova",
-      "location": "Pinwheel Forest",
-      "secondsAgo": 7008,
-      "sourceId": 1797983946
     }
   ],
   "alpha": {
