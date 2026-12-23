@@ -1,29 +1,41 @@
 {
-  "fetchedAt": "2026-12-23T22:20:42.402Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-23T22:25:43.546Z",
+  "swarms": [
+    {
+      "monsterId": 291,
+      "pokemon": "Ninjask",
+      "region": "Unova",
+      "location": "Route 11",
+      "sourceId": 1798066067,
+      "despawnTimestamp": 1798066066,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T22:47:47.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Kanto",
       "location": "Lost Cave",
-      "secondsAgo": 8613,
-      "sourceId": 1798055829
+      "secondsAgo": 8915,
+      "sourceId": 1798055828
     },
     {
       "monsterId": 359,
       "pokemon": "Absol",
       "region": "Johto",
       "location": "Route 28",
-      "secondsAgo": 2989,
-      "sourceId": 1798061453
+      "secondsAgo": 3291,
+      "sourceId": 1798061452
     },
     {
       "monsterId": 439,
       "pokemon": "Mime Jr.",
       "region": "Hoenn",
       "location": "Rusturf Tunnel",
-      "secondsAgo": 2732,
+      "secondsAgo": 3033,
       "sourceId": 1798061710
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Turtwig",
       "region": "Sinnoh",
       "location": "Route 203",
-      "secondsAgo": 8538,
+      "secondsAgo": 8839,
       "sourceId": 1798055904
-    },
-    {
-      "monsterId": 451,
-      "pokemon": "Skorupi",
-      "region": "Unova",
-      "location": "Desert Resort",
-      "secondsAgo": 7895,
-      "sourceId": 1798056547
     }
   ],
   "alpha": {
