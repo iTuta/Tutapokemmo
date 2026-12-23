@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-23T10:20:53.723Z",
+  "fetchedAt": "2026-12-23T10:26:30.748Z",
   "swarms": [
-    {
-      "monsterId": 312,
-      "pokemon": "Minun",
-      "region": "Kanto",
-      "location": "Route 22",
-      "sourceId": 1798021426,
-      "despawnTimestamp": 1798021425,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-23T10:23:46.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 430,
       "pokemon": "Honchkrow",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 312,
+      "pokemon": "Minun",
+      "region": "Kanto",
+      "location": "Route 22",
+      "secondsAgo": 1664,
+      "sourceId": 1798019926
+    },
+    {
       "monsterId": 300,
       "pokemon": "Skitty",
       "region": "Johto",
       "location": "Route 35",
-      "secondsAgo": 2958,
+      "secondsAgo": 3295,
       "sourceId": 1798018295
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Munna",
       "region": "Hoenn",
       "location": "Route 102",
-      "secondsAgo": 13788,
+      "secondsAgo": 14125,
       "sourceId": 1798007465
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "Route 207",
-      "secondsAgo": 10858,
+      "secondsAgo": 11195,
       "sourceId": 1798010395
     }
   ],
