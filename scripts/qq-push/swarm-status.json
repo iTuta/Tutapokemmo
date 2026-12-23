@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-23T00:36:16.918Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-23T00:40:46.092Z",
+  "swarms": [
+    {
+      "monsterId": 227,
+      "pokemon": "Skarmory",
+      "region": "Sinnoh",
+      "location": "Route 227",
+      "sourceId": 1797987767,
+      "despawnTimestamp": 1797987767,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T01:02:47.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
       "region": "Kanto",
       "location": "Route 7",
-      "secondsAgo": 2442,
+      "secondsAgo": 2712,
       "sourceId": 1797983734
     },
     {
@@ -15,32 +27,24 @@
       "pokemon": "Chikorita",
       "region": "Johto",
       "location": "Route 31",
-      "secondsAgo": 2548,
-      "sourceId": 1797983628
+      "secondsAgo": 2817,
+      "sourceId": 1797983629
     },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Hoenn",
       "location": "Scorched Slab",
-      "secondsAgo": 1518,
-      "sourceId": 1797984658
-    },
-    {
-      "monsterId": 352,
-      "pokemon": "Kecleon",
-      "region": "Sinnoh",
-      "location": "Route 229",
-      "secondsAgo": 6049,
-      "sourceId": 1797980127
+      "secondsAgo": 1787,
+      "sourceId": 1797984659
     },
     {
       "monsterId": 193,
       "pokemon": "Yanma",
       "region": "Unova",
       "location": "Pinwheel Forest",
-      "secondsAgo": 2230,
-      "sourceId": 1797983946
+      "secondsAgo": 2499,
+      "sourceId": 1797983947
     }
   ],
   "alpha": {
