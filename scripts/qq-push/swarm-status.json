@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-23T07:00:52.682Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-23T07:05:54.935Z",
+  "swarms": [
+    {
+      "monsterId": 430,
+      "pokemon": "Honchkrow",
+      "region": "Unova",
+      "location": "Celestial Tower",
+      "sourceId": 1798011002,
+      "despawnTimestamp": 1798011001,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T07:30:02.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 416,
       "pokemon": "Vespiquen",
       "region": "Kanto",
       "location": "Five Isle Meadow",
-      "secondsAgo": 4062,
-      "sourceId": 1798005190
+      "secondsAgo": 4365,
+      "sourceId": 1798005189
     },
     {
       "monsterId": 157,
       "pokemon": "Typhlosion",
       "region": "Johto",
       "location": "Route 45",
-      "secondsAgo": 3873,
+      "secondsAgo": 4175,
       "sourceId": 1798005379
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Munna",
       "region": "Hoenn",
       "location": "Route 102",
-      "secondsAgo": 1787,
+      "secondsAgo": 2089,
       "sourceId": 1798007465
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 16836,
+      "secondsAgo": 17138,
       "sourceId": 1797992416
-    },
-    {
-      "monsterId": 317,
-      "pokemon": "Swalot",
-      "region": "Unova",
-      "location": "Route 9",
-      "secondsAgo": 11105,
-      "sourceId": 1797998147
     }
   ],
   "alpha": {
