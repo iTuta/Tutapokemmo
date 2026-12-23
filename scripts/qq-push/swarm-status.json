@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-23T11:56:02.012Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-23T12:00:59.938Z",
+  "swarms": [
+    {
+      "monsterId": 153,
+      "pokemon": "Bayleef",
+      "region": "Johto",
+      "location": "National Park",
+      "sourceId": 1798028643,
+      "despawnTimestamp": 1798028642,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T12:24:03.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 312,
       "pokemon": "Minun",
       "region": "Kanto",
       "location": "Route 22",
-      "secondsAgo": 7035,
+      "secondsAgo": 7333,
       "sourceId": 1798019926
-    },
-    {
-      "monsterId": 300,
-      "pokemon": "Skitty",
-      "region": "Johto",
-      "location": "Route 35",
-      "secondsAgo": 8666,
-      "sourceId": 1798018295
     },
     {
       "monsterId": 517,
       "pokemon": "Munna",
       "region": "Hoenn",
       "location": "Route 102",
-      "secondsAgo": 19496,
+      "secondsAgo": 19794,
       "sourceId": 1798007465
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "Route 207",
-      "secondsAgo": 16566,
+      "secondsAgo": 16864,
       "sourceId": 1798010395
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Cacnea",
       "region": "Unova",
       "location": "Route 4",
-      "secondsAgo": 2986,
+      "secondsAgo": 3284,
       "sourceId": 1798023975
     }
   ],
