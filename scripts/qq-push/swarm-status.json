@@ -1,21 +1,36 @@
 {
-  "fetchedAt": "2026-12-23T19:50:47.109Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-23T20:01:07.531Z",
+  "swarms": [
     {
-      "monsterId": 242,
-      "pokemon": "Blissey",
+      "monsterId": 442,
+      "pokemon": "Spiritomb",
       "region": "Kanto",
-      "location": "Three Island",
-      "secondsAgo": 8984,
-      "sourceId": 1798046463
+      "location": "Lost Cave",
+      "sourceId": 1798057328,
+      "despawnTimestamp": 1798057328,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T20:22:08.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 387,
+      "pokemon": "Turtwig",
+      "region": "Sinnoh",
+      "location": "Route 203",
+      "sourceId": 1798057403,
+      "despawnTimestamp": 1798057403,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T20:23:23.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 153,
       "pokemon": "Bayleef",
       "region": "Johto",
       "location": "National Park",
-      "secondsAgo": 3970,
+      "secondsAgo": 4590,
       "sourceId": 1798051477
     },
     {
@@ -23,23 +38,15 @@
       "pokemon": "Blissey",
       "region": "Hoenn",
       "location": "Artisan Cave",
-      "secondsAgo": 5372,
+      "secondsAgo": 5992,
       "sourceId": 1798050075
-    },
-    {
-      "monsterId": 394,
-      "pokemon": "Prinplup",
-      "region": "Sinnoh",
-      "location": "Route 220",
-      "secondsAgo": 11369,
-      "sourceId": 1798044078
     },
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Unova",
       "location": "Route 1",
-      "secondsAgo": 18933,
+      "secondsAgo": 19553,
       "sourceId": 1798036514
     }
   ],
