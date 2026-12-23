@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-23T11:05:46.015Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-23T11:10:56.747Z",
+  "swarms": [
+    {
+      "monsterId": 331,
+      "pokemon": "Cacnea",
+      "region": "Unova",
+      "location": "Route 4",
+      "sourceId": 1798025475,
+      "despawnTimestamp": 1798025475,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T11:31:15.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 312,
       "pokemon": "Minun",
       "region": "Kanto",
       "location": "Route 22",
-      "secondsAgo": 4019,
+      "secondsAgo": 4330,
       "sourceId": 1798019926
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Skitty",
       "region": "Johto",
       "location": "Route 35",
-      "secondsAgo": 5650,
+      "secondsAgo": 5961,
       "sourceId": 1798018295
     },
     {
@@ -23,24 +35,16 @@
       "pokemon": "Munna",
       "region": "Hoenn",
       "location": "Route 102",
-      "secondsAgo": 16481,
-      "sourceId": 1798007464
+      "secondsAgo": 16791,
+      "sourceId": 1798007465
     },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "Route 207",
-      "secondsAgo": 13550,
+      "secondsAgo": 13861,
       "sourceId": 1798010395
-    },
-    {
-      "monsterId": 430,
-      "pokemon": "Honchkrow",
-      "region": "Unova",
-      "location": "Celestial Tower",
-      "secondsAgo": 2880,
-      "sourceId": 1798021065
     }
   ],
   "alpha": {
