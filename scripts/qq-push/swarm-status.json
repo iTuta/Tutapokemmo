@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-23T02:25:50.076Z",
+  "fetchedAt": "2026-12-23T02:30:48.910Z",
   "swarms": [
+    {
+      "monsterId": 153,
+      "pokemon": "Bayleef",
+      "region": "Johto",
+      "location": "National Park",
+      "sourceId": 1797993899,
+      "despawnTimestamp": 1797993898,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T02:44:59.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 455,
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
       "sourceId": 1797993916,
-      "despawnTimestamp": 1797993916,
+      "despawnTimestamp": 1797993915,
       "hasValuable": false,
       "timestampUtc": "2026-12-23T02:45:16.000Z",
       "publishedBy": ""
@@ -15,28 +26,20 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 152,
-      "pokemon": "Chikorita",
-      "region": "Johto",
-      "location": "Route 31",
-      "secondsAgo": 9121,
-      "sourceId": 1797983629
-    },
-    {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Hoenn",
       "location": "Scorched Slab",
-      "secondsAgo": 8091,
-      "sourceId": 1797984659
+      "secondsAgo": 8390,
+      "sourceId": 1797984658
     },
     {
       "monsterId": 291,
       "pokemon": "Ninjask",
       "region": "Unova",
       "location": "Route 11",
-      "secondsAgo": 1550,
-      "sourceId": 1797991200
+      "secondsAgo": 1849,
+      "sourceId": 1797991199
     }
   ],
   "alpha": {
