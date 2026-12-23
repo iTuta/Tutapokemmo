@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-23T16:41:06.861Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-23T16:50:44.750Z",
+  "swarms": [
+    {
+      "monsterId": 394,
+      "pokemon": "Prinplup",
+      "region": "Sinnoh",
+      "location": "Route 220",
+      "sourceId": 1798045577,
+      "despawnTimestamp": 1798045576,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T17:06:17.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 6,
       "pokemon": "Charizard",
       "region": "Kanto",
       "location": "Mt. Ember",
-      "secondsAgo": 14931,
+      "secondsAgo": 15509,
       "sourceId": 1798029135
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Sharpedo",
       "region": "Johto",
       "location": "Route 41",
-      "secondsAgo": 7476,
+      "secondsAgo": 8054,
       "sourceId": 1798036590
     },
     {
@@ -23,16 +35,8 @@
       "pokemon": "Wailord",
       "region": "Hoenn",
       "location": "Route 129",
-      "secondsAgo": 2549,
+      "secondsAgo": 3127,
       "sourceId": 1798041517
-    },
-    {
-      "monsterId": 113,
-      "pokemon": "Chansey",
-      "region": "Sinnoh",
-      "location": "Trophy Garden",
-      "secondsAgo": 13526,
-      "sourceId": 1798030540
     }
   ],
   "alpha": {
