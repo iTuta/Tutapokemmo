@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-23T18:15:24.363Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-23T18:21:23.786Z",
+  "swarms": [
+    {
+      "monsterId": 242,
+      "pokemon": "Blissey",
+      "region": "Hoenn",
+      "location": "Artisan Cave",
+      "sourceId": 1798051574,
+      "despawnTimestamp": 1798051574,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T18:46:14.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Kanto",
       "location": "Three Island",
-      "secondsAgo": 3261,
+      "secondsAgo": 3620,
       "sourceId": 1798046463
     },
     {
@@ -15,31 +27,23 @@
       "pokemon": "Aipom",
       "region": "Johto",
       "location": "Route 29",
-      "secondsAgo": 4706,
-      "sourceId": 1798045018
-    },
-    {
-      "monsterId": 321,
-      "pokemon": "Wailord",
-      "region": "Hoenn",
-      "location": "Route 129",
-      "secondsAgo": 8206,
-      "sourceId": 1798041518
+      "secondsAgo": 5066,
+      "sourceId": 1798045017
     },
     {
       "monsterId": 394,
       "pokemon": "Prinplup",
       "region": "Sinnoh",
       "location": "Route 220",
-      "secondsAgo": 5646,
-      "sourceId": 1798044078
+      "secondsAgo": 6006,
+      "sourceId": 1798044077
     },
     {
       "monsterId": 336,
       "pokemon": "Seviper",
       "region": "Unova",
       "location": "Route 1",
-      "secondsAgo": 13210,
+      "secondsAgo": 13569,
       "sourceId": 1798036514
     }
   ],
