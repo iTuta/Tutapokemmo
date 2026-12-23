@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T14:56:11.976Z",
+  "fetchedAt": "2026-12-23T15:00:59.888Z",
   "swarms": [
     {
       "monsterId": 319,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-23T15:01:29.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 336,
-      "pokemon": "Seviper",
-      "region": "Unova",
-      "location": "Route 1",
-      "sourceId": 1798038013,
-      "despawnTimestamp": 1798038013,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-23T15:00:13.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,7 +19,7 @@
       "pokemon": "Charizard",
       "region": "Kanto",
       "location": "Mt. Ember",
-      "secondsAgo": 8636,
+      "secondsAgo": 8924,
       "sourceId": 1798029135
     },
     {
@@ -38,7 +27,7 @@
       "pokemon": "Kecleon",
       "region": "Hoenn",
       "location": "Route 120",
-      "secondsAgo": 2361,
+      "secondsAgo": 2649,
       "sourceId": 1798035410
     },
     {
@@ -46,8 +35,16 @@
       "pokemon": "Chansey",
       "region": "Sinnoh",
       "location": "Trophy Garden",
-      "secondsAgo": 7231,
+      "secondsAgo": 7519,
       "sourceId": 1798030540
+    },
+    {
+      "monsterId": 336,
+      "pokemon": "Seviper",
+      "region": "Unova",
+      "location": "Route 1",
+      "secondsAgo": 1545,
+      "sourceId": 1798036514
     }
   ],
   "alpha": {
