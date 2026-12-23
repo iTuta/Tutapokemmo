@@ -1,35 +1,13 @@
 {
-  "fetchedAt": "2026-12-23T00:15:51.234Z",
+  "fetchedAt": "2026-12-23T00:20:55.823Z",
   "swarms": [
-    {
-      "monsterId": 198,
-      "pokemon": "Murkrow",
-      "region": "Kanto",
-      "location": "Route 7",
-      "sourceId": 1797985233,
-      "despawnTimestamp": 1797985233,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-23T00:20:33.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 152,
-      "pokemon": "Chikorita",
-      "region": "Johto",
-      "location": "Route 31",
-      "sourceId": 1797985128,
-      "despawnTimestamp": 1797985128,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-23T00:18:48.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Hoenn",
       "location": "Scorched Slab",
       "sourceId": 1797986158,
-      "despawnTimestamp": 1797986158,
+      "despawnTimestamp": 1797986157,
       "hasValuable": false,
       "timestampUtc": "2026-12-23T00:35:58.000Z",
       "publishedBy": ""
@@ -40,7 +18,7 @@
       "region": "Unova",
       "location": "Pinwheel Forest",
       "sourceId": 1797985446,
-      "despawnTimestamp": 1797985446,
+      "despawnTimestamp": 1797985445,
       "hasValuable": false,
       "timestampUtc": "2026-12-23T00:24:06.000Z",
       "publishedBy": ""
@@ -48,11 +26,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 198,
+      "pokemon": "Murkrow",
+      "region": "Kanto",
+      "location": "Route 7",
+      "secondsAgo": 1521,
+      "sourceId": 1797983734
+    },
+    {
+      "monsterId": 152,
+      "pokemon": "Chikorita",
+      "region": "Johto",
+      "location": "Route 31",
+      "secondsAgo": 1626,
+      "sourceId": 1797983629
+    },
+    {
       "monsterId": 352,
       "pokemon": "Kecleon",
       "region": "Sinnoh",
       "location": "Route 229",
-      "secondsAgo": 4824,
+      "secondsAgo": 5128,
       "sourceId": 1797980127
     }
   ],
