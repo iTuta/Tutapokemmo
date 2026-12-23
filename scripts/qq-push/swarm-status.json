@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-23T16:56:02.045Z",
+  "fetchedAt": "2026-12-23T17:01:03.448Z",
   "swarms": [
+    {
+      "monsterId": 190,
+      "pokemon": "Aipom",
+      "region": "Johto",
+      "location": "Route 29",
+      "sourceId": 1798046517,
+      "despawnTimestamp": 1798046517,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T17:21:57.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 394,
       "pokemon": "Prinplup",
       "region": "Sinnoh",
       "location": "Route 220",
       "sourceId": 1798045577,
-      "despawnTimestamp": 1798045576,
+      "despawnTimestamp": 1798045577,
       "hasValuable": false,
       "timestampUtc": "2026-12-23T17:06:17.000Z",
       "publishedBy": ""
@@ -19,23 +30,15 @@
       "pokemon": "Charizard",
       "region": "Kanto",
       "location": "Mt. Ember",
-      "secondsAgo": 15826,
+      "secondsAgo": 16128,
       "sourceId": 1798029135
-    },
-    {
-      "monsterId": 319,
-      "pokemon": "Sharpedo",
-      "region": "Johto",
-      "location": "Route 41",
-      "secondsAgo": 8371,
-      "sourceId": 1798036590
     },
     {
       "monsterId": 321,
       "pokemon": "Wailord",
       "region": "Hoenn",
       "location": "Route 129",
-      "secondsAgo": 3444,
+      "secondsAgo": 3746,
       "sourceId": 1798041517
     },
     {
@@ -43,8 +46,8 @@
       "pokemon": "Seviper",
       "region": "Unova",
       "location": "Route 1",
-      "secondsAgo": 8448,
-      "sourceId": 1798036513
+      "secondsAgo": 8749,
+      "sourceId": 1798036514
     }
   ],
   "alpha": {
