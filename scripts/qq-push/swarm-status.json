@@ -1,38 +1,50 @@
 {
-  "fetchedAt": "2026-12-23T21:25:52.109Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-23T21:31:00.197Z",
+  "swarms": [
+    {
+      "monsterId": 359,
+      "pokemon": "Absol",
+      "region": "Johto",
+      "location": "Route 28",
+      "sourceId": 1798062952,
+      "despawnTimestamp": 1798062952,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T21:55:52.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Kanto",
       "location": "Lost Cave",
-      "secondsAgo": 5323,
+      "secondsAgo": 5631,
       "sourceId": 1798055829
-    },
-    {
-      "monsterId": 153,
-      "pokemon": "Bayleef",
-      "region": "Johto",
-      "location": "National Park",
-      "secondsAgo": 9675,
-      "sourceId": 1798051477
     },
     {
       "monsterId": 242,
       "pokemon": "Blissey",
       "region": "Hoenn",
       "location": "Artisan Cave",
-      "secondsAgo": 11076,
-      "sourceId": 1798050076
+      "secondsAgo": 11385,
+      "sourceId": 1798050075
+    },
+    {
+      "monsterId": 387,
+      "pokemon": "Turtwig",
+      "region": "Sinnoh",
+      "location": "Route 203",
+      "secondsAgo": 5556,
+      "sourceId": 1798055904
     },
     {
       "monsterId": 451,
       "pokemon": "Skorupi",
       "region": "Unova",
       "location": "Desert Resort",
-      "secondsAgo": 4604,
-      "sourceId": 1798056548
+      "secondsAgo": 4913,
+      "sourceId": 1798056547
     }
   ],
   "alpha": {
@@ -45,6 +57,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-23T16:41:43.000Z",
     "timestampRaw": "2026-12-23T16:41:43.000Z",
-    "publishedBy": ""
+    "publishedBy": "athxris"
   }
 }
