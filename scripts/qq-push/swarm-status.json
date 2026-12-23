@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-23T03:50:45.960Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-23T03:55:54.751Z",
+  "swarms": [
+    {
+      "monsterId": 317,
+      "pokemon": "Swalot",
+      "region": "Unova",
+      "location": "Route 9",
+      "sourceId": 1797999647,
+      "despawnTimestamp": 1797999646,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T04:20:47.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 198,
       "pokemon": "Murkrow",
       "region": "Kanto",
       "location": "Route 7",
-      "secondsAgo": 14111,
+      "secondsAgo": 14420,
       "sourceId": 1797983734
     },
     {
@@ -15,15 +27,15 @@
       "pokemon": "Bayleef",
       "region": "Johto",
       "location": "National Park",
-      "secondsAgo": 5086,
-      "sourceId": 1797992759
+      "secondsAgo": 5394,
+      "sourceId": 1797992760
     },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Hoenn",
       "location": "Scorched Slab",
-      "secondsAgo": 13187,
+      "secondsAgo": 13496,
       "sourceId": 1797984658
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Carnivine",
       "region": "Sinnoh",
       "location": "Route 225",
-      "secondsAgo": 5429,
+      "secondsAgo": 5738,
       "sourceId": 1797992416
-    },
-    {
-      "monsterId": 291,
-      "pokemon": "Ninjask",
-      "region": "Unova",
-      "location": "Route 11",
-      "secondsAgo": 6646,
-      "sourceId": 1797991199
     }
   ],
   "alpha": {
