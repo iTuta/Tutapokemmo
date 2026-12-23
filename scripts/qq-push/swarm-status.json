@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T00:05:53.042Z",
+  "fetchedAt": "2026-12-23T00:11:05.732Z",
   "swarms": [
     {
       "monsterId": 198,
@@ -7,7 +7,7 @@
       "region": "Kanto",
       "location": "Route 7",
       "sourceId": 1797985233,
-      "despawnTimestamp": 1797985234,
+      "despawnTimestamp": 1797985233,
       "hasValuable": false,
       "timestampUtc": "2026-12-23T00:20:33.000Z",
       "publishedBy": ""
@@ -24,12 +24,23 @@
       "publishedBy": ""
     },
     {
+      "monsterId": 637,
+      "pokemon": "Volcarona",
+      "region": "Hoenn",
+      "location": "Scorched Slab",
+      "sourceId": 1797986158,
+      "despawnTimestamp": 1797986157,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T00:35:58.000Z",
+      "publishedBy": ""
+    },
+    {
       "monsterId": 193,
       "pokemon": "Yanma",
       "region": "Unova",
       "location": "Pinwheel Forest",
       "sourceId": 1797985446,
-      "despawnTimestamp": 1797985446,
+      "despawnTimestamp": 1797985445,
       "hasValuable": false,
       "timestampUtc": "2026-12-23T00:24:06.000Z",
       "publishedBy": ""
@@ -37,19 +48,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 253,
-      "pokemon": "Grovyle",
-      "region": "Hoenn",
-      "location": "Route 118",
-      "secondsAgo": 23395,
-      "sourceId": 1797960958
-    },
-    {
       "monsterId": 352,
       "pokemon": "Kecleon",
       "region": "Sinnoh",
       "location": "Route 229",
-      "secondsAgo": 4226,
+      "secondsAgo": 4538,
       "sourceId": 1797980127
     }
   ],
