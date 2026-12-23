@@ -1,37 +1,49 @@
 {
-  "fetchedAt": "2026-12-23T09:30:58.329Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-23T09:35:48.197Z",
+  "swarms": [
+    {
+      "monsterId": 300,
+      "pokemon": "Skitty",
+      "region": "Johto",
+      "location": "Route 35",
+      "sourceId": 1798019795,
+      "despawnTimestamp": 1798019795,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-23T09:56:35.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 121,
       "pokemon": "Starmie",
       "region": "Kanto",
       "location": "Seven Island",
-      "secondsAgo": 4542,
+      "secondsAgo": 4832,
       "sourceId": 1798013716
-    },
-    {
-      "monsterId": 157,
-      "pokemon": "Typhlosion",
-      "region": "Johto",
-      "location": "Route 45",
-      "secondsAgo": 12878,
-      "sourceId": 1798005380
     },
     {
       "monsterId": 517,
       "pokemon": "Munna",
       "region": "Hoenn",
       "location": "Route 102",
-      "secondsAgo": 10793,
+      "secondsAgo": 11083,
       "sourceId": 1798007465
+    },
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Sinnoh",
+      "location": "Route 207",
+      "secondsAgo": 8152,
+      "sourceId": 1798010396
     },
     {
       "monsterId": 430,
       "pokemon": "Honchkrow",
       "region": "Unova",
       "location": "Celestial Tower",
-      "secondsAgo": 8756,
+      "secondsAgo": 9046,
       "sourceId": 1798009502
     }
   ],
@@ -45,6 +57,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-23T04:48:27.000Z",
     "timestampRaw": "2026-12-23T04:48:27.000Z",
-    "publishedBy": ""
+    "publishedBy": "katokk_"
   }
 }
