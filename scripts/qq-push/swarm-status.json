@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T18:36:02.262Z",
+  "fetchedAt": "2026-12-24T18:40:45.213Z",
   "swarms": [
     {
       "monsterId": 373,
@@ -11,26 +11,23 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-24T18:59:47.000Z",
       "publishedBy": ""
-    },
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 438,
       "pokemon": "Bonsly",
       "region": "Johto",
       "location": "Ilex Forest",
-      "sourceId": 1798137587,
-      "despawnTimestamp": 1798137587,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-24T18:39:47.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
+      "secondsAgo": 1557,
+      "sourceId": 1798136088
+    },
     {
       "monsterId": 439,
       "pokemon": "Mime Jr.",
       "region": "Hoenn",
       "location": "Rusturf Tunnel",
-      "secondsAgo": 3727,
+      "secondsAgo": 4010,
       "sourceId": 1798133635
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Chimchar",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 6068,
+      "secondsAgo": 6351,
       "sourceId": 1798131294
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Lucario",
       "region": "Unova",
       "location": "Guidance Chamber",
-      "secondsAgo": 3824,
+      "secondsAgo": 4107,
       "sourceId": 1798133538
     }
   ],
