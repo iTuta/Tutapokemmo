@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T20:15:53.858Z",
+  "fetchedAt": "2026-12-24T20:21:01.025Z",
   "swarms": [
     {
       "monsterId": 453,
@@ -7,30 +7,27 @@
       "region": "Kanto",
       "location": "Route 6",
       "sourceId": 1798144705,
-      "despawnTimestamp": 1798144705,
+      "despawnTimestamp": 1798144704,
       "hasValuable": false,
       "timestampUtc": "2026-12-24T20:38:25.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 320,
-      "pokemon": "Wailmer",
-      "region": "Johto",
-      "location": "Route 40",
-      "sourceId": 1798143637,
-      "despawnTimestamp": 1798143636,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-24T20:20:37.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
+      "monsterId": 320,
+      "pokemon": "Wailmer",
+      "region": "Johto",
+      "location": "Route 40",
+      "secondsAgo": 1523,
+      "sourceId": 1798142137
+    },
+    {
       "monsterId": 260,
       "pokemon": "Swampert",
       "region": "Hoenn",
       "location": "Route 109",
-      "secondsAgo": 2408,
+      "secondsAgo": 2715,
       "sourceId": 1798140945
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Aipom",
       "region": "Unova",
       "location": "Cold Storage",
-      "secondsAgo": 4998,
+      "secondsAgo": 5305,
       "sourceId": 1798138355
     }
   ],
