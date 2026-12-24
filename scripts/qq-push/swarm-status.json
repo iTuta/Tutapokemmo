@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-24T08:35:54.291Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-24T08:40:57.565Z",
+  "swarms": [
     {
-      "monsterId": 311,
-      "pokemon": "Plusle",
+      "monsterId": 149,
+      "pokemon": "Dragonite",
       "region": "Kanto",
-      "location": "Route 2",
-      "secondsAgo": 4551,
-      "sourceId": 1798096803
-    },
+      "location": "Water Labyrinth",
+      "sourceId": 1798103110,
+      "despawnTimestamp": 1798103110,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T09:05:10.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Johto",
       "location": "Cliff Cave",
-      "secondsAgo": 7273,
+      "secondsAgo": 7576,
       "sourceId": 1798094081
     },
     {
@@ -23,7 +27,7 @@
       "pokemon": "Skarmory",
       "region": "Hoenn",
       "location": "Route 113",
-      "secondsAgo": 1801,
+      "secondsAgo": 2104,
       "sourceId": 1798099553
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Volcarona",
       "region": "Unova",
       "location": "Relic Castle",
-      "secondsAgo": 9046,
+      "secondsAgo": 9349,
       "sourceId": 1798092308
     }
   ],
