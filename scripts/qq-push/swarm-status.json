@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-24T19:25:50.467Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-24T19:30:58.458Z",
+  "swarms": [
+    {
+      "monsterId": 359,
+      "pokemon": "Absol",
+      "region": "Sinnoh",
+      "location": "Mt. Coronet",
+      "sourceId": 1798141943,
+      "despawnTimestamp": 1798141943,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T19:52:23.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 373,
       "pokemon": "Salamence",
       "region": "Kanto",
       "location": "Victory Road",
-      "secondsAgo": 3062,
+      "secondsAgo": 3370,
       "sourceId": 1798137288
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Bonsly",
       "region": "Johto",
       "location": "Ilex Forest",
-      "secondsAgo": 4262,
+      "secondsAgo": 4570,
       "sourceId": 1798136088
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Mime Jr.",
       "region": "Hoenn",
       "location": "Rusturf Tunnel",
-      "secondsAgo": 6715,
+      "secondsAgo": 7023,
       "sourceId": 1798133635
-    },
-    {
-      "monsterId": 390,
-      "pokemon": "Chimchar",
-      "region": "Sinnoh",
-      "location": "Route 211",
-      "secondsAgo": 9056,
-      "sourceId": 1798131294
     },
     {
       "monsterId": 190,
       "pokemon": "Aipom",
       "region": "Unova",
       "location": "Cold Storage",
-      "secondsAgo": 1995,
+      "secondsAgo": 2303,
       "sourceId": 1798138355
     }
   ],
