@@ -1,37 +1,41 @@
 {
-  "fetchedAt": "2026-12-24T10:40:52.656Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-24T10:45:49.198Z",
+  "swarms": [
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Johto",
+      "location": "Union Cave",
+      "sourceId": 1798110416,
+      "despawnTimestamp": 1798110416,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T11:06:56.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 149,
       "pokemon": "Dragonite",
       "region": "Kanto",
       "location": "Water Labyrinth",
-      "secondsAgo": 7241,
+      "secondsAgo": 7538,
       "sourceId": 1798101611
-    },
-    {
-      "monsterId": 213,
-      "pokemon": "Shuckle",
-      "region": "Johto",
-      "location": "Cliff Cave",
-      "secondsAgo": 14771,
-      "sourceId": 1798094081
     },
     {
       "monsterId": 227,
       "pokemon": "Skarmory",
       "region": "Hoenn",
       "location": "Route 113",
-      "secondsAgo": 9299,
-      "sourceId": 1798099553
+      "secondsAgo": 9595,
+      "sourceId": 1798099554
     },
     {
       "monsterId": 421,
       "pokemon": "Cherrim",
       "region": "Sinnoh",
       "location": "Lake Verity",
-      "secondsAgo": 10522,
+      "secondsAgo": 10819,
       "sourceId": 1798098330
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Volcarona",
       "region": "Unova",
       "location": "Relic Castle",
-      "secondsAgo": 16544,
-      "sourceId": 1798092308
+      "secondsAgo": 16840,
+      "sourceId": 1798092309
     }
   ],
   "alpha": {
