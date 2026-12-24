@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-24T01:31:05.955Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-24T01:35:51.612Z",
+  "swarms": [
+    {
+      "monsterId": 83,
+      "pokemon": "Farfetch&#x27;d",
+      "region": "Unova",
+      "location": "Route 1",
+      "sourceId": 1798077539,
+      "despawnTimestamp": 1798077539,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T01:58:59.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 348,
       "pokemon": "Armaldo",
       "region": "Kanto",
       "location": "Viapois Chamber",
-      "secondsAgo": 5367,
+      "secondsAgo": 5653,
       "sourceId": 1798070498
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Shroomish",
       "region": "Johto",
       "location": "Route 34",
-      "secondsAgo": 6500,
+      "secondsAgo": 6786,
       "sourceId": 1798069365
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Mismagius",
       "region": "Hoenn",
       "location": "Route 122",
-      "secondsAgo": 7057,
+      "secondsAgo": 7343,
       "sourceId": 1798068808
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Turtwig",
       "region": "Sinnoh",
       "location": "Route 203",
-      "secondsAgo": 19961,
+      "secondsAgo": 20247,
       "sourceId": 1798055904
-    },
-    {
-      "monsterId": 291,
-      "pokemon": "Ninjask",
-      "region": "Unova",
-      "location": "Route 11",
-      "secondsAgo": 11298,
-      "sourceId": 1798064567
     }
   ],
   "alpha": {
