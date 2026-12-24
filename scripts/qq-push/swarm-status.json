@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T03:05:52.705Z",
+  "fetchedAt": "2026-12-24T03:10:50.967Z",
   "swarms": [
     {
       "monsterId": 438,
@@ -11,28 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-24T03:13:00.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 113,
-      "pokemon": "Chansey",
-      "region": "Sinnoh",
-      "location": "Trophy Garden",
-      "sourceId": 1798081686,
-      "despawnTimestamp": 1798081685,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-24T03:08:06.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 162,
-      "pokemon": "Furret",
-      "region": "Unova",
-      "location": "Abundant Shrine",
-      "sourceId": 1798081677,
-      "despawnTimestamp": 1798081676,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-24T03:07:57.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -41,8 +19,24 @@
       "pokemon": "Armaldo",
       "region": "Kanto",
       "location": "Viapois Chamber",
-      "secondsAgo": 11054,
+      "secondsAgo": 11352,
       "sourceId": 1798070498
+    },
+    {
+      "monsterId": 113,
+      "pokemon": "Chansey",
+      "region": "Sinnoh",
+      "location": "Trophy Garden",
+      "secondsAgo": 1664,
+      "sourceId": 1798080186
+    },
+    {
+      "monsterId": 162,
+      "pokemon": "Furret",
+      "region": "Unova",
+      "location": "Abundant Shrine",
+      "secondsAgo": 1673,
+      "sourceId": 1798080177
     }
   ],
   "alpha": {
