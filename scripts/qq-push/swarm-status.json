@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T11:01:41.017Z",
+  "fetchedAt": "2026-12-24T11:05:48.335Z",
   "swarms": [
     {
       "monsterId": 131,
@@ -11,6 +11,17 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-24T11:06:56.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 394,
+      "pokemon": "Prinplup",
+      "region": "Sinnoh",
+      "location": "Route 220",
+      "sourceId": 1798111816,
+      "despawnTimestamp": 1798111816,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T11:30:16.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -19,7 +30,7 @@
       "pokemon": "Dragonite",
       "region": "Kanto",
       "location": "Water Labyrinth",
-      "secondsAgo": 8489,
+      "secondsAgo": 8737,
       "sourceId": 1798101611
     },
     {
@@ -27,23 +38,15 @@
       "pokemon": "Skarmory",
       "region": "Hoenn",
       "location": "Route 113",
-      "secondsAgo": 10547,
+      "secondsAgo": 10795,
       "sourceId": 1798099553
-    },
-    {
-      "monsterId": 421,
-      "pokemon": "Cherrim",
-      "region": "Sinnoh",
-      "location": "Lake Verity",
-      "secondsAgo": 11770,
-      "sourceId": 1798098330
     },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Unova",
       "location": "Relic Castle",
-      "secondsAgo": 17792,
+      "secondsAgo": 18040,
       "sourceId": 1798092308
     }
   ],
