@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-24T16:31:00.978Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-24T16:35:47.815Z",
+  "swarms": [
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Johto",
+      "location": "Union Cave",
+      "sourceId": 1798131514,
+      "despawnTimestamp": 1798131513,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T16:58:34.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 281,
       "pokemon": "Kirlia",
       "region": "Kanto",
       "location": "Route 8",
-      "secondsAgo": 17834,
-      "sourceId": 1798112026
-    },
-    {
-      "monsterId": 438,
-      "pokemon": "Bonsly",
-      "region": "Johto",
-      "location": "Ilex Forest",
-      "secondsAgo": 5517,
-      "sourceId": 1798124343
+      "secondsAgo": 18120,
+      "sourceId": 1798112027
     },
     {
       "monsterId": 316,
       "pokemon": "Gulpin",
       "region": "Hoenn",
       "location": "Route 110",
-      "secondsAgo": 9820,
+      "secondsAgo": 10107,
       "sourceId": 1798120040
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Spiritomb",
       "region": "Sinnoh",
       "location": "Turnback Cave",
-      "secondsAgo": 3156,
+      "secondsAgo": 3443,
       "sourceId": 1798126704
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Munna",
       "region": "Unova",
       "location": "Dreamyard",
-      "secondsAgo": 4754,
+      "secondsAgo": 5041,
       "sourceId": 1798125106
     }
   ],
