@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-24T15:20:46.357Z",
+  "fetchedAt": "2026-12-24T15:25:50.238Z",
   "swarms": [
-    {
-      "monsterId": 438,
-      "pokemon": "Bonsly",
-      "region": "Johto",
-      "location": "Ilex Forest",
-      "sourceId": 1798125843,
-      "despawnTimestamp": 1798125843,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-24T15:24:03.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 517,
       "pokemon": "Munna",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 438,
+      "pokemon": "Bonsly",
+      "region": "Johto",
+      "location": "Ilex Forest",
+      "secondsAgo": 1606,
+      "sourceId": 1798124344
+    },
+    {
       "monsterId": 316,
       "pokemon": "Gulpin",
       "region": "Hoenn",
       "location": "Route 110",
-      "secondsAgo": 5605,
+      "secondsAgo": 5909,
       "sourceId": 1798120041
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Turtwig",
       "region": "Sinnoh",
       "location": "Route 203",
-      "secondsAgo": 7818,
+      "secondsAgo": 8122,
       "sourceId": 1798117828
     }
   ],
