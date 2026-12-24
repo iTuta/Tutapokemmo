@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-24T19:50:56.271Z",
+  "fetchedAt": "2026-12-24T19:55:51.787Z",
   "swarms": [
+    {
+      "monsterId": 320,
+      "pokemon": "Wailmer",
+      "region": "Johto",
+      "location": "Route 40",
+      "sourceId": 1798143637,
+      "despawnTimestamp": 1798143636,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T20:20:37.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 260,
       "pokemon": "Swampert",
       "region": "Hoenn",
       "location": "Route 109",
       "sourceId": 1798142445,
-      "despawnTimestamp": 1798142445,
+      "despawnTimestamp": 1798142444,
       "hasValuable": false,
       "timestampUtc": "2026-12-24T20:00:45.000Z",
       "publishedBy": ""
@@ -19,23 +30,15 @@
       "pokemon": "Salamence",
       "region": "Kanto",
       "location": "Victory Road",
-      "secondsAgo": 4568,
-      "sourceId": 1798137288
-    },
-    {
-      "monsterId": 438,
-      "pokemon": "Bonsly",
-      "region": "Johto",
-      "location": "Ilex Forest",
-      "secondsAgo": 5768,
-      "sourceId": 1798136088
+      "secondsAgo": 4864,
+      "sourceId": 1798137287
     },
     {
       "monsterId": 190,
       "pokemon": "Aipom",
       "region": "Unova",
       "location": "Cold Storage",
-      "secondsAgo": 3501,
+      "secondsAgo": 3796,
       "sourceId": 1798138355
     }
   ],
