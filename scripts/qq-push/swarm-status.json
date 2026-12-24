@@ -1,46 +1,53 @@
 {
-  "fetchedAt": "2026-12-24T17:30:53.892Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-24T17:35:57.102Z",
+  "swarms": [
+    {
+      "monsterId": 439,
+      "pokemon": "Mime Jr.",
+      "region": "Hoenn",
+      "location": "Rusturf Tunnel",
+      "sourceId": 1798135135,
+      "despawnTimestamp": 1798135135,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T17:58:55.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 448,
+      "pokemon": "Lucario",
+      "region": "Unova",
+      "location": "Guidance Chamber",
+      "sourceId": 1798135037,
+      "despawnTimestamp": 1798135037,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T17:57:17.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 137,
       "pokemon": "Porygon",
       "region": "Kanto",
       "location": "Pokemon Mansion",
-      "secondsAgo": 2018,
-      "sourceId": 1798131435
+      "secondsAgo": 2321,
+      "sourceId": 1798131436
     },
     {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Johto",
       "location": "Union Cave",
-      "secondsAgo": 3439,
-      "sourceId": 1798130014
-    },
-    {
-      "monsterId": 316,
-      "pokemon": "Gulpin",
-      "region": "Hoenn",
-      "location": "Route 110",
-      "secondsAgo": 13413,
-      "sourceId": 1798120040
+      "secondsAgo": 3742,
+      "sourceId": 1798130015
     },
     {
       "monsterId": 390,
       "pokemon": "Chimchar",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 2160,
-      "sourceId": 1798131293
-    },
-    {
-      "monsterId": 517,
-      "pokemon": "Munna",
-      "region": "Unova",
-      "location": "Dreamyard",
-      "secondsAgo": 8347,
-      "sourceId": 1798125106
+      "secondsAgo": 2463,
+      "sourceId": 1798131294
     }
   ],
   "alpha": {
