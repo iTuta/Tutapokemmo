@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T19:55:51.787Z",
+  "fetchedAt": "2026-12-24T20:01:05.740Z",
   "swarms": [
     {
       "monsterId": 320,
@@ -11,17 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-24T20:20:37.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 260,
-      "pokemon": "Swampert",
-      "region": "Hoenn",
-      "location": "Route 109",
-      "sourceId": 1798142445,
-      "despawnTimestamp": 1798142444,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-24T20:00:45.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,15 +19,23 @@
       "pokemon": "Salamence",
       "region": "Kanto",
       "location": "Victory Road",
-      "secondsAgo": 4864,
+      "secondsAgo": 5178,
       "sourceId": 1798137287
+    },
+    {
+      "monsterId": 260,
+      "pokemon": "Swampert",
+      "region": "Hoenn",
+      "location": "Route 109",
+      "secondsAgo": 1520,
+      "sourceId": 1798140945
     },
     {
       "monsterId": 190,
       "pokemon": "Aipom",
       "region": "Unova",
       "location": "Cold Storage",
-      "secondsAgo": 3796,
+      "secondsAgo": 4110,
       "sourceId": 1798138355
     }
   ],
