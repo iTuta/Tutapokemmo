@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-24T07:16:02.212Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-24T07:21:00.026Z",
+  "swarms": [
     {
-      "monsterId": 442,
-      "pokemon": "Spiritomb",
+      "monsterId": 311,
+      "pokemon": "Plusle",
       "region": "Kanto",
-      "location": "Lost Cave",
-      "secondsAgo": 14280,
-      "sourceId": 1798082282
-    },
+      "location": "Route 2",
+      "sourceId": 1798098303,
+      "despawnTimestamp": 1798098302,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T07:45:03.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 213,
       "pokemon": "Shuckle",
       "region": "Johto",
       "location": "Cliff Cave",
-      "secondsAgo": 2481,
+      "secondsAgo": 2778,
       "sourceId": 1798094081
     },
     {
@@ -23,24 +27,24 @@
       "pokemon": "Sceptile",
       "region": "Hoenn",
       "location": "Route 119",
-      "secondsAgo": 1744,
-      "sourceId": 1798094818
+      "secondsAgo": 2042,
+      "sourceId": 1798094817
     },
     {
       "monsterId": 239,
       "pokemon": "Elekid",
       "region": "Sinnoh",
       "location": "Valley Windworks",
-      "secondsAgo": 10150,
-      "sourceId": 1798086412
+      "secondsAgo": 10448,
+      "sourceId": 1798086411
     },
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Unova",
       "location": "Relic Castle",
-      "secondsAgo": 4253,
-      "sourceId": 1798092309
+      "secondsAgo": 4551,
+      "sourceId": 1798092308
     }
   ],
   "alpha": {
