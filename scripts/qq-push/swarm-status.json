@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-24T22:20:47.584Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-24T22:25:39.983Z",
+  "swarms": [
     {
-      "monsterId": 453,
-      "pokemon": "Croagunk",
+      "monsterId": 9,
+      "pokemon": "Blastoise",
       "region": "Kanto",
-      "location": "Route 6",
-      "secondsAgo": 7641,
-      "sourceId": 1798143206
-    },
+      "location": "Cape Brink",
+      "sourceId": 1798152625,
+      "despawnTimestamp": 1798152624,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T22:50:25.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 637,
       "pokemon": "Volcarona",
       "region": "Johto",
       "location": "Bell Tower",
-      "secondsAgo": 4725,
-      "sourceId": 1798146122
+      "secondsAgo": 5018,
+      "sourceId": 1798146121
     },
     {
       "monsterId": 260,
       "pokemon": "Swampert",
       "region": "Hoenn",
       "location": "Route 109",
-      "secondsAgo": 9902,
+      "secondsAgo": 10194,
       "sourceId": 1798140945
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Absol",
       "region": "Sinnoh",
       "location": "Mt. Coronet",
-      "secondsAgo": 10404,
+      "secondsAgo": 10696,
       "sourceId": 1798140443
     },
     {
@@ -39,8 +43,8 @@
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
-      "secondsAgo": 5922,
-      "sourceId": 1798144925
+      "secondsAgo": 6215,
+      "sourceId": 1798144924
     }
   ],
   "alpha": {
