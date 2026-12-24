@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-24T04:25:43.502Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-24T04:31:02.187Z",
+  "swarms": [
+    {
+      "monsterId": 239,
+      "pokemon": "Elekid",
+      "region": "Sinnoh",
+      "location": "Valley Windworks",
+      "sourceId": 1798087911,
+      "despawnTimestamp": 1798087911,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T04:51:51.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Kanto",
       "location": "Lost Cave",
-      "secondsAgo": 4062,
-      "sourceId": 1798082281
+      "secondsAgo": 4380,
+      "sourceId": 1798082282
     },
     {
       "monsterId": 438,
       "pokemon": "Bonsly",
       "region": "Johto",
       "location": "Ilex Forest",
-      "secondsAgo": 5862,
+      "secondsAgo": 6181,
       "sourceId": 1798080481
     },
     {
@@ -23,24 +35,16 @@
       "pokemon": "Mismagius",
       "region": "Hoenn",
       "location": "Route 122",
-      "secondsAgo": 17535,
+      "secondsAgo": 17854,
       "sourceId": 1798068808
-    },
-    {
-      "monsterId": 113,
-      "pokemon": "Chansey",
-      "region": "Sinnoh",
-      "location": "Trophy Garden",
-      "secondsAgo": 6157,
-      "sourceId": 1798080186
     },
     {
       "monsterId": 162,
       "pokemon": "Furret",
       "region": "Unova",
       "location": "Abundant Shrine",
-      "secondsAgo": 6166,
-      "sourceId": 1798080177
+      "secondsAgo": 6484,
+      "sourceId": 1798080178
     }
   ],
   "alpha": {
