@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-24T06:01:06.466Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-24T06:06:36.810Z",
+  "swarms": [
+    {
+      "monsterId": 637,
+      "pokemon": "Volcarona",
+      "region": "Unova",
+      "location": "Relic Castle",
+      "sourceId": 1798093808,
+      "despawnTimestamp": 1798093807,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T06:30:08.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 442,
       "pokemon": "Spiritomb",
       "region": "Kanto",
       "location": "Lost Cave",
-      "secondsAgo": 9785,
+      "secondsAgo": 10115,
       "sourceId": 1798082281
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Quilava",
       "region": "Johto",
       "location": "Route 42",
-      "secondsAgo": 3268,
+      "secondsAgo": 3598,
       "sourceId": 1798088798
     },
     {
@@ -23,7 +35,7 @@
       "pokemon": "Mime Jr.",
       "region": "Hoenn",
       "location": "Rusturf Tunnel",
-      "secondsAgo": 4152,
+      "secondsAgo": 4482,
       "sourceId": 1798087914
     },
     {
@@ -31,16 +43,8 @@
       "pokemon": "Elekid",
       "region": "Sinnoh",
       "location": "Valley Windworks",
-      "secondsAgo": 5654,
-      "sourceId": 1798086412
-    },
-    {
-      "monsterId": 162,
-      "pokemon": "Furret",
-      "region": "Unova",
-      "location": "Abundant Shrine",
-      "secondsAgo": 11889,
-      "sourceId": 1798080177
+      "secondsAgo": 5985,
+      "sourceId": 1798086411
     }
   ],
   "alpha": {
