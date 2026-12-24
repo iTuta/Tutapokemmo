@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T06:46:18.703Z",
+  "fetchedAt": "2026-12-24T06:50:50.528Z",
   "swarms": [
     {
       "monsterId": 213,
@@ -11,6 +11,17 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-24T06:59:40.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 254,
+      "pokemon": "Sceptile",
+      "region": "Hoenn",
+      "location": "Route 119",
+      "sourceId": 1798096317,
+      "despawnTimestamp": 1798096317,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-24T07:11:57.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -19,23 +30,15 @@
       "pokemon": "Spiritomb",
       "region": "Kanto",
       "location": "Lost Cave",
-      "secondsAgo": 12497,
+      "secondsAgo": 12769,
       "sourceId": 1798082281
-    },
-    {
-      "monsterId": 439,
-      "pokemon": "Mime Jr.",
-      "region": "Hoenn",
-      "location": "Rusturf Tunnel",
-      "secondsAgo": 6864,
-      "sourceId": 1798087914
     },
     {
       "monsterId": 239,
       "pokemon": "Elekid",
       "region": "Sinnoh",
       "location": "Valley Windworks",
-      "secondsAgo": 8367,
+      "secondsAgo": 8639,
       "sourceId": 1798086411
     },
     {
@@ -43,7 +46,7 @@
       "pokemon": "Volcarona",
       "region": "Unova",
       "location": "Relic Castle",
-      "secondsAgo": 2470,
+      "secondsAgo": 2742,
       "sourceId": 1798092308
     }
   ],
