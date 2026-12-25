@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-25T23:15:45.034Z",
+  "fetchedAt": "2026-12-25T23:21:20.775Z",
   "swarms": [
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Johto",
+      "location": "",
+      "sourceId": 1798241530,
+      "despawnTimestamp": 1798241529,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-25T23:32:10.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798240887,
-      "despawnTimestamp": 1798240887,
+      "despawnTimestamp": 1798240886,
       "hasValuable": false,
       "timestampUtc": "2026-12-25T23:21:27.000Z",
       "publishedBy": ""
@@ -15,28 +26,20 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 1129,
-      "sourceId": 1798239416
-    },
-    {
       "monsterId": 471,
       "pokemon": "Glaceon",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1307,
-      "sourceId": 1798239238
+      "secondsAgo": 1643,
+      "sourceId": 1798239237
     },
     {
       "monsterId": 585,
       "pokemon": "Deerling",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 952,
-      "sourceId": 1798239593
+      "secondsAgo": 1288,
+      "sourceId": 1798239592
     }
   ],
   "alpha": {
