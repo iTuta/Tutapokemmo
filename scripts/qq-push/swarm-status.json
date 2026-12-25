@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-25T11:10:53.227Z",
+  "fetchedAt": "2026-12-25T11:16:20.641Z",
   "swarms": [
-    {
-      "monsterId": 363,
-      "pokemon": "Spheal",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798197360,
-      "despawnTimestamp": 1798197360,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-25T11:16:00.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798197822,
-      "despawnTimestamp": 1798197822,
+      "despawnTimestamp": 1798197821,
       "hasValuable": false,
       "timestampUtc": "2026-12-25T11:23:42.000Z",
       "publishedBy": ""
@@ -48,11 +37,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 363,
+      "pokemon": "Spheal",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 919,
+      "sourceId": 1798196461
+    },
+    {
       "monsterId": 471,
       "pokemon": "Glaceon",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1835,
+      "secondsAgo": 2162,
       "sourceId": 1798195218
     }
   ],
