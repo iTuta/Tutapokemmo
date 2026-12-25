@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-25T03:50:47.653Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-25T03:55:49.071Z",
+  "swarms": [
+    {
+      "monsterId": 148,
+      "pokemon": "Dragonair",
+      "region": "Unova",
+      "location": "Dragonspiral Tower",
+      "sourceId": 1798172276,
+      "despawnTimestamp": 1798172276,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-25T04:17:56.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 369,
       "pokemon": "Relicanth",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 5681,
+      "secondsAgo": 5983,
       "sourceId": 1798164966
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Volcarona",
       "region": "Johto",
       "location": "Bell Tower",
-      "secondsAgo": 24525,
+      "secondsAgo": 24827,
       "sourceId": 1798146122
     },
     {
@@ -23,24 +35,16 @@
       "pokemon": "Swampert",
       "region": "Hoenn",
       "location": "Route 109",
-      "secondsAgo": 29702,
-      "sourceId": 1798140945
+      "secondsAgo": 30003,
+      "sourceId": 1798140946
     },
     {
       "monsterId": 143,
       "pokemon": "Snorlax",
       "region": "Sinnoh",
       "location": "Victory Road",
-      "secondsAgo": 5543,
-      "sourceId": 1798165104
-    },
-    {
-      "monsterId": 420,
-      "pokemon": "Cherubi",
-      "region": "Unova",
-      "location": "Route 16",
-      "secondsAgo": 25722,
-      "sourceId": 1798144925
+      "secondsAgo": 5844,
+      "sourceId": 1798165105
     }
   ],
   "alpha": {
