@@ -1,56 +1,50 @@
 {
-  "fetchedAt": "2026-12-25T12:31:01.014Z",
+  "fetchedAt": "2026-12-25T12:35:52.611Z",
   "swarms": [
+    {
+      "monsterId": 361,
+      "pokemon": "Snorunt",
+      "region": "Unova",
+      "location": "",
+      "sourceId": 1798202764,
+      "despawnTimestamp": 1798202764,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-25T12:46:04.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 433,
       "pokemon": "Chingling",
       "region": "Kanto",
       "location": "",
-      "sourceId": 1798201928,
-      "despawnTimestamp": 1798201927,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-25T12:32:08.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1124,
+      "sourceId": 1798201028
     },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Johto",
       "location": "",
-      "sourceId": 1798201917,
-      "despawnTimestamp": 1798201916,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-25T12:31:57.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1134,
+      "sourceId": 1798201018
+    },
+    {
+      "monsterId": 238,
+      "pokemon": "Smoochum",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 1522,
+      "sourceId": 1798200630
     },
     {
       "monsterId": 86,
       "pokemon": "Seel",
       "region": "Sinnoh",
       "location": "",
-      "sourceId": 1798201937,
-      "despawnTimestamp": 1798201936,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-25T12:32:17.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 238,
-      "pokemon": "Smoochum",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 1230,
-      "sourceId": 1798200630
-    },
-    {
-      "monsterId": 585,
-      "pokemon": "Deerling",
-      "region": "Unova",
-      "location": "",
-      "secondsAgo": 2016,
-      "sourceId": 1798199844
+      "secondsAgo": 515,
+      "sourceId": 1798201637
     }
   ],
   "alpha": {
