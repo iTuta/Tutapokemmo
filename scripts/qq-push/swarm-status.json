@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-25T09:06:09.404Z",
+  "fetchedAt": "2026-12-25T09:11:36.362Z",
   "swarms": [
-    {
-      "monsterId": 225,
-      "pokemon": "delibird",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798189806,
-      "despawnTimestamp": 1798189806,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-25T09:10:06.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 433,
       "pokemon": "chingling",
@@ -46,7 +35,16 @@
       "publishedBy": ""
     }
   ],
-  "lastSeen": [],
+  "lastSeen": [
+    {
+      "monsterId": 225,
+      "pokemon": "delibird",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 989,
+      "sourceId": 1798188907
+    }
+  ],
   "alpha": {
     "monsterId": 222,
     "pokemon": "Corsola",
