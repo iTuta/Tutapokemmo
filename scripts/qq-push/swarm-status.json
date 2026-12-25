@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T20:21:35.414Z",
+  "fetchedAt": "2026-12-25T20:25:54.144Z",
   "swarms": [
     {
       "monsterId": 585,
@@ -10,17 +10,6 @@
       "despawnTimestamp": 1798230975,
       "hasValuable": false,
       "timestampUtc": "2026-12-25T20:36:15.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 238,
-      "pokemon": "Smoochum",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798230166,
-      "despawnTimestamp": 1798230166,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-25T20:22:46.000Z",
       "publishedBy": ""
     },
     {
@@ -48,11 +37,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 238,
+      "pokemon": "Smoochum",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1087,
+      "sourceId": 1798229267
+    },
+    {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1527,
+      "secondsAgo": 1786,
       "sourceId": 1798228568
     }
   ],
