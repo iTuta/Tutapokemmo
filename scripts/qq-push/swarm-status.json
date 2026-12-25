@@ -1,13 +1,25 @@
 {
-  "fetchedAt": "2026-12-25T01:10:51.812Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-25T01:15:54.813Z",
+  "swarms": [
+    {
+      "monsterId": 388,
+      "pokemon": "Grotle",
+      "region": "Sinnoh",
+      "location": "Sendoff Spring",
+      "sourceId": 1798162630,
+      "despawnTimestamp": 1798162629,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-25T01:37:10.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 9,
       "pokemon": "Blastoise",
       "region": "Kanto",
       "location": "Cape Brink",
-      "secondsAgo": 9926,
+      "secondsAgo": 10229,
       "sourceId": 1798151125
     },
     {
@@ -15,7 +27,7 @@
       "pokemon": "Volcarona",
       "region": "Johto",
       "location": "Bell Tower",
-      "secondsAgo": 14930,
+      "secondsAgo": 15233,
       "sourceId": 1798146121
     },
     {
@@ -23,23 +35,15 @@
       "pokemon": "Swampert",
       "region": "Hoenn",
       "location": "Route 109",
-      "secondsAgo": 20106,
+      "secondsAgo": 20409,
       "sourceId": 1798140945
-    },
-    {
-      "monsterId": 455,
-      "pokemon": "Carnivine",
-      "region": "Sinnoh",
-      "location": "Route 225",
-      "secondsAgo": 6690,
-      "sourceId": 1798154361
     },
     {
       "monsterId": 420,
       "pokemon": "Cherubi",
       "region": "Unova",
       "location": "Route 16",
-      "secondsAgo": 16126,
+      "secondsAgo": 16429,
       "sourceId": 1798144925
     }
   ],
