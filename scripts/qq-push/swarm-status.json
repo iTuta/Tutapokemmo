@@ -1,49 +1,52 @@
 {
-  "fetchedAt": "2026-12-25T12:15:56.604Z",
+  "fetchedAt": "2026-12-25T12:20:51.609Z",
   "swarms": [
     {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Sinnoh",
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Kanto",
       "location": "",
-      "sourceId": 1798201180,
-      "despawnTimestamp": 1798201179,
+      "sourceId": 1798201928,
+      "despawnTimestamp": 1798201927,
       "hasValuable": false,
-      "timestampUtc": "2026-12-25T12:19:40.000Z",
+      "timestampUtc": "2026-12-25T12:32:08.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Johto",
+      "location": "",
+      "sourceId": 1798201917,
+      "despawnTimestamp": 1798201917,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-25T12:31:57.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 459,
-      "pokemon": "Snover",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 2501,
-      "sourceId": 1798198455
-    },
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 1464,
-      "sourceId": 1798199492
-    },
-    {
       "monsterId": 238,
       "pokemon": "Smoochum",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 326,
+      "secondsAgo": 621,
       "sourceId": 1798200630
+    },
+    {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Sinnoh",
+      "location": "",
+      "secondsAgo": 371,
+      "sourceId": 1798200880
     },
     {
       "monsterId": 585,
       "pokemon": "Deerling",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1112,
+      "secondsAgo": 1407,
       "sourceId": 1798199844
     }
   ],
