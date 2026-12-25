@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T15:40:44.198Z",
+  "fetchedAt": "2026-12-25T15:46:02.818Z",
   "swarms": [
     {
       "monsterId": 361,
@@ -13,23 +13,12 @@
       "publishedBy": ""
     },
     {
-      "monsterId": 459,
-      "pokemon": "Snover",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798213509,
-      "despawnTimestamp": 1798213509,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-25T15:45:09.000Z",
-      "publishedBy": ""
-    },
-    {
       "monsterId": 86,
       "pokemon": "Seel",
       "region": "Sinnoh",
       "location": "",
       "sourceId": 1798214137,
-      "despawnTimestamp": 1798214137,
+      "despawnTimestamp": 1798214136,
       "hasValuable": false,
       "timestampUtc": "2026-12-25T15:55:37.000Z",
       "publishedBy": ""
@@ -37,12 +26,20 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 459,
+      "pokemon": "Snover",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 953,
+      "sourceId": 1798212609
+    },
+    {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 4955,
-      "sourceId": 1798208289
+      "secondsAgo": 5274,
+      "sourceId": 1798208288
     }
   ],
   "alpha": {
