@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-25T07:46:02.841Z",
-  "swarms": [],
+  "fetchedAt": "2026-12-25T07:51:02.834Z",
+  "swarms": [
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Johto",
+      "location": "Route 36",
+      "sourceId": 1798186510,
+      "despawnTimestamp": 1798186509,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-25T08:15:10.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 214,
       "pokemon": "Heracross",
       "region": "Kanto",
       "location": "Route 16",
-      "secondsAgo": 12038,
+      "secondsAgo": 12338,
       "sourceId": 1798172724
-    },
-    {
-      "monsterId": 227,
-      "pokemon": "Skarmory",
-      "region": "Johto",
-      "location": "Route 26",
-      "secondsAgo": 12969,
-      "sourceId": 1798171793
     },
     {
       "monsterId": 260,
       "pokemon": "Swampert",
       "region": "Hoenn",
       "location": "Route 109",
-      "secondsAgo": 43817,
+      "secondsAgo": 44117,
       "sourceId": 1798140945
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Chimchar",
       "region": "Sinnoh",
       "location": "Route 211",
-      "secondsAgo": 13125,
+      "secondsAgo": 13425,
       "sourceId": 1798171637
     },
     {
@@ -39,7 +43,7 @@
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 13986,
+      "secondsAgo": 14286,
       "sourceId": 1798170776
     }
   ],
