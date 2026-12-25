@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T08:05:53.750Z",
+  "fetchedAt": "2026-12-25T08:11:09.563Z",
   "swarms": [
     {
       "monsterId": 433,
@@ -22,31 +22,37 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-25T08:15:10.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798187098,
+      "despawnTimestamp": 1798187097,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-25T08:24:58.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 361,
+      "pokemon": "Snorunt",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798187162,
+      "despawnTimestamp": 1798187162,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-25T08:26:02.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
-    {
-      "monsterId": 260,
-      "pokemon": "Swampert",
-      "region": "Hoenn",
-      "location": "Route 109",
-      "secondsAgo": 45008,
-      "sourceId": 1798140945
-    },
-    {
-      "monsterId": 390,
-      "pokemon": "Chimchar",
-      "region": "Sinnoh",
-      "location": "Route 211",
-      "secondsAgo": 14315,
-      "sourceId": 1798171638
-    },
     {
       "monsterId": 148,
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
-      "secondsAgo": 15177,
+      "secondsAgo": 15493,
       "sourceId": 1798170776
     }
   ],
