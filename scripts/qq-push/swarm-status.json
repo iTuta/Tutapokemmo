@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T23:45:48.304Z",
+  "fetchedAt": "2026-12-25T23:50:51.032Z",
   "swarms": [
     {
       "monsterId": 361,
@@ -13,6 +13,17 @@
       "publishedBy": ""
     },
     {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798243461,
+      "despawnTimestamp": 1798243461,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-26T00:04:21.000Z",
+      "publishedBy": ""
+    },
+    {
       "monsterId": 433,
       "pokemon": "Chingling",
       "region": "Sinnoh",
@@ -22,27 +33,16 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-25T23:56:47.000Z",
       "publishedBy": ""
-    },
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Unova",
       "location": "",
-      "sourceId": 1798242367,
-      "despawnTimestamp": 1798242367,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-25T23:46:07.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 2361,
-      "sourceId": 1798239987
+      "secondsAgo": 1183,
+      "sourceId": 1798241468
     }
   ],
   "alpha": {
