@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-25T04:05:50.425Z",
+  "fetchedAt": "2026-12-25T04:10:49.772Z",
   "swarms": [
+    {
+      "monsterId": 227,
+      "pokemon": "Skarmory",
+      "region": "Johto",
+      "location": "Route 26",
+      "sourceId": 1798173292,
+      "despawnTimestamp": 1798173292,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-25T04:34:52.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 148,
       "pokemon": "Dragonair",
       "region": "Unova",
       "location": "Dragonspiral Tower",
       "sourceId": 1798172276,
-      "despawnTimestamp": 1798172276,
+      "despawnTimestamp": 1798172275,
       "hasValuable": false,
       "timestampUtc": "2026-12-25T04:17:56.000Z",
       "publishedBy": ""
@@ -19,44 +30,28 @@
       "pokemon": "Relicanth",
       "region": "Kanto",
       "location": "Tanoby Ruins",
-      "secondsAgo": 6584,
+      "secondsAgo": 6883,
       "sourceId": 1798164966
-    },
-    {
-      "monsterId": 637,
-      "pokemon": "Volcarona",
-      "region": "Johto",
-      "location": "Bell Tower",
-      "secondsAgo": 25428,
-      "sourceId": 1798146122
     },
     {
       "monsterId": 260,
       "pokemon": "Swampert",
       "region": "Hoenn",
       "location": "Route 109",
-      "secondsAgo": 30604,
-      "sourceId": 1798140946
-    },
-    {
-      "monsterId": 143,
-      "pokemon": "Snorlax",
-      "region": "Sinnoh",
-      "location": "Victory Road",
-      "secondsAgo": 6446,
-      "sourceId": 1798165104
+      "secondsAgo": 30904,
+      "sourceId": 1798140945
     }
   ],
   "alpha": {
-    "monsterId": 464,
-    "pokemon": "Rhyperior",
+    "monsterId": 467,
+    "pokemon": "Magmortar",
     "region": "Sinnoh",
-    "location": "Route 214",
-    "sourceId": 1798128633,
-    "despawnTimestamp": 1798145733,
+    "location": "Stark Mountain",
+    "sourceId": 1798159234,
+    "despawnTimestamp": 1798176334,
     "hasValuable": false,
-    "timestampUtc": "2026-12-24T16:10:33.000Z",
-    "timestampRaw": "2026-12-24T16:10:33.000Z",
-    "publishedBy": "dantejarek2"
+    "timestampUtc": "2026-12-25T00:40:34.000Z",
+    "timestampRaw": "2026-12-25T00:40:34.000Z",
+    "publishedBy": ""
   }
 }
