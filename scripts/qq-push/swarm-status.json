@@ -1,26 +1,37 @@
 {
-  "fetchedAt": "2026-12-25T19:20:53.080Z",
+  "fetchedAt": "2026-12-25T19:25:57.466Z",
   "swarms": [
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Johto",
+      "location": "",
+      "sourceId": 1798227618,
+      "despawnTimestamp": 1798227617,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-25T19:40:18.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798227452,
+      "despawnTimestamp": 1798227452,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-25T19:37:32.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "",
       "sourceId": 1798227097,
-      "despawnTimestamp": 1798227098,
+      "despawnTimestamp": 1798227097,
       "hasValuable": false,
       "timestampUtc": "2026-12-25T19:31:37.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Unova",
-      "location": "",
-      "sourceId": 1798226640,
-      "despawnTimestamp": 1798226640,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-25T19:24:00.000Z",
       "publishedBy": ""
     }
   ],
@@ -30,24 +41,16 @@
       "pokemon": "Seel",
       "region": "Kanto",
       "location": "",
-      "secondsAgo": 1008,
+      "secondsAgo": 1312,
       "sourceId": 1798225445
     },
     {
-      "monsterId": 238,
-      "pokemon": "Smoochum",
-      "region": "Johto",
+      "monsterId": 225,
+      "pokemon": "Delibird",
+      "region": "Unova",
       "location": "",
-      "secondsAgo": 1167,
-      "sourceId": 1798225286
-    },
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 1987,
-      "sourceId": 1798224466
+      "secondsAgo": 1017,
+      "sourceId": 1798225740
     }
   ],
   "alpha": {
