@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-26T11:46:18.769Z",
+  "fetchedAt": "2026-12-26T11:51:00.468Z",
   "swarms": [
-    {
-      "monsterId": 363,
-      "pokemon": "Spheal",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798285757,
-      "despawnTimestamp": 1798285756,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T11:49:17.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798285885,
-      "despawnTimestamp": 1798285884,
+      "despawnTimestamp": 1798285885,
       "hasValuable": false,
       "timestampUtc": "2026-12-26T11:51:25.000Z",
       "publishedBy": ""
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 363,
+      "pokemon": "Spheal",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1003,
+      "sourceId": 1798284857
+    },
+    {
       "monsterId": 471,
       "pokemon": "glaceon",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1087,
+      "secondsAgo": 1369,
       "sourceId": 1798284491
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Delibird",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1014,
+      "secondsAgo": 1296,
       "sourceId": 1798284564
     },
     {
@@ -46,8 +43,8 @@
       "pokemon": "seel",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1978,
-      "sourceId": 1798283600
+      "secondsAgo": 2259,
+      "sourceId": 1798283601
     }
   ],
   "alpha": {
