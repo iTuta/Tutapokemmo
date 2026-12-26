@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T02:01:38.054Z",
+  "fetchedAt": "2026-12-26T02:05:46.548Z",
   "swarms": [
-    {
-      "monsterId": 361,
-      "pokemon": "Snorunt",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798250684,
-      "despawnTimestamp": 1798250684,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T02:04:44.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 459,
       "pokemon": "Snover",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 361,
+      "pokemon": "Snorunt",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 962,
+      "sourceId": 1798249784
+    },
+    {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1817,
+      "secondsAgo": 2065,
       "sourceId": 1798248681
     },
     {
@@ -38,16 +35,16 @@
       "pokemon": "Stantler",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1320,
-      "sourceId": 1798249178
+      "secondsAgo": 1569,
+      "sourceId": 1798249177
     },
     {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 946,
-      "sourceId": 1798249552
+      "secondsAgo": 1195,
+      "sourceId": 1798249551
     }
   ],
   "alpha": {
