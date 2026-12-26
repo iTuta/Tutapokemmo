@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T18:30:57.298Z",
+  "fetchedAt": "2026-12-26T18:35:50.621Z",
   "swarms": [
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798310052,
-      "despawnTimestamp": 1798310052,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T18:34:12.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 459,
       "pokemon": "Snover",
@@ -29,35 +18,38 @@
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798310681,
-      "despawnTimestamp": 1798310681,
+      "despawnTimestamp": 1798310680,
       "hasValuable": false,
       "timestampUtc": "2026-12-26T18:44:41.000Z",
       "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 997,
+      "sourceId": 1798309153
     },
     {
       "monsterId": 220,
       "pokemon": "Swinub",
       "region": "Sinnoh",
       "location": "",
-      "sourceId": 1798310083,
-      "despawnTimestamp": 1798310082,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T18:34:43.000Z",
-      "publishedBy": ""
+      "secondsAgo": 967,
+      "sourceId": 1798309183
     },
     {
       "monsterId": 238,
       "pokemon": "Smoochum",
       "region": "Unova",
       "location": "",
-      "sourceId": 1798309942,
-      "despawnTimestamp": 1798309942,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T18:32:22.000Z",
-      "publishedBy": ""
+      "secondsAgo": 927,
+      "sourceId": 1798309223
     }
   ],
-  "lastSeen": [],
   "alpha": {
     "monsterId": 25,
     "pokemon": "Pikachu",
