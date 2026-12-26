@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T21:10:56.996Z",
+  "fetchedAt": "2026-12-26T21:15:56.615Z",
   "swarms": [
     {
       "monsterId": 361,
@@ -7,9 +7,20 @@
       "region": "Kanto",
       "location": "",
       "sourceId": 1798320332,
-      "despawnTimestamp": 1798320331,
+      "despawnTimestamp": 1798320332,
       "hasValuable": false,
       "timestampUtc": "2026-12-26T21:25:32.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 234,
+      "pokemon": "Stantler",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798320435,
+      "despawnTimestamp": 1798320434,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-26T21:27:15.000Z",
       "publishedBy": ""
     },
     {
@@ -22,17 +33,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-26T21:17:04.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Unova",
-      "location": "",
-      "sourceId": 1798319686,
-      "despawnTimestamp": 1798319685,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T21:14:46.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -41,16 +41,16 @@
       "pokemon": "Deerling",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1282,
-      "sourceId": 1798318174
+      "secondsAgo": 1581,
+      "sourceId": 1798318175
     },
     {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Hoenn",
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Unova",
       "location": "",
-      "secondsAgo": 1263,
-      "sourceId": 1798318193
+      "secondsAgo": 970,
+      "sourceId": 1798318786
     }
   ],
   "alpha": {
