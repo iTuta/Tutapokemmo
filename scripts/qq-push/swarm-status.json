@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T22:00:58.514Z",
+  "fetchedAt": "2026-12-26T22:05:53.525Z",
   "swarms": [
-    {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798322517,
-      "despawnTimestamp": 1798322517,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T22:01:57.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 471,
       "pokemon": "Glaceon",
@@ -21,17 +10,6 @@
       "despawnTimestamp": 1798322939,
       "hasValuable": false,
       "timestampUtc": "2026-12-26T22:09:00.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 585,
-      "pokemon": "Deerling",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798322618,
-      "despawnTimestamp": 1798322617,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T22:03:38.000Z",
       "publishedBy": ""
     },
     {
@@ -48,11 +26,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1136,
+      "sourceId": 1798321617
+    },
+    {
+      "monsterId": 585,
+      "pokemon": "Deerling",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 1035,
+      "sourceId": 1798321718
+    },
+    {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1724,
+      "secondsAgo": 2019,
       "sourceId": 1798320734
     }
   ],
