@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T20:20:46.992Z",
+  "fetchedAt": "2026-12-26T20:25:42.875Z",
   "swarms": [
-    {
-      "monsterId": 238,
-      "pokemon": "Smoochum",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798316526,
-      "despawnTimestamp": 1798316525,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T20:22:06.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 225,
       "pokemon": "Delibird",
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 238,
+      "pokemon": "Smoochum",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1116,
+      "sourceId": 1798315626
+    },
+    {
       "monsterId": 471,
       "pokemon": "Glaceon",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1399,
+      "secondsAgo": 1695,
       "sourceId": 1798315047
     },
     {
@@ -49,7 +46,7 @@
       "pokemon": "Staryu",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 2609,
+      "secondsAgo": 2905,
       "sourceId": 1798313837
     }
   ],
