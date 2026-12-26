@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T20:00:56.081Z",
+  "fetchedAt": "2026-12-26T20:05:50.531Z",
   "swarms": [
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798315509,
-      "despawnTimestamp": 1798315509,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T20:05:09.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 471,
       "pokemon": "Glaceon",
@@ -29,7 +18,7 @@
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798315798,
-      "despawnTimestamp": 1798315798,
+      "despawnTimestamp": 1798315797,
       "hasValuable": false,
       "timestampUtc": "2026-12-26T20:09:58.000Z",
       "publishedBy": ""
@@ -37,19 +26,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 940,
+      "sourceId": 1798314610
+    },
+    {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1418,
-      "sourceId": 1798313838
+      "secondsAgo": 1713,
+      "sourceId": 1798313837
     },
     {
       "monsterId": 433,
       "pokemon": "Chingling",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1525,
+      "secondsAgo": 1819,
       "sourceId": 1798313731
     }
   ],
