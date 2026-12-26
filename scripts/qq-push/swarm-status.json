@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T18:25:46.704Z",
+  "fetchedAt": "2026-12-26T18:30:57.298Z",
   "swarms": [
     {
       "monsterId": 86,
@@ -21,6 +21,17 @@
       "despawnTimestamp": 1798310288,
       "hasValuable": false,
       "timestampUtc": "2026-12-26T18:38:08.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 361,
+      "pokemon": "Snorunt",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798310681,
+      "despawnTimestamp": 1798310681,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-26T18:44:41.000Z",
       "publishedBy": ""
     },
     {
@@ -46,16 +57,7 @@
       "publishedBy": ""
     }
   ],
-  "lastSeen": [
-    {
-      "monsterId": 361,
-      "pokemon": "Snorunt",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 1960,
-      "sourceId": 1798307586
-    }
-  ],
+  "lastSeen": [],
   "alpha": {
     "monsterId": 25,
     "pokemon": "Pikachu",
