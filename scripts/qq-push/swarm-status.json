@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T00:45:56.639Z",
+  "fetchedAt": "2026-12-26T00:50:51.932Z",
   "swarms": [
     {
       "monsterId": 585,
@@ -24,17 +24,6 @@
       "publishedBy": ""
     },
     {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798245997,
-      "despawnTimestamp": 1798245996,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T00:46:37.000Z",
-      "publishedBy": ""
-    },
-    {
       "monsterId": 238,
       "pokemon": "Smoochum",
       "region": "Sinnoh",
@@ -51,13 +40,22 @@
       "region": "Unova",
       "location": "",
       "sourceId": 1798246573,
-      "despawnTimestamp": 1798246573,
+      "despawnTimestamp": 1798246572,
       "hasValuable": false,
       "timestampUtc": "2026-12-26T00:56:13.000Z",
       "publishedBy": ""
     }
   ],
-  "lastSeen": [],
+  "lastSeen": [
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 1154,
+      "sourceId": 1798245097
+    }
+  ],
   "alpha": {
     "monsterId": 87,
     "pokemon": "Dewgong",
