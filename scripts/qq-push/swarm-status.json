@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T11:35:48.041Z",
+  "fetchedAt": "2026-12-26T11:40:50.511Z",
   "swarms": [
     {
       "monsterId": 363,
@@ -7,7 +7,7 @@
       "region": "Kanto",
       "location": "",
       "sourceId": 1798285757,
-      "despawnTimestamp": 1798285757,
+      "despawnTimestamp": 1798285756,
       "hasValuable": false,
       "timestampUtc": "2026-12-26T11:49:17.000Z",
       "publishedBy": ""
@@ -18,9 +18,20 @@
       "region": "Johto",
       "location": "",
       "sourceId": 1798285390,
-      "despawnTimestamp": 1798285391,
+      "despawnTimestamp": 1798285390,
       "hasValuable": false,
       "timestampUtc": "2026-12-26T11:43:10.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798285885,
+      "despawnTimestamp": 1798285885,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-26T11:51:25.000Z",
       "publishedBy": ""
     },
     {
@@ -29,7 +40,7 @@
       "region": "Sinnoh",
       "location": "",
       "sourceId": 1798285464,
-      "despawnTimestamp": 1798285464,
+      "despawnTimestamp": 1798285463,
       "hasValuable": false,
       "timestampUtc": "2026-12-26T11:44:24.000Z",
       "publishedBy": ""
@@ -37,19 +48,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 131,
-      "pokemon": "lapras",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 1226,
-      "sourceId": 1798283722
-    },
-    {
       "monsterId": 86,
       "pokemon": "seel",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1347,
+      "secondsAgo": 1649,
       "sourceId": 1798283601
     }
   ],
