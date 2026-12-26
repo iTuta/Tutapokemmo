@@ -1,53 +1,56 @@
 {
-  "fetchedAt": "2026-12-26T17:40:49.654Z",
+  "fetchedAt": "2026-12-26T17:45:52.386Z",
   "swarms": [
+    {
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798307776,
+      "despawnTimestamp": 1798307776,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-26T17:56:16.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Johto",
+      "location": "",
+      "sourceId": 1798307808,
+      "despawnTimestamp": 1798307808,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-26T17:56:48.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 234,
+      "pokemon": "Stantler",
+      "region": "Unova",
+      "location": "",
+      "sourceId": 1798308004,
+      "despawnTimestamp": 1798308004,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-26T18:00:04.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 459,
       "pokemon": "Snover",
       "region": "Hoenn",
       "location": "",
-      "sourceId": 1798307002,
-      "despawnTimestamp": 1798307002,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T17:43:22.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1049,
+      "sourceId": 1798306103
     },
     {
       "monsterId": 585,
       "pokemon": "Deerling",
       "region": "Sinnoh",
       "location": "",
-      "sourceId": 1798307047,
-      "despawnTimestamp": 1798307046,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T17:44:07.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 2020,
-      "sourceId": 1798304829
-    },
-    {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 537,
-      "sourceId": 1798306312
-    },
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Unova",
-      "location": "",
-      "secondsAgo": 2165,
-      "sourceId": 1798304684
+      "secondsAgo": 1005,
+      "sourceId": 1798306147
     }
   ],
   "alpha": {
