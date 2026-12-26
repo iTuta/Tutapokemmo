@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T11:10:50.339Z",
+  "fetchedAt": "2026-12-26T11:16:10.228Z",
   "swarms": [
     {
       "monsterId": 585,
@@ -22,32 +22,38 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-26T11:18:20.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 131,
+      "pokemon": "lapras",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798284621,
+      "despawnTimestamp": 1798284621,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-26T11:30:21.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 86,
+      "pokemon": "seel",
+      "region": "Unova",
+      "location": "",
+      "sourceId": 1798284500,
+      "despawnTimestamp": 1798284500,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-26T11:28:20.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
       "monsterId": 459,
       "pokemon": "snover",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 1587,
-      "sourceId": 1798281863
-    },
-    {
-      "monsterId": 459,
-      "pokemon": "snover",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1210,
+      "secondsAgo": 1530,
       "sourceId": 1798282240
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Unova",
-      "location": "",
-      "secondsAgo": 2351,
-      "sourceId": 1798281099
     }
   ],
   "alpha": {
