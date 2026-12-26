@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T11:40:50.511Z",
+  "fetchedAt": "2026-12-26T11:46:18.769Z",
   "swarms": [
     {
       "monsterId": 363,
@@ -13,47 +13,41 @@
       "publishedBy": ""
     },
     {
-      "monsterId": 471,
-      "pokemon": "glaceon",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798285390,
-      "despawnTimestamp": 1798285390,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T11:43:10.000Z",
-      "publishedBy": ""
-    },
-    {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798285885,
-      "despawnTimestamp": 1798285885,
+      "despawnTimestamp": 1798285884,
       "hasValuable": false,
       "timestampUtc": "2026-12-26T11:51:25.000Z",
       "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
+      "monsterId": 471,
+      "pokemon": "glaceon",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1087,
+      "sourceId": 1798284491
     },
     {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Sinnoh",
       "location": "",
-      "sourceId": 1798285464,
-      "despawnTimestamp": 1798285463,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T11:44:24.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
+      "secondsAgo": 1014,
+      "sourceId": 1798284564
+    },
     {
       "monsterId": 86,
       "pokemon": "seel",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1649,
-      "sourceId": 1798283601
+      "secondsAgo": 1978,
+      "sourceId": 1798283600
     }
   ],
   "alpha": {
