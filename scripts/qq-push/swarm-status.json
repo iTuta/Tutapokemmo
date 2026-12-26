@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T23:06:11.123Z",
+  "fetchedAt": "2026-12-26T23:11:16.958Z",
   "swarms": [
     {
       "monsterId": 361,
@@ -7,20 +7,9 @@
       "region": "Kanto",
       "location": "",
       "sourceId": 1798326734,
-      "despawnTimestamp": 1798326734,
+      "despawnTimestamp": 1798326733,
       "hasValuable": false,
       "timestampUtc": "2026-12-26T23:12:14.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798326488,
-      "despawnTimestamp": 1798326488,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T23:08:08.000Z",
       "publishedBy": ""
     },
     {
@@ -37,12 +26,20 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1087,
+      "sourceId": 1798325589
+    },
+    {
       "monsterId": 234,
       "pokemon": "Stantler",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1142,
-      "sourceId": 1798325229
+      "secondsAgo": 1448,
+      "sourceId": 1798325228
     }
   ],
   "alpha": {
