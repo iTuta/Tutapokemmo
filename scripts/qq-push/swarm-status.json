@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T15:35:42.766Z",
+  "fetchedAt": "2026-12-26T15:40:52.944Z",
   "swarms": [
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798299442,
-      "despawnTimestamp": 1798299441,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T15:37:22.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1110,
+      "sourceId": 1798298542
+    },
+    {
       "monsterId": 585,
       "pokemon": "Deerling",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1603,
+      "secondsAgo": 1913,
       "sourceId": 1798297739
     }
   ],
