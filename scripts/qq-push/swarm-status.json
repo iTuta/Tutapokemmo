@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T13:05:47.745Z",
+  "fetchedAt": "2026-12-26T13:10:44.890Z",
   "swarms": [
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798290491,
-      "despawnTimestamp": 1798290490,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-26T13:08:11.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 459,
       "pokemon": "Snover",
@@ -48,12 +37,20 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1053,
+      "sourceId": 1798289591
+    },
+    {
       "monsterId": 585,
       "pokemon": "Deerling",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1597,
-      "sourceId": 1798288750
+      "secondsAgo": 1895,
+      "sourceId": 1798288749
     }
   ],
   "alpha": {
