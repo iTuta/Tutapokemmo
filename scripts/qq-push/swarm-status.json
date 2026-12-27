@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-27T13:15:43.557Z",
+  "fetchedAt": "2026-12-27T13:20:46.868Z",
   "swarms": [
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798377575,
-      "despawnTimestamp": 1798377574,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T13:19:35.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 238,
       "pokemon": "Smoochum",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 971,
+      "sourceId": 1798376675
+    },
+    {
       "monsterId": 363,
       "pokemon": "Spheal",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 956,
+      "secondsAgo": 1259,
       "sourceId": 1798376387
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Stantler",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1165,
+      "secondsAgo": 1468,
       "sourceId": 1798376178
     }
   ],
