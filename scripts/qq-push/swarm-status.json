@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-27T14:55:48.758Z",
+  "fetchedAt": "2026-12-27T15:01:32.948Z",
   "swarms": [
-    {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798383518,
-      "despawnTimestamp": 1798383518,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T14:58:38.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 363,
       "pokemon": "Spheal",
@@ -33,24 +22,35 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-27T15:08:37.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798384368,
+      "despawnTimestamp": 1798384367,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-27T15:12:48.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 459,
-      "pokemon": "Snover",
-      "region": "Sinnoh",
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Kanto",
       "location": "",
-      "secondsAgo": 1445,
-      "sourceId": 1798381903
+      "secondsAgo": 1074,
+      "sourceId": 1798382618
     },
     {
       "monsterId": 86,
       "pokemon": "Seel",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1795,
-      "sourceId": 1798381553
+      "secondsAgo": 2140,
+      "sourceId": 1798381552
     }
   ],
   "alpha": {
