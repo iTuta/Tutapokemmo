@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T14:06:29.947Z",
+  "fetchedAt": "2026-12-27T14:10:53.777Z",
   "swarms": [
     {
       "monsterId": 585,
@@ -22,6 +22,17 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-27T14:14:00.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 234,
+      "pokemon": "Stantler",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798381527,
+      "despawnTimestamp": 1798381526,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-27T14:25:27.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -30,16 +41,16 @@
       "pokemon": "Snover",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1072,
+      "secondsAgo": 1336,
       "sourceId": 1798379317
     },
     {
-      "monsterId": 361,
-      "pokemon": "Snorunt",
-      "region": "Sinnoh",
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Unova",
       "location": "",
-      "secondsAgo": 2224,
-      "sourceId": 1798378165
+      "secondsAgo": 6022,
+      "sourceId": 1798374631
     }
   ],
   "alpha": {
@@ -52,6 +63,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-27T09:24:20.000Z",
     "timestampRaw": "2026-12-27T09:24:20.000Z",
-    "publishedBy": ""
+    "publishedBy": "anino4"
   }
 }
