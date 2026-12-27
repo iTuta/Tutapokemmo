@@ -1,33 +1,47 @@
 {
-  "fetchedAt": "2026-12-27T20:20:50.874Z",
+  "fetchedAt": "2026-12-27T20:25:43.166Z",
   "swarms": [
+    {
+      "monsterId": 220,
+      "pokemon": "Swinub",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798403949,
+      "despawnTimestamp": 1798403949,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-27T20:39:09.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 433,
       "pokemon": "Chingling",
       "region": "Johto",
       "location": "",
       "sourceId": 1798403152,
-      "despawnTimestamp": 1798403151,
+      "despawnTimestamp": 1798403152,
       "hasValuable": false,
       "timestampUtc": "2026-12-27T20:25:52.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 361,
+      "pokemon": "Snorunt",
+      "region": "Unova",
+      "location": "",
+      "sourceId": 1798403794,
+      "despawnTimestamp": 1798403794,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-27T20:36:34.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 2023,
-      "sourceId": 1798400827
-    },
-    {
       "monsterId": 86,
       "pokemon": "Seel",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1623,
+      "secondsAgo": 1916,
       "sourceId": 1798401227
     },
     {
@@ -35,16 +49,8 @@
       "pokemon": "Seel",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 978,
+      "secondsAgo": 1271,
       "sourceId": 1798401872
-    },
-    {
-      "monsterId": 363,
-      "pokemon": "Spheal",
-      "region": "Unova",
-      "location": "",
-      "secondsAgo": 1561,
-      "sourceId": 1798401289
     }
   ],
   "alpha": {
