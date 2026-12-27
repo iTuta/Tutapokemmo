@@ -1,37 +1,26 @@
 {
-  "fetchedAt": "2026-12-27T20:01:01.036Z",
+  "fetchedAt": "2026-12-27T20:06:21.078Z",
   "swarms": [
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798401726,
-      "despawnTimestamp": 1798401727,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T20:02:06.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798401682,
-      "despawnTimestamp": 1798401682,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T20:01:22.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 86,
       "pokemon": "Seel",
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798402126,
-      "despawnTimestamp": 1798402127,
+      "despawnTimestamp": 1798402126,
       "hasValuable": false,
       "timestampUtc": "2026-12-27T20:08:46.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798402772,
+      "despawnTimestamp": 1798402772,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-27T20:19:32.000Z",
       "publishedBy": ""
     },
     {
@@ -40,7 +29,7 @@
       "region": "Unova",
       "location": "",
       "sourceId": 1798402188,
-      "despawnTimestamp": 1798402189,
+      "despawnTimestamp": 1798402188,
       "hasValuable": false,
       "timestampUtc": "2026-12-27T20:09:48.000Z",
       "publishedBy": ""
@@ -48,12 +37,20 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Sinnoh",
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Kanto",
       "location": "",
-      "secondsAgo": 2390,
-      "sourceId": 1798399271
+      "secondsAgo": 1153,
+      "sourceId": 1798400828
+    },
+    {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1198,
+      "sourceId": 1798400783
     }
   ],
   "alpha": {
