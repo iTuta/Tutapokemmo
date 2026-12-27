@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T06:01:07.950Z",
+  "fetchedAt": "2026-12-27T06:06:27.185Z",
   "swarms": [
     {
       "monsterId": 131,
@@ -7,31 +7,9 @@
       "region": "Kanto",
       "location": "",
       "sourceId": 1798351688,
-      "despawnTimestamp": 1798351688,
+      "despawnTimestamp": 1798351689,
       "hasValuable": false,
       "timestampUtc": "2026-12-27T06:08:08.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798351571,
-      "despawnTimestamp": 1798351571,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T06:06:11.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798351276,
-      "despawnTimestamp": 1798351276,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T06:01:16.000Z",
       "publishedBy": ""
     },
     {
@@ -40,7 +18,7 @@
       "region": "Sinnoh",
       "location": "",
       "sourceId": 1798352047,
-      "despawnTimestamp": 1798352046,
+      "despawnTimestamp": 1798352047,
       "hasValuable": false,
       "timestampUtc": "2026-12-27T06:14:07.000Z",
       "publishedBy": ""
@@ -51,13 +29,30 @@
       "region": "Unova",
       "location": "",
       "sourceId": 1798351832,
-      "despawnTimestamp": 1798351831,
+      "despawnTimestamp": 1798351832,
       "hasValuable": false,
       "timestampUtc": "2026-12-27T06:10:32.000Z",
       "publishedBy": ""
     }
   ],
-  "lastSeen": [],
+  "lastSeen": [
+    {
+      "monsterId": 225,
+      "pokemon": "Delibird",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 915,
+      "sourceId": 1798350672
+    },
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 1210,
+      "sourceId": 1798350377
+    }
+  ],
   "alpha": {
     "monsterId": 178,
     "pokemon": "Xatu",
