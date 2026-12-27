@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-27T06:25:45.999Z",
+  "fetchedAt": "2026-12-27T06:31:29.046Z",
   "swarms": [
+    {
+      "monsterId": 459,
+      "pokemon": "Snover",
+      "region": "Johto",
+      "location": "",
+      "sourceId": 1798353980,
+      "despawnTimestamp": 1798353980,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-27T06:46:20.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798353465,
-      "despawnTimestamp": 1798353464,
+      "despawnTimestamp": 1798353465,
       "hasValuable": false,
       "timestampUtc": "2026-12-27T06:37:45.000Z",
       "publishedBy": ""
@@ -18,20 +29,9 @@
       "region": "Sinnoh",
       "location": "",
       "sourceId": 1798353204,
-      "despawnTimestamp": 1798353203,
+      "despawnTimestamp": 1798353204,
       "hasValuable": false,
       "timestampUtc": "2026-12-27T06:33:24.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 363,
-      "pokemon": "Spheal",
-      "region": "Unova",
-      "location": "",
-      "sourceId": 1798352831,
-      "despawnTimestamp": 1798352830,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T06:27:11.000Z",
       "publishedBy": ""
     }
   ],
@@ -41,16 +41,16 @@
       "pokemon": "Lapras",
       "region": "Kanto",
       "location": "",
-      "secondsAgo": 1956,
-      "sourceId": 1798350789
+      "secondsAgo": 2299,
+      "sourceId": 1798350790
     },
     {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Johto",
+      "monsterId": 363,
+      "pokemon": "Spheal",
+      "region": "Unova",
       "location": "",
-      "secondsAgo": 2073,
-      "sourceId": 1798350672
+      "secondsAgo": 1157,
+      "sourceId": 1798351932
     }
   ],
   "alpha": {
