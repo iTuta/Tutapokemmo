@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-27T05:26:15.204Z",
+  "fetchedAt": "2026-12-27T05:31:20.143Z",
   "swarms": [
-    {
-      "monsterId": 363,
-      "pokemon": "Spheal",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798349287,
-      "despawnTimestamp": 1798349286,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T05:28:07.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 471,
       "pokemon": "Glaceon",
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 363,
+      "pokemon": "Spheal",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1092,
+      "sourceId": 1798348388
+    },
+    {
       "monsterId": 433,
       "pokemon": "Chingling",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1310,
+      "secondsAgo": 1615,
       "sourceId": 1798347865
     },
     {
@@ -49,7 +46,7 @@
       "pokemon": "Snorunt",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1451,
+      "secondsAgo": 1756,
       "sourceId": 1798347724
     }
   ],
