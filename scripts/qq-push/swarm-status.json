@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T10:15:54.960Z",
+  "fetchedAt": "2026-12-27T10:20:43.893Z",
   "swarms": [
     {
       "monsterId": 585,
@@ -7,20 +7,9 @@
       "region": "Kanto",
       "location": "",
       "sourceId": 1798367362,
-      "despawnTimestamp": 1798367361,
+      "despawnTimestamp": 1798367362,
       "hasValuable": false,
       "timestampUtc": "2026-12-27T10:29:22.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798366733,
-      "despawnTimestamp": 1798366732,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T10:18:53.000Z",
       "publishedBy": ""
     },
     {
@@ -46,7 +35,16 @@
       "publishedBy": ""
     }
   ],
-  "lastSeen": [],
+  "lastSeen": [
+    {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1010,
+      "sourceId": 1798365833
+    }
+  ],
   "alpha": {
     "monsterId": 136,
     "pokemon": "Flareon",
