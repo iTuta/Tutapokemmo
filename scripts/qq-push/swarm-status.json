@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-27T01:10:56.233Z",
+  "fetchedAt": "2026-12-27T01:15:58.671Z",
   "swarms": [
-    {
-      "monsterId": 459,
-      "pokemon": "Snover",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798334102,
-      "despawnTimestamp": 1798334102,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T01:15:02.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 433,
       "pokemon": "Chingling",
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798334461,
-      "despawnTimestamp": 1798334461,
+      "despawnTimestamp": 1798334460,
       "hasValuable": false,
       "timestampUtc": "2026-12-27T01:21:01.000Z",
       "publishedBy": ""
@@ -48,11 +37,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 459,
+      "pokemon": "Snover",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 956,
+      "sourceId": 1798333202
+    },
+    {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1094,
+      "secondsAgo": 1396,
       "sourceId": 1798332762
     }
   ],
