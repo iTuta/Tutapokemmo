@@ -1,46 +1,59 @@
 {
-  "fetchedAt": "2026-12-27T17:40:52.055Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-27T17:45:58.167Z",
+  "swarms": [
     {
-      "monsterId": 131,
-      "pokemon": "lapras",
+      "monsterId": 234,
+      "pokemon": "stantler",
       "region": "Kanto",
       "location": "",
-      "secondsAgo": 1718,
-      "sourceId": 1798391534
+      "sourceId": 1798394248,
+      "despawnTimestamp": 1798394248,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-27T17:57:28.000Z",
+      "publishedBy": ""
     },
+    {
+      "monsterId": 220,
+      "pokemon": "Swinub",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798394319,
+      "despawnTimestamp": 1798394319,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-27T17:58:39.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 363,
+      "pokemon": "Spheal",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798394324,
+      "despawnTimestamp": 1798394324,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-27T17:58:44.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 459,
+      "pokemon": "Snover",
+      "region": "Unova",
+      "location": "",
+      "sourceId": 1798394164,
+      "despawnTimestamp": 1798394164,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-27T17:56:04.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 585,
       "pokemon": "Deerling",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1852,
+      "secondsAgo": 2158,
       "sourceId": 1798391400
-    },
-    {
-      "monsterId": 471,
-      "pokemon": "glaceon",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 2271,
-      "sourceId": 1798390981
-    },
-    {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 1292,
-      "sourceId": 1798391960
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Unova",
-      "location": "",
-      "secondsAgo": 1659,
-      "sourceId": 1798391593
     }
   ],
   "alpha": {
