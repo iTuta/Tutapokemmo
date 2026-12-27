@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-27T03:05:43.906Z",
+  "fetchedAt": "2026-12-27T03:11:22.711Z",
   "swarms": [
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798340840,
-      "despawnTimestamp": 1798340839,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T03:07:20.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
@@ -26,19 +15,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1142,
+      "sourceId": 1798339940
+    },
+    {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1946,
-      "sourceId": 1798338797
+      "secondsAgo": 2284,
+      "sourceId": 1798338798
     },
     {
       "monsterId": 433,
       "pokemon": "Chingling",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1042,
+      "secondsAgo": 1381,
       "sourceId": 1798339701
     }
   ],
