@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-27T13:35:49.884Z",
+  "fetchedAt": "2026-12-27T13:40:55.705Z",
   "swarms": [
-    {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798378748,
-      "despawnTimestamp": 1798378747,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T13:39:08.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 433,
       "pokemon": "Chingling",
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 225,
+      "pokemon": "Delibird",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1007,
+      "sourceId": 1798377848
+    },
+    {
       "monsterId": 363,
       "pokemon": "Spheal",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 2162,
+      "secondsAgo": 2468,
       "sourceId": 1798376387
     }
   ],
