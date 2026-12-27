@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2026-12-27T04:55:46.960Z",
+  "fetchedAt": "2026-12-27T05:00:56.777Z",
   "swarms": [
+    {
+      "monsterId": 238,
+      "pokemon": "Smoochum",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798348294,
+      "despawnTimestamp": 1798348294,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-27T05:11:34.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 471,
       "pokemon": "Glaceon",
       "region": "Johto",
       "location": "",
       "sourceId": 1798348178,
-      "despawnTimestamp": 1798348177,
+      "despawnTimestamp": 1798348178,
       "hasValuable": false,
       "timestampUtc": "2026-12-27T05:09:38.000Z",
       "publishedBy": ""
@@ -37,19 +48,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 1577,
-      "sourceId": 1798345769
-    },
-    {
       "monsterId": 220,
       "pokemon": "Swinub",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1803,
+      "secondsAgo": 2113,
       "sourceId": 1798345543
     }
   ],
