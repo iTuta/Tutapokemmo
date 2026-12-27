@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-27T13:40:55.705Z",
+  "fetchedAt": "2026-12-27T13:45:57.868Z",
   "swarms": [
+    {
+      "monsterId": 471,
+      "pokemon": "glaceon",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798379895,
+      "despawnTimestamp": 1798379894,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-27T13:58:15.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 433,
       "pokemon": "Chingling",
@@ -11,35 +22,24 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-27T13:47:53.000Z",
       "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
+      "monsterId": 363,
+      "pokemon": "Spheal",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 2770,
+      "sourceId": 1798376387
     },
     {
       "monsterId": 361,
       "pokemon": "Snorunt",
       "region": "Sinnoh",
       "location": "",
-      "sourceId": 1798379064,
-      "despawnTimestamp": 1798379064,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T13:44:24.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 1007,
-      "sourceId": 1798377848
-    },
-    {
-      "monsterId": 363,
-      "pokemon": "Spheal",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 2468,
-      "sourceId": 1798376387
+      "secondsAgo": 992,
+      "sourceId": 1798378165
     }
   ],
   "alpha": {
