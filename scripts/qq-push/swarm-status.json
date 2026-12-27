@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T01:35:49.029Z",
+  "fetchedAt": "2026-12-27T01:40:46.042Z",
   "swarms": [
     {
       "monsterId": 234,
@@ -33,17 +33,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-27T01:43:51.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Unova",
-      "location": "",
-      "sourceId": 1798335543,
-      "despawnTimestamp": 1798335543,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-27T01:39:03.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -52,8 +41,16 @@
       "pokemon": "Chingling",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1787,
+      "secondsAgo": 2084,
       "sourceId": 1798333562
+    },
+    {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Unova",
+      "location": "",
+      "secondsAgo": 1002,
+      "sourceId": 1798334644
     }
   ],
   "alpha": {
