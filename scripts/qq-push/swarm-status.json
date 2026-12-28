@@ -1,28 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T20:05:53.381Z",
+  "fetchedAt": "2026-12-28T20:11:00.550Z",
   "swarms": [
-    {
-      "monsterId": 459,
-      "pokemon": "Snover",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798488604,
-      "despawnTimestamp": 1798488604,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T20:10:04.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798488563,
-      "despawnTimestamp": 1798488563,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T20:09:23.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 238,
       "pokemon": "Smoochum",
@@ -48,12 +26,28 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 459,
+      "pokemon": "Snover",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 955,
+      "sourceId": 1798487705
+    },
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 996,
+      "sourceId": 1798487664
+    },
+    {
       "monsterId": 361,
       "pokemon": "Snorunt",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1667,
-      "sourceId": 1798486686
+      "secondsAgo": 1975,
+      "sourceId": 1798486685
     }
   ],
   "alpha": {
