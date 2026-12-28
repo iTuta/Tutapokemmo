@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-28T15:51:28.013Z",
+  "fetchedAt": "2026-12-28T15:55:52.745Z",
   "swarms": [
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798473140,
-      "despawnTimestamp": 1798473139,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T15:52:20.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798473842,
-      "despawnTimestamp": 1798473841,
+      "despawnTimestamp": 1798473842,
       "hasValuable": false,
       "timestampUtc": "2026-12-28T16:04:02.000Z",
       "publishedBy": ""
@@ -41,15 +30,23 @@
       "pokemon": "Chingling",
       "region": "Kanto",
       "location": "",
-      "secondsAgo": 1003,
+      "secondsAgo": 1268,
       "sourceId": 1798472084
+    },
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1112,
+      "sourceId": 1798472240
     },
     {
       "monsterId": 363,
       "pokemon": "Spheal",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1689,
+      "secondsAgo": 1954,
       "sourceId": 1798471398
     }
   ],
