@@ -1,26 +1,15 @@
 {
-  "fetchedAt": "2026-12-28T14:10:57.046Z",
+  "fetchedAt": "2026-12-28T14:16:09.457Z",
   "swarms": [
     {
-      "monsterId": 220,
-      "pokemon": "Swinub",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798467269,
-      "despawnTimestamp": 1798467269,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T14:14:29.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
+      "monsterId": 363,
+      "pokemon": "Spheal",
       "region": "Johto",
       "location": "",
-      "sourceId": 1798467200,
-      "despawnTimestamp": 1798467200,
+      "sourceId": 1798468133,
+      "despawnTimestamp": 1798468132,
       "hasValuable": false,
-      "timestampUtc": "2026-12-28T14:13:20.000Z",
+      "timestampUtc": "2026-12-28T14:28:53.000Z",
       "publishedBy": ""
     },
     {
@@ -29,24 +18,30 @@
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798467404,
-      "despawnTimestamp": 1798467404,
+      "despawnTimestamp": 1798467403,
       "hasValuable": false,
       "timestampUtc": "2026-12-28T14:16:44.000Z",
       "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
+      "monsterId": 220,
+      "pokemon": "Swinub",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 400,
+      "sourceId": 1798466969
     },
     {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Sinnoh",
       "location": "",
-      "sourceId": 1798467320,
-      "despawnTimestamp": 1798467320,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T14:15:20.000Z",
-      "publishedBy": ""
+      "secondsAgo": 349,
+      "sourceId": 1798467020
     }
   ],
-  "lastSeen": [],
   "alpha": {
     "monsterId": 306,
     "pokemon": "Aggron",
