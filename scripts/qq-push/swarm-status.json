@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T01:05:52.573Z",
+  "fetchedAt": "2026-12-28T01:10:51.855Z",
   "swarms": [
     {
       "monsterId": 459,
@@ -22,28 +22,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-28T01:13:23.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Sinnoh",
-      "location": "",
-      "sourceId": 1798420137,
-      "despawnTimestamp": 1798420137,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T01:08:57.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Unova",
-      "location": "",
-      "sourceId": 1798420069,
-      "despawnTimestamp": 1798420068,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T01:07:49.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -52,8 +30,24 @@
       "pokemon": "Lapras",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1769,
+      "secondsAgo": 2068,
       "sourceId": 1798418183
+    },
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Sinnoh",
+      "location": "",
+      "secondsAgo": 1013,
+      "sourceId": 1798419238
+    },
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Unova",
+      "location": "",
+      "secondsAgo": 1082,
+      "sourceId": 1798419169
     }
   ],
   "alpha": {
