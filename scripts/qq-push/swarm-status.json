@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T23:35:48.586Z",
+  "fetchedAt": "2026-12-28T23:40:54.551Z",
   "swarms": [
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798501105,
-      "despawnTimestamp": 1798501105,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T23:38:25.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 204,
       "pokemon": "pineco",
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 448,
+      "sourceId": 1798500806
+    },
+    {
       "monsterId": 238,
       "pokemon": "Smoochum",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1757,
+      "secondsAgo": 2063,
       "sourceId": 1798499191
     }
   ],
