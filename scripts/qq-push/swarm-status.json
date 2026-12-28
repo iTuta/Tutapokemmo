@@ -1,46 +1,13 @@
 {
-  "fetchedAt": "2026-12-28T04:45:44.308Z",
+  "fetchedAt": "2026-12-28T04:50:57.161Z",
   "swarms": [
-    {
-      "monsterId": 238,
-      "pokemon": "Smoochum",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798433168,
-      "despawnTimestamp": 1798433167,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T04:46:08.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 433,
-      "pokemon": "Chingling",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798433313,
-      "despawnTimestamp": 1798433313,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T04:48:33.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798433351,
-      "despawnTimestamp": 1798433351,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T04:49:11.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Unova",
       "location": "",
       "sourceId": 1798433682,
-      "despawnTimestamp": 1798433681,
+      "despawnTimestamp": 1798433682,
       "hasValuable": false,
       "timestampUtc": "2026-12-28T04:54:42.000Z",
       "publishedBy": ""
@@ -48,11 +15,35 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 238,
+      "pokemon": "Smoochum",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1188,
+      "sourceId": 1798432269
+    },
+    {
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1043,
+      "sourceId": 1798432414
+    },
+    {
+      "monsterId": 225,
+      "pokemon": "Delibird",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 1005,
+      "sourceId": 1798432452
+    },
+    {
       "monsterId": 585,
       "pokemon": "Deerling",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 939,
+      "secondsAgo": 1252,
       "sourceId": 1798432205
     }
   ],
