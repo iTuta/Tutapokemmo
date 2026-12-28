@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T06:05:48.467Z",
+  "fetchedAt": "2026-12-28T06:10:54.577Z",
   "swarms": [
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798437967,
-      "despawnTimestamp": 1798437966,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T06:06:07.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
@@ -48,11 +37,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1187,
+      "sourceId": 1798437067
+    },
+    {
       "monsterId": 471,
       "pokemon": "glaceon",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1002,
+      "secondsAgo": 1308,
       "sourceId": 1798436946
     }
   ],
