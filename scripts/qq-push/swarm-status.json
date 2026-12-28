@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T22:51:23.750Z",
+  "fetchedAt": "2026-12-28T22:55:47.805Z",
   "swarms": [
-    {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798498357,
-      "despawnTimestamp": 1798498357,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T22:52:37.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 120,
       "pokemon": "Staryu",
@@ -46,7 +35,16 @@
       "publishedBy": ""
     }
   ],
-  "lastSeen": [],
+  "lastSeen": [
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1089,
+      "sourceId": 1798497458
+    }
+  ],
   "alpha": {
     "monsterId": 365,
     "pokemon": "Walrein",
