@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-28T09:25:47.948Z",
+  "fetchedAt": "2026-12-28T09:30:49.586Z",
   "swarms": [
+    {
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798450964,
+      "despawnTimestamp": 1798450964,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-28T09:42:44.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 585,
       "pokemon": "Deerling",
@@ -10,17 +21,6 @@
       "despawnTimestamp": 1798450319,
       "hasValuable": false,
       "timestampUtc": "2026-12-28T09:32:00.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 363,
-      "pokemon": "Spheal",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798450140,
-      "despawnTimestamp": 1798450139,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T09:29:00.000Z",
       "publishedBy": ""
     },
     {
@@ -37,19 +37,19 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Kanto",
+      "monsterId": 363,
+      "pokemon": "Spheal",
+      "region": "Hoenn",
       "location": "",
-      "secondsAgo": 2093,
-      "sourceId": 1798447854
+      "secondsAgo": 1009,
+      "sourceId": 1798449240
     },
     {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1175,
+      "secondsAgo": 1477,
       "sourceId": 1798448772
     }
   ],
