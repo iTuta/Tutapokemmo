@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T14:20:43.677Z",
+  "fetchedAt": "2026-12-28T14:25:51.533Z",
   "swarms": [
-    {
-      "monsterId": 220,
-      "pokemon": "Swinub",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798467790,
-      "despawnTimestamp": 1798467789,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-28T14:23:10.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 363,
       "pokemon": "Spheal",
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 220,
+      "pokemon": "Swinub",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 461,
+      "sourceId": 1798467490
+    },
+    {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1139,
+      "secondsAgo": 1447,
       "sourceId": 1798466504
     }
   ],
