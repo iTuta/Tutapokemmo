@@ -1,50 +1,59 @@
 {
-  "fetchedAt": "2026-12-29T04:21:29.189Z",
+  "fetchedAt": "2026-12-29T04:25:50.710Z",
   "swarms": [
     {
-      "monsterId": 86,
-      "pokemon": "Seel",
+      "monsterId": 585,
+      "pokemon": "Deerling",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798519121,
+      "despawnTimestamp": 1798519120,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-29T04:38:41.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 459,
+      "pokemon": "Snover",
       "region": "Hoenn",
       "location": "",
-      "sourceId": 1798518156,
-      "despawnTimestamp": 1798518156,
+      "sourceId": 1798519066,
+      "despawnTimestamp": 1798519066,
       "hasValuable": false,
-      "timestampUtc": "2026-12-29T04:22:36.000Z",
+      "timestampUtc": "2026-12-29T04:37:46.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798519149,
+      "despawnTimestamp": 1798519148,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-29T04:39:09.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 225,
+      "pokemon": "Delibird",
+      "region": "Unova",
+      "location": "",
+      "sourceId": 1798519093,
+      "despawnTimestamp": 1798519093,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-29T04:38:13.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 2596,
-      "sourceId": 1798515493
-    },
-    {
       "monsterId": 220,
       "pokemon": "Swinub",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1669,
+      "secondsAgo": 1930,
       "sourceId": 1798516420
-    },
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 1372,
-      "sourceId": 1798516717
-    },
-    {
-      "monsterId": 234,
-      "pokemon": "Stantler",
-      "region": "Unova",
-      "location": "",
-      "secondsAgo": 2299,
-      "sourceId": 1798515790
     }
   ],
   "alpha": {
