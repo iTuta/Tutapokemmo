@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T20:50:46.508Z",
+  "fetchedAt": "2026-12-29T20:56:21.549Z",
   "swarms": [
     {
       "monsterId": 471,
@@ -18,30 +18,27 @@
       "region": "Johto",
       "location": "",
       "sourceId": 1798577883,
-      "despawnTimestamp": 1798577883,
+      "despawnTimestamp": 1798577882,
       "hasValuable": false,
       "timestampUtc": "2026-12-29T20:58:03.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 238,
-      "pokemon": "Smoochum",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798577733,
-      "despawnTimestamp": 1798577732,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-29T20:55:33.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
+      "monsterId": 238,
+      "pokemon": "Smoochum",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 948,
+      "sourceId": 1798576833
+    },
+    {
       "monsterId": 433,
       "pokemon": "Chingling",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1378,
+      "secondsAgo": 1713,
       "sourceId": 1798576068
     },
     {
@@ -49,7 +46,7 @@
       "pokemon": "Spheal",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1639,
+      "secondsAgo": 1974,
       "sourceId": 1798575807
     }
   ],
