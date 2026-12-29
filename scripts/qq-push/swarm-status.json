@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-29T02:25:48.624Z",
+  "fetchedAt": "2026-12-29T02:31:01.047Z",
   "swarms": [
-    {
-      "monsterId": 131,
-      "pokemon": "lapras",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798511398,
-      "despawnTimestamp": 1798511398,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-29T02:29:58.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 120,
       "pokemon": "staryu",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 131,
+      "pokemon": "lapras",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 961,
+      "sourceId": 1798510500
+    },
+    {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1661,
+      "secondsAgo": 1974,
       "sourceId": 1798509487
     },
     {
@@ -38,8 +35,8 @@
       "pokemon": "Chingling",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1039,
-      "sourceId": 1798510109
+      "secondsAgo": 1351,
+      "sourceId": 1798510110
     }
   ],
   "alpha": {
