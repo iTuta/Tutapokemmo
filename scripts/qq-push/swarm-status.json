@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-29T01:35:54.585Z",
+  "fetchedAt": "2026-12-29T01:40:46.848Z",
   "swarms": [
-    {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798508304,
-      "despawnTimestamp": 1798508304,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-29T01:38:24.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Sinnoh",
       "location": "",
       "sourceId": 1798508856,
-      "despawnTimestamp": 1798508856,
+      "despawnTimestamp": 1798508855,
       "hasValuable": false,
       "timestampUtc": "2026-12-29T01:47:36.000Z",
       "publishedBy": ""
@@ -29,7 +18,7 @@
       "region": "Unova",
       "location": "",
       "sourceId": 1798508500,
-      "despawnTimestamp": 1798508500,
+      "despawnTimestamp": 1798508499,
       "hasValuable": false,
       "timestampUtc": "2026-12-29T01:41:40.000Z",
       "publishedBy": ""
@@ -37,20 +26,28 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1042,
+      "sourceId": 1798507404
+    },
+    {
       "monsterId": 363,
       "pokemon": "Spheal",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1623,
-      "sourceId": 1798506531
+      "secondsAgo": 1916,
+      "sourceId": 1798506530
     },
     {
       "monsterId": 238,
       "pokemon": "Smoochum",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1059,
-      "sourceId": 1798507095
+      "secondsAgo": 1352,
+      "sourceId": 1798507094
     }
   ],
   "alpha": {
