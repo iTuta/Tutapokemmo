@@ -1,44 +1,37 @@
 {
-  "fetchedAt": "2026-12-29T08:30:52.310Z",
-  "swarms": [
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798533145,
-      "despawnTimestamp": 1798533145,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-29T08:32:25.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 363,
-      "pokemon": "Spheal",
-      "region": "Sinnoh",
-      "location": "",
-      "sourceId": 1798533317,
-      "despawnTimestamp": 1798533317,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-29T08:35:17.000Z",
-      "publishedBy": ""
-    }
-  ],
+  "fetchedAt": "2026-12-29T08:35:45.264Z",
+  "swarms": [],
   "lastSeen": [
     {
       "monsterId": 363,
       "pokemon": "Spheal",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1877,
+      "secondsAgo": 2170,
       "sourceId": 1798531175
+    },
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 1099,
+      "sourceId": 1798532246
+    },
+    {
+      "monsterId": 363,
+      "pokemon": "Spheal",
+      "region": "Sinnoh",
+      "location": "",
+      "secondsAgo": 927,
+      "sourceId": 1798532418
     },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1073,
+      "secondsAgo": 1366,
       "sourceId": 1798531979
     }
   ],
