@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T08:40:47.992Z",
+  "fetchedAt": "2026-12-29T08:45:52.330Z",
   "swarms": [
     {
       "monsterId": 361,
@@ -22,23 +22,26 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-29T08:54:30.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 459,
+      "pokemon": "snover",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798534674,
+      "despawnTimestamp": 1798534673,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-29T08:57:54.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
-    {
-      "monsterId": 363,
-      "pokemon": "Spheal",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 1230,
-      "sourceId": 1798532417
-    },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1668,
+      "secondsAgo": 1973,
       "sourceId": 1798531979
     }
   ],
