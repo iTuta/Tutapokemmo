@@ -1,53 +1,56 @@
 {
-  "fetchedAt": "2026-12-29T20:41:08.191Z",
+  "fetchedAt": "2026-12-29T20:45:50.324Z",
   "swarms": [
+    {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798577947,
+      "despawnTimestamp": 1798577947,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-29T20:59:07.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Johto",
+      "location": "",
+      "sourceId": 1798577883,
+      "despawnTimestamp": 1798577883,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-29T20:58:03.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 238,
       "pokemon": "Smoochum",
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798577733,
-      "despawnTimestamp": 1798577733,
+      "despawnTimestamp": 1798577732,
       "hasValuable": false,
       "timestampUtc": "2026-12-29T20:55:33.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 433,
-      "pokemon": "Chingling",
-      "region": "Sinnoh",
-      "location": "",
-      "sourceId": 1798576967,
-      "despawnTimestamp": 1798576967,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-29T20:42:47.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Kanto",
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 2118,
-      "sourceId": 1798574750
-    },
-    {
-      "monsterId": 459,
-      "pokemon": "Snover",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 1220,
-      "sourceId": 1798575648
+      "secondsAgo": 1082,
+      "sourceId": 1798576068
     },
     {
       "monsterId": 363,
       "pokemon": "Spheal",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1060,
-      "sourceId": 1798575808
+      "secondsAgo": 1343,
+      "sourceId": 1798575807
     }
   ],
   "alpha": {
