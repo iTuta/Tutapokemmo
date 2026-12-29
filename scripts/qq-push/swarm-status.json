@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T22:02:31.874Z",
+  "fetchedAt": "2026-12-29T22:05:48.849Z",
   "swarms": [
     {
       "monsterId": 120,
@@ -24,6 +24,17 @@
       "publishedBy": ""
     },
     {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798582779,
+      "despawnTimestamp": 1798582778,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-29T22:19:39.000Z",
+      "publishedBy": ""
+    },
+    {
       "monsterId": 585,
       "pokemon": "Deerling",
       "region": "Unova",
@@ -35,16 +46,7 @@
       "publishedBy": ""
     }
   ],
-  "lastSeen": [
-    {
-      "monsterId": 433,
-      "pokemon": "Chingling",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 2395,
-      "sourceId": 1798579356
-    }
-  ],
+  "lastSeen": [],
   "alpha": {
     "monsterId": 336,
     "pokemon": "Seviper",
