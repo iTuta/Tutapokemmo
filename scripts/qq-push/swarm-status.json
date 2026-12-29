@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-29T13:30:55.146Z",
+  "fetchedAt": "2026-12-29T13:35:55.073Z",
   "swarms": [
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798551260,
-      "despawnTimestamp": 1798551260,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-29T13:34:20.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 361,
       "pokemon": "Snorunt",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 994,
+      "sourceId": 1798550361
+    },
+    {
       "monsterId": 361,
       "pokemon": "Snorunt",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1070,
+      "secondsAgo": 1370,
       "sourceId": 1798549985
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Spheal",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1750,
+      "secondsAgo": 2050,
       "sourceId": 1798549305
     }
   ],
