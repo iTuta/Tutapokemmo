@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-29T11:46:00.472Z",
+  "fetchedAt": "2026-12-29T11:51:04.622Z",
   "swarms": [
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798544853,
-      "despawnTimestamp": 1798544852,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-29T11:47:33.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 471,
       "pokemon": "Glaceon",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1111,
+      "sourceId": 1798543953
+    },
+    {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1193,
+      "secondsAgo": 1497,
       "sourceId": 1798543567
     },
     {
@@ -38,15 +35,15 @@
       "pokemon": "Snover",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 2241,
-      "sourceId": 1798542519
+      "secondsAgo": 2546,
+      "sourceId": 1798542518
     },
     {
       "monsterId": 234,
       "pokemon": "Stantler",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1590,
+      "secondsAgo": 1894,
       "sourceId": 1798543170
     }
   ],
