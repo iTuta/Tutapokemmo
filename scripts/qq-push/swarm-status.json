@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T00:10:54.370Z",
+  "fetchedAt": "2026-12-29T00:15:46.156Z",
   "swarms": [
     {
       "monsterId": 433,
@@ -24,6 +24,17 @@
       "publishedBy": ""
     },
     {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798504206,
+      "despawnTimestamp": 1798504206,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-29T00:30:06.000Z",
+      "publishedBy": ""
+    },
+    {
       "monsterId": 234,
       "pokemon": "Stantler",
       "region": "Unova",
@@ -37,19 +48,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 220,
-      "pokemon": "Swinub",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 2118,
-      "sourceId": 1798500936
-    },
-    {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 8165,
+      "secondsAgo": 8457,
       "sourceId": 1798494889
     }
   ],
