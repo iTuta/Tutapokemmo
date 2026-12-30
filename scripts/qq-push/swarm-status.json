@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T14:35:56.499Z",
+  "fetchedAt": "2026-12-30T14:40:53.357Z",
   "swarms": [
-    {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798641494,
-      "despawnTimestamp": 1798641494,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T14:38:14.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 363,
       "pokemon": "Spheal",
@@ -26,20 +15,36 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 4794,
+      "sourceId": 1798636859
+    },
+    {
       "monsterId": 459,
       "pokemon": "Snover",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 942,
+      "secondsAgo": 1239,
       "sourceId": 1798640414
+    },
+    {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 1058,
+      "sourceId": 1798640595
     },
     {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1747,
-      "sourceId": 1798639609
+      "secondsAgo": 2043,
+      "sourceId": 1798639610
     }
   ],
   "alpha": {
@@ -52,6 +57,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-30T09:53:50.000Z",
     "timestampRaw": "2026-12-30T09:53:50.000Z",
-    "publishedBy": ""
+    "publishedBy": "athxris"
   }
 }
