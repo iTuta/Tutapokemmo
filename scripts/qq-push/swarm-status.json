@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T05:25:48.987Z",
+  "fetchedAt": "2026-12-30T05:30:53.536Z",
   "swarms": [
-    {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798608382,
-      "despawnTimestamp": 1798608381,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T05:26:22.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 363,
       "pokemon": "Spheal",
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 225,
+      "pokemon": "Delibird",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1170,
+      "sourceId": 1798607483
+    },
+    {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 916,
+      "secondsAgo": 1221,
       "sourceId": 1798607432
     },
     {
@@ -49,8 +46,8 @@
       "pokemon": "Deerling",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1748,
-      "sourceId": 1798606600
+      "secondsAgo": 2052,
+      "sourceId": 1798606601
     }
   ],
   "alpha": {
