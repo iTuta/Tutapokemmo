@@ -1,26 +1,37 @@
 {
-  "fetchedAt": "2026-12-30T20:01:22.123Z",
+  "fetchedAt": "2026-12-30T20:05:56.779Z",
   "swarms": [
+    {
+      "monsterId": 225,
+      "pokemon": "Delibird",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798661913,
+      "despawnTimestamp": 1798661913,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-30T20:18:33.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 220,
       "pokemon": "Swinub",
       "region": "Johto",
       "location": "",
       "sourceId": 1798661241,
-      "despawnTimestamp": 1798661241,
+      "despawnTimestamp": 1798661240,
       "hasValuable": false,
       "timestampUtc": "2026-12-30T20:07:21.000Z",
       "publishedBy": ""
     },
     {
-      "monsterId": 433,
-      "pokemon": "Chingling",
-      "region": "Hoenn",
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Sinnoh",
       "location": "",
-      "sourceId": 1798660887,
-      "despawnTimestamp": 1798660887,
+      "sourceId": 1798661850,
+      "despawnTimestamp": 1798661849,
       "hasValuable": false,
-      "timestampUtc": "2026-12-30T20:01:27.000Z",
+      "timestampUtc": "2026-12-30T20:17:30.000Z",
       "publishedBy": ""
     },
     {
@@ -29,7 +40,7 @@
       "region": "Unova",
       "location": "",
       "sourceId": 1798661344,
-      "despawnTimestamp": 1798661344,
+      "despawnTimestamp": 1798661343,
       "hasValuable": false,
       "timestampUtc": "2026-12-30T20:09:04.000Z",
       "publishedBy": ""
@@ -37,20 +48,12 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 220,
-      "pokemon": "Swinub",
-      "region": "Kanto",
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1115,
-      "sourceId": 1798659767
-    },
-    {
-      "monsterId": 234,
-      "pokemon": "Stantler",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 1643,
-      "sourceId": 1798659239
+      "secondsAgo": 1169,
+      "sourceId": 1798659987
     }
   ],
   "alpha": {
