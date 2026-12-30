@@ -1,28 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T06:30:57.527Z",
+  "fetchedAt": "2026-12-30T06:35:40.636Z",
   "swarms": [
-    {
-      "monsterId": 433,
-      "pokemon": "Chingling",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798612358,
-      "despawnTimestamp": 1798612358,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T06:32:38.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 234,
-      "pokemon": "Stantler",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798612307,
-      "despawnTimestamp": 1798612307,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T06:31:47.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 238,
       "pokemon": "Smoochum",
@@ -48,11 +26,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1081,
+      "sourceId": 1798611459
+    },
+    {
+      "monsterId": 234,
+      "pokemon": "Stantler",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1132,
+      "sourceId": 1798611408
+    },
+    {
       "monsterId": 238,
       "pokemon": "Smoochum",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1084,
+      "secondsAgo": 1367,
       "sourceId": 1798611173
     }
   ],
