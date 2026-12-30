@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T00:56:19.708Z",
+  "fetchedAt": "2026-12-30T01:01:07.281Z",
   "swarms": [
     {
       "monsterId": 86,
@@ -11,28 +11,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-30T01:07:22.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Sinnoh",
-      "location": "",
-      "sourceId": 1798592358,
-      "despawnTimestamp": 1798592357,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T00:59:18.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 361,
-      "pokemon": "Snorunt",
-      "region": "Unova",
-      "location": "",
-      "sourceId": 1798592185,
-      "despawnTimestamp": 1798592184,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T00:56:25.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -41,7 +19,7 @@
       "pokemon": "Chingling",
       "region": "Kanto",
       "location": "",
-      "secondsAgo": 1046,
+      "secondsAgo": 1334,
       "sourceId": 1798591133
     },
     {
@@ -49,8 +27,24 @@
       "pokemon": "Seel",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 940,
+      "secondsAgo": 1228,
       "sourceId": 1798591239
+    },
+    {
+      "monsterId": 225,
+      "pokemon": "Delibird",
+      "region": "Sinnoh",
+      "location": "",
+      "secondsAgo": 1008,
+      "sourceId": 1798591459
+    },
+    {
+      "monsterId": 361,
+      "pokemon": "Snorunt",
+      "region": "Unova",
+      "location": "",
+      "secondsAgo": 1182,
+      "sourceId": 1798591285
     }
   ],
   "alpha": {
