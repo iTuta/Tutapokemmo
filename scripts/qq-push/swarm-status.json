@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T08:36:07.288Z",
+  "fetchedAt": "2026-12-30T08:40:48.297Z",
   "swarms": [
-    {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798619967,
-      "despawnTimestamp": 1798619967,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T08:39:27.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 238,
       "pokemon": "Smoochum",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 980,
+      "sourceId": 1798619068
+    },
+    {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1509,
+      "secondsAgo": 1790,
       "sourceId": 1798618258
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Spheal",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1416,
+      "secondsAgo": 1697,
       "sourceId": 1798618351
     }
   ],
