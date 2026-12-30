@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T06:06:28.128Z",
+  "fetchedAt": "2026-12-30T06:10:48.499Z",
   "swarms": [
     {
       "monsterId": 131,
@@ -7,7 +7,7 @@
       "region": "Johto",
       "location": "",
       "sourceId": 1798611065,
-      "despawnTimestamp": 1798611065,
+      "despawnTimestamp": 1798611064,
       "hasValuable": false,
       "timestampUtc": "2026-12-30T06:11:05.000Z",
       "publishedBy": ""
@@ -22,17 +22,6 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-30T06:16:07.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 361,
-      "pokemon": "Snorunt",
-      "region": "Unova",
-      "location": "",
-      "sourceId": 1798610908,
-      "despawnTimestamp": 1798610908,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T06:08:28.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -41,16 +30,24 @@
       "pokemon": "Lapras",
       "region": "Kanto",
       "location": "",
-      "secondsAgo": 1500,
-      "sourceId": 1798609288
+      "secondsAgo": 1761,
+      "sourceId": 1798609287
     },
     {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1379,
-      "sourceId": 1798609409
+      "secondsAgo": 1640,
+      "sourceId": 1798609408
+    },
+    {
+      "monsterId": 361,
+      "pokemon": "Snorunt",
+      "region": "Unova",
+      "location": "",
+      "secondsAgo": 439,
+      "sourceId": 1798610609
     }
   ],
   "alpha": {
