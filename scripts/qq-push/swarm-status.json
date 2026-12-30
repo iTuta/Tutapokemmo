@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T19:55:50.530Z",
+  "fetchedAt": "2026-12-30T20:01:22.123Z",
   "swarms": [
-    {
-      "monsterId": 220,
-      "pokemon": "Swinub",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798660666,
-      "despawnTimestamp": 1798660666,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T19:57:46.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 220,
       "pokemon": "Swinub",
@@ -40,7 +29,7 @@
       "region": "Unova",
       "location": "",
       "sourceId": 1798661344,
-      "despawnTimestamp": 1798661343,
+      "despawnTimestamp": 1798661344,
       "hasValuable": false,
       "timestampUtc": "2026-12-30T20:09:04.000Z",
       "publishedBy": ""
@@ -48,11 +37,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 220,
+      "pokemon": "Swinub",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1115,
+      "sourceId": 1798659767
+    },
+    {
       "monsterId": 234,
       "pokemon": "Stantler",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1311,
+      "secondsAgo": 1643,
       "sourceId": 1798659239
     }
   ],
