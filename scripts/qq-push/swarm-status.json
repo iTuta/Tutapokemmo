@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T13:20:52.247Z",
+  "fetchedAt": "2026-12-30T13:25:57.639Z",
   "swarms": [
     {
       "monsterId": 433,
@@ -7,9 +7,20 @@
       "region": "Johto",
       "location": "",
       "sourceId": 1798637480,
-      "despawnTimestamp": 1798637480,
+      "despawnTimestamp": 1798637479,
       "hasValuable": false,
       "timestampUtc": "2026-12-30T13:31:20.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798637776,
+      "despawnTimestamp": 1798637775,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-30T13:36:16.000Z",
       "publishedBy": ""
     },
     {
@@ -22,44 +33,30 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-30T13:30:03.000Z",
       "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 234,
-      "pokemon": "Stantler",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 1171,
-      "sourceId": 1798635681
     },
     {
-      "monsterId": 225,
-      "pokemon": "delibird",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 1368,
-      "sourceId": 1798635484
-    },
-    {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
+      "monsterId": 238,
+      "pokemon": "Smoochum",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1298,
-      "sourceId": 1798635554
+      "sourceId": 1798637758,
+      "despawnTimestamp": 1798637757,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-30T13:35:58.000Z",
+      "publishedBy": ""
     }
   ],
+  "lastSeen": [],
   "alpha": {
-    "monsterId": 117,
-    "pokemon": "Seadra",
-    "region": "Unova",
-    "location": "Route 17",
-    "sourceId": 1798603112,
-    "despawnTimestamp": 1798620212,
+    "monsterId": 229,
+    "pokemon": "Houndoom",
+    "region": "Kanto",
+    "location": "One Island",
+    "sourceId": 1798624430,
+    "despawnTimestamp": 1798641530,
     "hasValuable": false,
-    "timestampUtc": "2026-12-30T03:58:32.000Z",
-    "timestampRaw": "2026-12-30T03:58:32.000Z",
-    "publishedBy": "badumbabam"
+    "timestampUtc": "2026-12-30T09:53:50.000Z",
+    "timestampRaw": "2026-12-30T09:53:50.000Z",
+    "publishedBy": ""
   }
 }
