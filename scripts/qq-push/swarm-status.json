@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T13:35:48.434Z",
+  "fetchedAt": "2026-12-30T13:40:58.524Z",
   "swarms": [
     {
       "monsterId": 363,
@@ -13,17 +13,6 @@
       "publishedBy": ""
     },
     {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798637776,
-      "despawnTimestamp": 1798637775,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T13:36:16.000Z",
-      "publishedBy": ""
-    },
-    {
       "monsterId": 585,
       "pokemon": "Deerling",
       "region": "Sinnoh",
@@ -33,20 +22,26 @@
       "hasValuable": false,
       "timestampUtc": "2026-12-30T13:45:06.000Z",
       "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 1182,
+      "sourceId": 1798636876
     },
     {
       "monsterId": 238,
       "pokemon": "Smoochum",
       "region": "Unova",
       "location": "",
-      "sourceId": 1798637758,
-      "despawnTimestamp": 1798637757,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T13:35:58.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1200,
+      "sourceId": 1798636858
     }
   ],
-  "lastSeen": [],
   "alpha": {
     "monsterId": 229,
     "pokemon": "Houndoom",
