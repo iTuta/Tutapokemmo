@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-30T23:25:51.971Z",
+  "fetchedAt": "2026-12-30T23:31:02.308Z",
   "swarms": [
-    {
-      "monsterId": 238,
-      "pokemon": "Smoochum",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798673345,
-      "despawnTimestamp": 1798673345,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T23:29:05.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 361,
       "pokemon": "Snorunt",
       "region": "Johto",
       "location": "",
       "sourceId": 1798674012,
-      "despawnTimestamp": 1798674011,
+      "despawnTimestamp": 1798674012,
       "hasValuable": false,
       "timestampUtc": "2026-12-30T23:40:12.000Z",
       "publishedBy": ""
@@ -29,24 +18,30 @@
       "region": "Sinnoh",
       "location": "",
       "sourceId": 1798673837,
-      "despawnTimestamp": 1798673836,
+      "despawnTimestamp": 1798673837,
       "hasValuable": false,
       "timestampUtc": "2026-12-30T23:37:17.000Z",
       "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
+      "monsterId": 238,
+      "pokemon": "Smoochum",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1016,
+      "sourceId": 1798672446
     },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Unova",
       "location": "",
-      "sourceId": 1798673405,
-      "despawnTimestamp": 1798673404,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T23:30:05.000Z",
-      "publishedBy": ""
+      "secondsAgo": 957,
+      "sourceId": 1798672505
     }
   ],
-  "lastSeen": [],
   "alpha": {
     "monsterId": 311,
     "pokemon": "Plusle",
