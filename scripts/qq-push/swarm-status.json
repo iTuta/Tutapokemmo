@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T08:50:48.446Z",
+  "fetchedAt": "2026-12-30T08:56:00.615Z",
   "swarms": [
     {
       "monsterId": 585,
@@ -10,6 +10,17 @@
       "despawnTimestamp": 1798620999,
       "hasValuable": false,
       "timestampUtc": "2026-12-30T08:56:39.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Johto",
+      "location": "",
+      "sourceId": 1798621695,
+      "despawnTimestamp": 1798621695,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-30T09:08:15.000Z",
       "publishedBy": ""
     },
     {
@@ -37,19 +48,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 238,
-      "pokemon": "Smoochum",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 1230,
-      "sourceId": 1798619418
-    },
-    {
       "monsterId": 433,
       "pokemon": "Chingling",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 5676,
+      "secondsAgo": 5988,
       "sourceId": 1798614972
     }
   ],
