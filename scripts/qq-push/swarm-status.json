@@ -1,56 +1,50 @@
 {
-  "fetchedAt": "2026-12-30T16:41:23.968Z",
+  "fetchedAt": "2026-12-30T16:45:52.692Z",
   "swarms": [
+    {
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798649785,
+      "despawnTimestamp": 1798649785,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-30T16:56:25.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 234,
       "pokemon": "Stantler",
       "region": "Kanto",
       "location": "",
-      "sourceId": 1798649098,
-      "despawnTimestamp": 1798649097,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T16:44:58.000Z",
-      "publishedBy": ""
+      "secondsAgo": 353,
+      "sourceId": 1798648799
+    },
+    {
+      "monsterId": 459,
+      "pokemon": "Snover",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1892,
+      "sourceId": 1798647260
     },
     {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Sinnoh",
       "location": "",
-      "sourceId": 1798649074,
-      "despawnTimestamp": 1798649073,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T16:44:34.000Z",
-      "publishedBy": ""
+      "secondsAgo": 978,
+      "sourceId": 1798648174
     },
     {
       "monsterId": 220,
       "pokemon": "Swinub",
       "region": "Unova",
       "location": "",
-      "sourceId": 1798648984,
-      "despawnTimestamp": 1798648983,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T16:43:04.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 459,
-      "pokemon": "Snover",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 1623,
-      "sourceId": 1798647260
-    },
-    {
-      "monsterId": 585,
-      "pokemon": "Deerling",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 2062,
-      "sourceId": 1798646821
+      "secondsAgo": 1068,
+      "sourceId": 1798648084
     }
   ],
   "alpha": {
