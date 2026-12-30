@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T22:45:58.874Z",
+  "fetchedAt": "2026-12-30T22:50:51.020Z",
   "swarms": [
     {
       "monsterId": 234,
@@ -24,6 +24,17 @@
       "publishedBy": ""
     },
     {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798671730,
+      "despawnTimestamp": 1798671729,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-30T23:02:10.000Z",
+      "publishedBy": ""
+    },
+    {
       "monsterId": 220,
       "pokemon": "Swinub",
       "region": "Unova",
@@ -35,16 +46,7 @@
       "publishedBy": ""
     }
   ],
-  "lastSeen": [
-    {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 3940,
-      "sourceId": 1798666818
-    }
-  ],
+  "lastSeen": [],
   "alpha": {
     "monsterId": 311,
     "pokemon": "Plusle",
