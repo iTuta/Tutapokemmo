@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-30T03:25:51.006Z",
+  "fetchedAt": "2026-12-30T03:30:54.803Z",
   "swarms": [
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798601415,
-      "despawnTimestamp": 1798601415,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-30T03:30:15.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Johto",
       "location": "",
       "sourceId": 1798601973,
-      "despawnTimestamp": 1798601973,
+      "despawnTimestamp": 1798601972,
       "hasValuable": false,
       "timestampUtc": "2026-12-30T03:39:33.000Z",
       "publishedBy": ""
@@ -35,6 +24,17 @@
       "publishedBy": ""
     },
     {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798602293,
+      "despawnTimestamp": 1798602293,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-30T03:44:53.000Z",
+      "publishedBy": ""
+    },
+    {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Unova",
@@ -48,12 +48,12 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Sinnoh",
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Kanto",
       "location": "",
-      "secondsAgo": 5759,
-      "sourceId": 1798595391
+      "secondsAgo": 938,
+      "sourceId": 1798600516
     }
   ],
   "alpha": {
