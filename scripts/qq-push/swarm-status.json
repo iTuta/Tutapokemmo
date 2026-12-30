@@ -1,42 +1,56 @@
 {
-  "fetchedAt": "2026-12-30T08:40:48.297Z",
+  "fetchedAt": "2026-12-30T08:50:48.446Z",
   "swarms": [
     {
-      "monsterId": 238,
-      "pokemon": "Smoochum",
-      "region": "Johto",
+      "monsterId": 585,
+      "pokemon": "Deerling",
+      "region": "Kanto",
       "location": "",
-      "sourceId": 1798620317,
-      "despawnTimestamp": 1798620317,
+      "sourceId": 1798620999,
+      "despawnTimestamp": 1798620999,
       "hasValuable": false,
-      "timestampUtc": "2026-12-30T08:45:17.000Z",
+      "timestampUtc": "2026-12-30T08:56:39.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798621429,
+      "despawnTimestamp": 1798621428,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-30T09:03:49.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 234,
+      "pokemon": "Stantler",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798621353,
+      "despawnTimestamp": 1798621353,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-30T09:02:33.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Kanto",
+      "monsterId": 238,
+      "pokemon": "Smoochum",
+      "region": "Johto",
       "location": "",
-      "secondsAgo": 980,
-      "sourceId": 1798619068
+      "secondsAgo": 1230,
+      "sourceId": 1798619418
     },
     {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Hoenn",
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Unova",
       "location": "",
-      "secondsAgo": 1790,
-      "sourceId": 1798618258
-    },
-    {
-      "monsterId": 363,
-      "pokemon": "Spheal",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 1697,
-      "sourceId": 1798618351
+      "secondsAgo": 5676,
+      "sourceId": 1798614972
     }
   ],
   "alpha": {
@@ -49,6 +63,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-30T03:58:32.000Z",
     "timestampRaw": "2026-12-30T03:58:32.000Z",
-    "publishedBy": ""
+    "publishedBy": "badumbabam"
   }
 }
