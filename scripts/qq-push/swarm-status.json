@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T19:55:49.592Z",
+  "fetchedAt": "2026-12-31T20:00:55.310Z",
   "swarms": [
     {
       "monsterId": 471,
@@ -13,14 +13,14 @@
       "publishedBy": ""
     },
     {
-      "monsterId": 433,
-      "pokemon": "Chingling",
+      "monsterId": 459,
+      "pokemon": "Snover",
       "region": "Johto",
       "location": "",
-      "sourceId": 1798747019,
-      "despawnTimestamp": 1798747019,
+      "sourceId": 1798748090,
+      "despawnTimestamp": 1798748090,
       "hasValuable": false,
-      "timestampUtc": "2026-12-31T19:56:59.000Z",
+      "timestampUtc": "2026-12-31T20:14:50.000Z",
       "publishedBy": ""
     },
     {
@@ -40,13 +40,22 @@
       "region": "Unova",
       "location": "",
       "sourceId": 1798747290,
-      "despawnTimestamp": 1798747289,
+      "despawnTimestamp": 1798747290,
       "hasValuable": false,
       "timestampUtc": "2026-12-31T20:01:30.000Z",
       "publishedBy": ""
     }
   ],
-  "lastSeen": [],
+  "lastSeen": [
+    {
+      "monsterId": 459,
+      "pokemon": "Snover",
+      "region": "Sinnoh",
+      "location": "",
+      "secondsAgo": 10047,
+      "sourceId": 1798737208
+    }
+  ],
   "alpha": {
     "monsterId": 419,
     "pokemon": "Floatzel",
