@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T16:15:42.395Z",
+  "fetchedAt": "2026-12-31T16:21:42.640Z",
   "swarms": [
     {
       "monsterId": 459,
@@ -10,17 +10,6 @@
       "despawnTimestamp": 1798734606,
       "hasValuable": false,
       "timestampUtc": "2026-12-31T16:30:06.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798733884,
-      "despawnTimestamp": 1798733884,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T16:18:04.000Z",
       "publishedBy": ""
     },
     {
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 225,
+      "pokemon": "Delibird",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 1117,
+      "sourceId": 1798732985
+    },
+    {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1114,
+      "secondsAgo": 1474,
       "sourceId": 1798732628
     }
   ],
