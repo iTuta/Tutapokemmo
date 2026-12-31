@@ -1,56 +1,53 @@
 {
-  "fetchedAt": "2026-12-31T12:45:59.430Z",
+  "fetchedAt": "2026-12-31T12:50:48.871Z",
   "swarms": [
-    {
-      "monsterId": 238,
-      "pokemon": "Smoochum",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798721290,
-      "despawnTimestamp": 1798721290,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T12:48:10.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798721321,
-      "despawnTimestamp": 1798721321,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T12:48:41.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 459,
       "pokemon": "Snover",
       "region": "Sinnoh",
       "location": "",
       "sourceId": 1798721747,
-      "despawnTimestamp": 1798721747,
+      "despawnTimestamp": 1798721746,
       "hasValuable": false,
       "timestampUtc": "2026-12-31T12:55:47.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 234,
+      "pokemon": "Stantler",
+      "region": "Unova",
+      "location": "",
+      "sourceId": 1798722132,
+      "despawnTimestamp": 1798722131,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-31T13:02:12.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
+      "monsterId": 238,
+      "pokemon": "Smoochum",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1058,
+      "sourceId": 1798720390
+    },
+    {
       "monsterId": 363,
       "pokemon": "Spheal",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1461,
+      "secondsAgo": 1750,
       "sourceId": 1798719698
     },
     {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Unova",
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Hoenn",
       "location": "",
-      "secondsAgo": 2556,
-      "sourceId": 1798718603
+      "secondsAgo": 1027,
+      "sourceId": 1798720421
     }
   ],
   "alpha": {
