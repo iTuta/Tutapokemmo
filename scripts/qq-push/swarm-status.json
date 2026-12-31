@@ -1,59 +1,56 @@
 {
-  "fetchedAt": "2026-12-31T09:20:48.825Z",
+  "fetchedAt": "2026-12-31T09:30:54.303Z",
   "swarms": [
+    {
+      "monsterId": 361,
+      "pokemon": "Snorunt",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798710203,
+      "despawnTimestamp": 1798710203,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-31T09:43:23.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 585,
+      "pokemon": "Deerling",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798710051,
+      "despawnTimestamp": 1798710051,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-31T09:40:51.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798710221,
+      "despawnTimestamp": 1798710221,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-31T09:43:41.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Johto",
       "location": "",
-      "sourceId": 1798708989,
-      "despawnTimestamp": 1798708988,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T09:23:09.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798708897,
-      "despawnTimestamp": 1798708897,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T09:21:37.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 433,
-      "pokemon": "Chingling",
-      "region": "Sinnoh",
-      "location": "",
-      "sourceId": 1798709095,
-      "despawnTimestamp": 1798709094,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T09:24:55.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1364,
+      "sourceId": 1798708090
     },
     {
       "monsterId": 459,
       "pokemon": "Snover",
       "region": "Unova",
       "location": "",
-      "sourceId": 1798709063,
-      "despawnTimestamp": 1798709063,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T09:24:23.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 1327,
-      "sourceId": 1798707521
+      "secondsAgo": 1290,
+      "sourceId": 1798708164
     }
   ],
   "alpha": {
