@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:05:45.153Z",
+  "fetchedAt": "2026-12-31T12:10:55.882Z",
   "swarms": [
     {
       "monsterId": 234,
@@ -7,7 +7,7 @@
       "region": "Kanto",
       "location": "",
       "sourceId": 1798719601,
-      "despawnTimestamp": 1798719601,
+      "despawnTimestamp": 1798719600,
       "hasValuable": false,
       "timestampUtc": "2026-12-31T12:20:01.000Z",
       "publishedBy": ""
@@ -21,17 +21,6 @@
       "despawnTimestamp": 1798719242,
       "hasValuable": false,
       "timestampUtc": "2026-12-31T12:14:02.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Sinnoh",
-      "location": "",
-      "sourceId": 1798718852,
-      "despawnTimestamp": 1798718852,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T12:07:32.000Z",
       "publishedBy": ""
     },
     {
@@ -52,8 +41,16 @@
       "pokemon": "Delibird",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1514,
-      "sourceId": 1798717231
+      "secondsAgo": 1825,
+      "sourceId": 1798717230
+    },
+    {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Sinnoh",
+      "location": "",
+      "secondsAgo": 1103,
+      "sourceId": 1798717952
     }
   ],
   "alpha": {
