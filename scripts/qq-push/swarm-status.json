@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-31T20:05:45.588Z",
+  "fetchedAt": "2026-12-31T20:10:49.856Z",
   "swarms": [
-    {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798747722,
-      "despawnTimestamp": 1798747722,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T20:08:42.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 459,
       "pokemon": "Snover",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1026,
+      "sourceId": 1798746823
+    },
+    {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 916,
+      "secondsAgo": 1220,
       "sourceId": 1798746629
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Snover",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 10338,
+      "secondsAgo": 10642,
       "sourceId": 1798737207
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "lapras",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1155,
+      "secondsAgo": 1459,
       "sourceId": 1798746390
     }
   ],
