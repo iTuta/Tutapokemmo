@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-31T19:01:10.967Z",
+  "fetchedAt": "2026-12-31T19:05:45.165Z",
   "swarms": [
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798743800,
-      "despawnTimestamp": 1798743799,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T19:03:20.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Unova",
       "location": "",
       "sourceId": 1798744087,
-      "despawnTimestamp": 1798744086,
+      "despawnTimestamp": 1798744087,
       "hasValuable": false,
       "timestampUtc": "2026-12-31T19:08:07.000Z",
       "publishedBy": ""
@@ -26,20 +15,28 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1044,
+      "sourceId": 1798742901
+    },
+    {
       "monsterId": 471,
       "pokemon": "Glaceon",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 7538,
-      "sourceId": 1798736132
+      "secondsAgo": 7812,
+      "sourceId": 1798736133
     },
     {
       "monsterId": 433,
       "pokemon": "Chingling",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 5993,
-      "sourceId": 1798737677
+      "secondsAgo": 6267,
+      "sourceId": 1798737678
     }
   ],
   "alpha": {
