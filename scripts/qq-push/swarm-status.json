@@ -1,42 +1,50 @@
 {
-  "fetchedAt": "2026-12-31T10:50:47.045Z",
+  "fetchedAt": "2026-12-31T10:56:16.899Z",
   "swarms": [
     {
-      "monsterId": 220,
-      "pokemon": "Swinub",
-      "region": "Unova",
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Hoenn",
       "location": "",
-      "sourceId": 1798714530,
-      "despawnTimestamp": 1798714529,
+      "sourceId": 1798715159,
+      "despawnTimestamp": 1798715159,
       "hasValuable": false,
-      "timestampUtc": "2026-12-31T10:55:30.000Z",
+      "timestampUtc": "2026-12-31T11:05:59.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
+      "monsterId": 361,
+      "pokemon": "Snorunt",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 5272,
+      "sourceId": 1798709304
+    },
+    {
       "monsterId": 459,
       "pokemon": "Snover",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1456,
-      "sourceId": 1798712790
-    },
-    {
-      "monsterId": 234,
-      "pokemon": "Stantler",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 2907,
-      "sourceId": 1798711339
+      "secondsAgo": 1785,
+      "sourceId": 1798712791
     },
     {
       "monsterId": 433,
       "pokemon": "Chingling",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1065,
+      "secondsAgo": 1395,
       "sourceId": 1798713181
+    },
+    {
+      "monsterId": 220,
+      "pokemon": "Swinub",
+      "region": "Unova",
+      "location": "",
+      "secondsAgo": 946,
+      "sourceId": 1798713630
     }
   ],
   "alpha": {
@@ -49,6 +57,6 @@
     "hasValuable": false,
     "timestampUtc": "2026-12-31T06:10:03.000Z",
     "timestampRaw": "2026-12-31T06:10:03.000Z",
-    "publishedBy": ""
+    "publishedBy": "reindeerwarrior"
   }
 }
