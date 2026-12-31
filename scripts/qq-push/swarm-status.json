@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:40:52.317Z",
+  "fetchedAt": "2026-12-31T00:45:56.818Z",
   "swarms": [
     {
       "monsterId": 459,
@@ -13,23 +13,12 @@
       "publishedBy": ""
     },
     {
-      "monsterId": 585,
-      "pokemon": "Deerling",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798677695,
-      "despawnTimestamp": 1798677695,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T00:41:35.000Z",
-      "publishedBy": ""
-    },
-    {
       "monsterId": 220,
       "pokemon": "Swinub",
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798678394,
-      "despawnTimestamp": 1798678394,
+      "despawnTimestamp": 1798678393,
       "hasValuable": false,
       "timestampUtc": "2026-12-31T00:53:14.000Z",
       "publishedBy": ""
@@ -40,24 +29,33 @@
       "region": "Sinnoh",
       "location": "",
       "sourceId": 1798678357,
-      "despawnTimestamp": 1798678357,
+      "despawnTimestamp": 1798678356,
       "hasValuable": false,
       "timestampUtc": "2026-12-31T00:52:37.000Z",
       "publishedBy": ""
     },
     {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
+      "monsterId": 225,
+      "pokemon": "Delibird",
       "region": "Unova",
       "location": "",
-      "sourceId": 1798677684,
-      "despawnTimestamp": 1798677684,
+      "sourceId": 1798678774,
+      "despawnTimestamp": 1798678773,
       "hasValuable": false,
-      "timestampUtc": "2026-12-31T00:41:24.000Z",
+      "timestampUtc": "2026-12-31T00:59:34.000Z",
       "publishedBy": ""
     }
   ],
-  "lastSeen": [],
+  "lastSeen": [
+    {
+      "monsterId": 585,
+      "pokemon": "Deerling",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1161,
+      "sourceId": 1798676795
+    }
+  ],
   "alpha": {
     "monsterId": 311,
     "pokemon": "Plusle",
