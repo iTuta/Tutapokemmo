@@ -1,29 +1,33 @@
 {
-  "fetchedAt": "2026-12-31T04:30:55.351Z",
-  "swarms": [],
-  "lastSeen": [
+  "fetchedAt": "2026-12-31T04:35:39.652Z",
+  "swarms": [
     {
-      "monsterId": 459,
-      "pokemon": "Snover",
+      "monsterId": 120,
+      "pokemon": "Staryu",
       "region": "Kanto",
       "location": "",
-      "secondsAgo": 1362,
-      "sourceId": 1798690093
-    },
+      "sourceId": 1798692618,
+      "despawnTimestamp": 1798692617,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-31T04:50:18.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 363,
       "pokemon": "Spheal",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1029,
-      "sourceId": 1798690426
+      "secondsAgo": 1314,
+      "sourceId": 1798690425
     },
     {
       "monsterId": 238,
       "pokemon": "Smoochum",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 968,
+      "secondsAgo": 1252,
       "sourceId": 1798690487
     },
     {
@@ -31,7 +35,7 @@
       "pokemon": "Stantler",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1255,
+      "secondsAgo": 1539,
       "sourceId": 1798690200
     }
   ],
