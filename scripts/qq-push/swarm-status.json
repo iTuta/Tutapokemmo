@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-31T02:50:55.557Z",
+  "fetchedAt": "2026-12-31T02:56:06.445Z",
   "swarms": [
-    {
-      "monsterId": 238,
-      "pokemon": "Smoochum",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798685543,
-      "despawnTimestamp": 1798685542,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T02:52:23.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 433,
       "pokemon": "Chingling",
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 238,
+      "pokemon": "Smoochum",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1122,
+      "sourceId": 1798684644
+    },
+    {
       "monsterId": 459,
       "pokemon": "Snover",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1736,
+      "secondsAgo": 2047,
       "sourceId": 1798683719
     },
     {
@@ -49,7 +46,7 @@
       "pokemon": "Pineco",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1639,
+      "secondsAgo": 1950,
       "sourceId": 1798683816
     }
   ],
