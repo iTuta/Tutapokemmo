@@ -1,15 +1,48 @@
 {
-  "fetchedAt": "2026-12-31T00:36:31.764Z",
+  "fetchedAt": "2026-12-31T00:40:52.317Z",
   "swarms": [
+    {
+      "monsterId": 459,
+      "pokemon": "Snover",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798678462,
+      "despawnTimestamp": 1798678462,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-31T00:54:22.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 585,
       "pokemon": "Deerling",
       "region": "Johto",
       "location": "",
       "sourceId": 1798677695,
-      "despawnTimestamp": 1798677694,
+      "despawnTimestamp": 1798677695,
       "hasValuable": false,
       "timestampUtc": "2026-12-31T00:41:35.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 220,
+      "pokemon": "Swinub",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798678394,
+      "despawnTimestamp": 1798678394,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-31T00:53:14.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 363,
+      "pokemon": "Spheal",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798678357,
+      "despawnTimestamp": 1798678357,
+      "hasValuable": false,
+      "timestampUtc": "2026-12-31T00:52:37.000Z",
       "publishedBy": ""
     },
     {
@@ -18,38 +51,13 @@
       "region": "Unova",
       "location": "",
       "sourceId": 1798677684,
-      "despawnTimestamp": 1798677683,
+      "despawnTimestamp": 1798677684,
       "hasValuable": false,
       "timestampUtc": "2026-12-31T00:41:24.000Z",
       "publishedBy": ""
     }
   ],
-  "lastSeen": [
-    {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 1176,
-      "sourceId": 1798676215
-    },
-    {
-      "monsterId": 433,
-      "pokemon": "Chingling",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 7433,
-      "sourceId": 1798669958
-    },
-    {
-      "monsterId": 234,
-      "pokemon": "Stantler",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 1934,
-      "sourceId": 1798675457
-    }
-  ],
+  "lastSeen": [],
   "alpha": {
     "monsterId": 311,
     "pokemon": "Plusle",
