@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2026-12-31T09:10:47.242Z",
+  "fetchedAt": "2026-12-31T09:15:46.906Z",
   "swarms": [
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798708420,
-      "despawnTimestamp": 1798708420,
-      "hasValuable": false,
-      "timestampUtc": "2026-12-31T09:13:40.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Johto",
       "location": "",
       "sourceId": 1798708989,
-      "despawnTimestamp": 1798708989,
+      "despawnTimestamp": 1798708988,
       "hasValuable": false,
       "timestampUtc": "2026-12-31T09:23:09.000Z",
       "publishedBy": ""
@@ -40,7 +29,7 @@
       "region": "Sinnoh",
       "location": "",
       "sourceId": 1798709095,
-      "despawnTimestamp": 1798709095,
+      "despawnTimestamp": 1798709094,
       "hasValuable": false,
       "timestampUtc": "2026-12-31T09:24:55.000Z",
       "publishedBy": ""
@@ -57,7 +46,16 @@
       "publishedBy": ""
     }
   ],
-  "lastSeen": [],
+  "lastSeen": [
+    {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1026,
+      "sourceId": 1798707520
+    }
+  ],
   "alpha": {
     "monsterId": 504,
     "pokemon": "Patrat",
