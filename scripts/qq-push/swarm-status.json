@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T20:25:46.560Z",
+  "fetchedAt": "2027-01-01T20:30:55.258Z",
   "swarms": [
-    {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798835192,
-      "despawnTimestamp": 1798835192,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T20:26:32.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 238,
       "pokemon": "Smoochum",
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1162,
+      "sourceId": 1798834293
+    },
+    {
       "monsterId": 86,
       "pokemon": "seel",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1396,
+      "secondsAgo": 1705,
       "sourceId": 1798833750
     },
     {
@@ -49,7 +46,7 @@
       "pokemon": "Staryu",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1300,
+      "secondsAgo": 1609,
       "sourceId": 1798833846
     }
   ],
