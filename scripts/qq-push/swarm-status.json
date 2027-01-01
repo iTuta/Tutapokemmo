@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T05:26:19.101Z",
+  "fetchedAt": "2027-01-01T05:31:02.745Z",
   "swarms": [
     {
       "monsterId": 459,
@@ -13,23 +13,12 @@
       "publishedBy": ""
     },
     {
-      "monsterId": 204,
-      "pokemon": "pineco",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798781187,
-      "despawnTimestamp": 1798781187,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T05:26:27.000Z",
-      "publishedBy": ""
-    },
-    {
       "monsterId": 471,
       "pokemon": "Glaceon",
       "region": "Unova",
       "location": "",
       "sourceId": 1798781548,
-      "despawnTimestamp": 1798781548,
+      "despawnTimestamp": 1798781547,
       "hasValuable": false,
       "timestampUtc": "2027-01-01T05:32:28.000Z",
       "publishedBy": ""
@@ -37,20 +26,28 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 204,
+      "pokemon": "pineco",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1174,
+      "sourceId": 1798780288
+    },
+    {
       "monsterId": 220,
       "pokemon": "Swinub",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1623,
-      "sourceId": 1798779556
+      "secondsAgo": 1907,
+      "sourceId": 1798779555
     },
     {
       "monsterId": 234,
       "pokemon": "Stantler",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1472,
-      "sourceId": 1798779707
+      "secondsAgo": 1756,
+      "sourceId": 1798779706
     }
   ],
   "alpha": {
