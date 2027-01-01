@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T02:26:16.900Z",
+  "fetchedAt": "2027-01-01T02:30:50.863Z",
   "swarms": [
     {
       "monsterId": 585,
@@ -10,6 +10,28 @@
       "despawnTimestamp": 1798770741,
       "hasValuable": false,
       "timestampUtc": "2027-01-01T02:32:22.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798771531,
+      "despawnTimestamp": 1798771530,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T02:45:31.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 120,
+      "pokemon": "Staryu",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798771454,
+      "despawnTimestamp": 1798771454,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T02:44:14.000Z",
       "publishedBy": ""
     },
     {
@@ -24,24 +46,7 @@
       "publishedBy": ""
     }
   ],
-  "lastSeen": [
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 1867,
-      "sourceId": 1798768509
-    },
-    {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 1016,
-      "sourceId": 1798769360
-    }
-  ],
+  "lastSeen": [],
   "alpha": {
     "monsterId": 59,
     "pokemon": "Arcanine",
