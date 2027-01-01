@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T02:47:36.257Z",
+  "fetchedAt": "2027-01-01T02:50:47.514Z",
   "swarms": [
     {
       "monsterId": 234,
@@ -10,6 +10,17 @@
       "despawnTimestamp": 1798772013,
       "hasValuable": false,
       "timestampUtc": "2027-01-01T02:53:33.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 459,
+      "pokemon": "Snover",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798772734,
+      "despawnTimestamp": 1798772733,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T03:05:34.000Z",
       "publishedBy": ""
     },
     {
@@ -26,19 +37,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 1024,
-      "sourceId": 1798770632
-    },
-    {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1101,
+      "secondsAgo": 1292,
       "sourceId": 1798770555
     }
   ],
