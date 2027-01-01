@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T04:30:48.285Z",
+  "fetchedAt": "2027-01-01T04:35:40.236Z",
   "swarms": [
     {
       "monsterId": 363,
@@ -10,17 +10,6 @@
       "despawnTimestamp": 1798778463,
       "hasValuable": false,
       "timestampUtc": "2027-01-01T04:41:03.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 361,
-      "pokemon": "Snorunt",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798778042,
-      "despawnTimestamp": 1798778042,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T04:34:02.000Z",
       "publishedBy": ""
     },
     {
@@ -48,11 +37,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 361,
+      "pokemon": "Snorunt",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 997,
+      "sourceId": 1798777143
+    },
+    {
       "monsterId": 363,
       "pokemon": "Spheal",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1657,
+      "secondsAgo": 1949,
       "sourceId": 1798776191
     }
   ],
