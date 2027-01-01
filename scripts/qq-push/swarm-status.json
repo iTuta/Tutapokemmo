@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T06:51:29.351Z",
+  "fetchedAt": "2027-01-01T06:55:46.595Z",
   "swarms": [
     {
       "monsterId": 585,
@@ -7,9 +7,20 @@
       "region": "Kanto",
       "location": "",
       "sourceId": 1798786871,
-      "despawnTimestamp": 1798786871,
+      "despawnTimestamp": 1798786870,
       "hasValuable": false,
       "timestampUtc": "2027-01-01T07:01:11.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Johto",
+      "location": "",
+      "sourceId": 1798787442,
+      "despawnTimestamp": 1798787441,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T07:10:42.000Z",
       "publishedBy": ""
     },
     {
@@ -37,20 +48,12 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 1874,
-      "sourceId": 1798784415
-    },
-    {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1151,
-      "sourceId": 1798785138
+      "secondsAgo": 1409,
+      "sourceId": 1798785137
     }
   ],
   "alpha": {
