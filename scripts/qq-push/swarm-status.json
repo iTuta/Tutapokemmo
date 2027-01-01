@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2027-01-01T18:35:56.273Z",
+  "fetchedAt": "2027-01-01T18:41:27.692Z",
   "swarms": [
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798829585,
+      "despawnTimestamp": 1798829584,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T18:53:05.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 238,
       "pokemon": "Smoochum",
@@ -13,44 +24,33 @@
       "publishedBy": ""
     },
     {
+      "monsterId": 363,
+      "pokemon": "Spheal",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798829522,
+      "despawnTimestamp": 1798829522,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T18:52:02.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
       "monsterId": 204,
       "pokemon": "Pineco",
       "region": "Hoenn",
       "location": "",
-      "sourceId": 1798828685,
-      "despawnTimestamp": 1798828685,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T18:38:05.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1101,
+      "sourceId": 1798827786
     },
     {
       "monsterId": 585,
       "pokemon": "Deerling",
       "region": "Unova",
       "location": "",
-      "sourceId": 1798828668,
-      "despawnTimestamp": 1798828668,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T18:37:48.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 459,
-      "pokemon": "Snover",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 2247,
-      "sourceId": 1798826309
-    },
-    {
-      "monsterId": 234,
-      "pokemon": "Stantler",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 2650,
-      "sourceId": 1798825906
+      "secondsAgo": 1119,
+      "sourceId": 1798827768
     }
   ],
   "alpha": {
