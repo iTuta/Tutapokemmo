@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:10:46.963Z",
+  "fetchedAt": "2027-01-01T12:16:07.647Z",
   "swarms": [
     {
       "monsterId": 363,
@@ -24,6 +24,17 @@
       "publishedBy": ""
     },
     {
+      "monsterId": 234,
+      "pokemon": "Stantler",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798806640,
+      "despawnTimestamp": 1798806640,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T12:30:40.000Z",
+      "publishedBy": ""
+    },
+    {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Unova",
@@ -37,19 +48,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 1568,
-      "sourceId": 1798803878
-    },
-    {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 2646,
+      "secondsAgo": 2967,
       "sourceId": 1798802800
     }
   ],
