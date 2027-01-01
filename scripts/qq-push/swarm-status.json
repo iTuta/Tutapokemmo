@@ -1,24 +1,13 @@
 {
-  "fetchedAt": "2027-01-01T02:30:50.863Z",
+  "fetchedAt": "2027-01-01T02:35:42.183Z",
   "swarms": [
-    {
-      "monsterId": 585,
-      "pokemon": "Deerling",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798770742,
-      "despawnTimestamp": 1798770741,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T02:32:22.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 86,
       "pokemon": "Seel",
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798771531,
-      "despawnTimestamp": 1798771530,
+      "despawnTimestamp": 1798771531,
       "hasValuable": false,
       "timestampUtc": "2027-01-01T02:45:31.000Z",
       "publishedBy": ""
@@ -40,13 +29,22 @@
       "region": "Unova",
       "location": "",
       "sourceId": 1798771268,
-      "despawnTimestamp": 1798771267,
+      "despawnTimestamp": 1798771268,
       "hasValuable": false,
       "timestampUtc": "2027-01-01T02:41:08.000Z",
       "publishedBy": ""
     }
   ],
-  "lastSeen": [],
+  "lastSeen": [
+    {
+      "monsterId": 585,
+      "pokemon": "Deerling",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1099,
+      "sourceId": 1798769843
+    }
+  ],
   "alpha": {
     "monsterId": 59,
     "pokemon": "Arcanine",
