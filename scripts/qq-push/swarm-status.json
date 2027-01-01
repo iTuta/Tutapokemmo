@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T14:15:49.164Z",
+  "fetchedAt": "2027-01-01T14:21:33.110Z",
   "swarms": [
-    {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798813086,
-      "despawnTimestamp": 1798813086,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T14:18:06.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 585,
       "pokemon": "Deerling",
@@ -48,11 +37,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 225,
+      "pokemon": "Delibird",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1106,
+      "sourceId": 1798812187
+    },
+    {
       "monsterId": 234,
       "pokemon": "Stantler",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1504,
+      "secondsAgo": 1848,
       "sourceId": 1798811445
     }
   ],
