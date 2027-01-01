@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2027-01-01T20:10:42.061Z",
+  "fetchedAt": "2027-01-01T20:16:19.867Z",
   "swarms": [
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798835192,
+      "despawnTimestamp": 1798835191,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T20:26:32.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 86,
       "pokemon": "seel",
       "region": "Sinnoh",
       "location": "",
       "sourceId": 1798834649,
-      "despawnTimestamp": 1798834650,
+      "despawnTimestamp": 1798834649,
       "hasValuable": false,
       "timestampUtc": "2027-01-01T20:17:29.000Z",
       "publishedBy": ""
@@ -26,28 +37,20 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 433,
-      "pokemon": "Chingling",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 1893,
-      "sourceId": 1798832349
-    },
-    {
       "monsterId": 86,
       "pokemon": "Seel",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1978,
-      "sourceId": 1798832264
+      "secondsAgo": 2316,
+      "sourceId": 1798832263
     },
     {
       "monsterId": 220,
       "pokemon": "Swinub",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1436,
-      "sourceId": 1798832806
+      "secondsAgo": 1774,
+      "sourceId": 1798832805
     }
   ],
   "alpha": {
