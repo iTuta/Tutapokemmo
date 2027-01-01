@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T11:15:52.215Z",
+  "fetchedAt": "2027-01-01T11:20:45.138Z",
   "swarms": [
     {
       "monsterId": 220,
@@ -10,6 +10,17 @@
       "despawnTimestamp": 1798802644,
       "hasValuable": false,
       "timestampUtc": "2027-01-01T11:24:04.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 238,
+      "pokemon": "Smoochum",
+      "region": "Johto",
+      "location": "",
+      "sourceId": 1798803063,
+      "despawnTimestamp": 1798803063,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T11:31:03.000Z",
       "publishedBy": ""
     },
     {
@@ -26,19 +37,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 433,
-      "pokemon": "Chingling",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 1295,
-      "sourceId": 1798800857
-    },
-    {
       "monsterId": 361,
       "pokemon": "Snorunt",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 2459,
+      "secondsAgo": 2752,
       "sourceId": 1798799693
     },
     {
@@ -46,7 +49,7 @@
       "pokemon": "Smoochum",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1020,
+      "secondsAgo": 1313,
       "sourceId": 1798801132
     }
   ],
