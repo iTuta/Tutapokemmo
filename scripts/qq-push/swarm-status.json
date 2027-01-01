@@ -1,56 +1,50 @@
 {
-  "fetchedAt": "2027-01-01T06:30:56.531Z",
+  "fetchedAt": "2027-01-01T06:36:20.698Z",
   "swarms": [
+    {
+      "monsterId": 225,
+      "pokemon": "Delibird",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798786037,
+      "despawnTimestamp": 1798786036,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T06:47:17.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Kanto",
       "location": "",
-      "sourceId": 1798785244,
-      "despawnTimestamp": 1798785244,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T06:34:04.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1035,
+      "sourceId": 1798784345
     },
     {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Johto",
       "location": "",
-      "sourceId": 1798785314,
-      "despawnTimestamp": 1798785314,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T06:35:14.000Z",
-      "publishedBy": ""
+      "secondsAgo": 965,
+      "sourceId": 1798784415
+    },
+    {
+      "monsterId": 234,
+      "pokemon": "stantler",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 2146,
+      "sourceId": 1798783234
     },
     {
       "monsterId": 361,
       "pokemon": "Snorunt",
       "region": "Unova",
       "location": "",
-      "sourceId": 1798785362,
-      "despawnTimestamp": 1798785362,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T06:36:02.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 234,
-      "pokemon": "stantler",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 1822,
-      "sourceId": 1798783234
-    },
-    {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 1168,
-      "sourceId": 1798783888
+      "secondsAgo": 918,
+      "sourceId": 1798784462
     }
   ],
   "alpha": {
