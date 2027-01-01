@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2027-01-01T02:35:42.183Z",
+  "fetchedAt": "2027-01-01T02:40:50.141Z",
   "swarms": [
+    {
+      "monsterId": 234,
+      "pokemon": "Stantler",
+      "region": "Johto",
+      "location": "",
+      "sourceId": 1798772013,
+      "despawnTimestamp": 1798772013,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T02:53:33.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 86,
       "pokemon": "Seel",
@@ -35,16 +46,7 @@
       "publishedBy": ""
     }
   ],
-  "lastSeen": [
-    {
-      "monsterId": 585,
-      "pokemon": "Deerling",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 1099,
-      "sourceId": 1798769843
-    }
-  ],
+  "lastSeen": [],
   "alpha": {
     "monsterId": 59,
     "pokemon": "Arcanine",
