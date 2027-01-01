@@ -1,56 +1,50 @@
 {
-  "fetchedAt": "2027-01-01T06:05:46.549Z",
+  "fetchedAt": "2027-01-01T06:15:59.833Z",
   "swarms": [
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798784787,
+      "despawnTimestamp": 1798784787,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T06:26:27.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 433,
       "pokemon": "chingling",
       "region": "Kanto",
       "location": "",
-      "sourceId": 1798784130,
-      "despawnTimestamp": 1798784130,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T06:15:30.000Z",
-      "publishedBy": ""
+      "secondsAgo": 929,
+      "sourceId": 1798783230
+    },
+    {
+      "monsterId": 238,
+      "pokemon": "Smoochum",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 1557,
+      "sourceId": 1798782602
     },
     {
       "monsterId": 234,
       "pokemon": "stantler",
       "region": "Hoenn",
       "location": "",
-      "sourceId": 1798784134,
-      "despawnTimestamp": 1798784133,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T06:15:34.000Z",
-      "publishedBy": ""
+      "secondsAgo": 925,
+      "sourceId": 1798783234
     },
     {
       "monsterId": 471,
       "pokemon": "Glaceon",
       "region": "Unova",
       "location": "",
-      "sourceId": 1798783873,
-      "despawnTimestamp": 1798783872,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T06:11:13.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 238,
-      "pokemon": "Smoochum",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 944,
-      "sourceId": 1798782602
-    },
-    {
-      "monsterId": 363,
-      "pokemon": "spheal",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 1377,
-      "sourceId": 1798782169
+      "secondsAgo": 1186,
+      "sourceId": 1798782973
     }
   ],
   "alpha": {
