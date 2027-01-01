@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T02:40:50.141Z",
+  "fetchedAt": "2027-01-01T02:47:36.257Z",
   "swarms": [
     {
       "monsterId": 234,
@@ -13,40 +13,35 @@
       "publishedBy": ""
     },
     {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Unova",
+      "location": "",
+      "sourceId": 1798772460,
+      "despawnTimestamp": 1798772460,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T03:01:00.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
       "monsterId": 86,
       "pokemon": "Seel",
       "region": "Hoenn",
       "location": "",
-      "sourceId": 1798771531,
-      "despawnTimestamp": 1798771531,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T02:45:31.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1024,
+      "sourceId": 1798770632
     },
     {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Sinnoh",
       "location": "",
-      "sourceId": 1798771454,
-      "despawnTimestamp": 1798771454,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T02:44:14.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 220,
-      "pokemon": "Swinub",
-      "region": "Unova",
-      "location": "",
-      "sourceId": 1798771268,
-      "despawnTimestamp": 1798771268,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T02:41:08.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1101,
+      "sourceId": 1798770555
     }
   ],
-  "lastSeen": [],
   "alpha": {
     "monsterId": 59,
     "pokemon": "Arcanine",
