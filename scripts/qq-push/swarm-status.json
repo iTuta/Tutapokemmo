@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T01:45:44.368Z",
+  "fetchedAt": "2027-01-01T01:51:12.837Z",
   "swarms": [
-    {
-      "monsterId": 363,
-      "pokemon": "Spheal",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798768258,
-      "despawnTimestamp": 1798768258,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T01:50:58.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 86,
       "pokemon": "Seel",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 363,
+      "pokemon": "Spheal",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 913,
+      "sourceId": 1798767359
+    },
+    {
       "monsterId": 471,
       "pokemon": "Glaceon",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1249,
+      "secondsAgo": 1577,
       "sourceId": 1798766695
     },
     {
@@ -38,8 +35,8 @@
       "pokemon": "Chingling",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 3363,
-      "sourceId": 1798764581
+      "secondsAgo": 3692,
+      "sourceId": 1798764580
     }
   ],
   "alpha": {
