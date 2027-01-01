@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T22:55:42.336Z",
+  "fetchedAt": "2027-01-01T23:01:18.683Z",
   "swarms": [
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798844173,
-      "despawnTimestamp": 1798844173,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T22:56:13.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 471,
       "pokemon": "Glaceon",
@@ -22,24 +11,35 @@
       "hasValuable": false,
       "timestampUtc": "2027-01-01T23:01:33.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 225,
+      "pokemon": "Delibird",
+      "region": "Unova",
+      "location": "",
+      "sourceId": 1798845066,
+      "despawnTimestamp": 1798845065,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-01T23:11:06.000Z",
+      "publishedBy": ""
     }
   ],
   "lastSeen": [
+    {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1204,
+      "sourceId": 1798843274
+    },
     {
       "monsterId": 361,
       "pokemon": "Snorunt",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1597,
+      "secondsAgo": 1933,
       "sourceId": 1798842545
-    },
-    {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Unova",
-      "location": "",
-      "secondsAgo": 1619,
-      "sourceId": 1798842523
     }
   ],
   "alpha": {
