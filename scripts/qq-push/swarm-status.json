@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T00:50:49.115Z",
+  "fetchedAt": "2027-01-01T00:56:14.240Z",
   "swarms": [
-    {
-      "monsterId": 361,
-      "pokemon": "Snorunt",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798764915,
-      "despawnTimestamp": 1798764915,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T00:55:15.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 459,
       "pokemon": "Snover",
@@ -37,19 +26,27 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 361,
+      "pokemon": "Snorunt",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 958,
+      "sourceId": 1798764016
+    },
+    {
       "monsterId": 471,
       "pokemon": "Glaceon",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1608,
-      "sourceId": 1798763041
+      "secondsAgo": 1934,
+      "sourceId": 1798763040
     },
     {
       "monsterId": 363,
       "pokemon": "Spheal",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1633,
+      "secondsAgo": 1958,
       "sourceId": 1798763016
     }
   ],
