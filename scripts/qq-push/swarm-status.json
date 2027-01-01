@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T11:50:46.787Z",
+  "fetchedAt": "2027-01-01T11:57:18.005Z",
   "swarms": [
     {
       "monsterId": 433,
@@ -33,17 +33,6 @@
       "hasValuable": false,
       "timestampUtc": "2027-01-01T11:59:38.000Z",
       "publishedBy": ""
-    },
-    {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Unova",
-      "location": "",
-      "sourceId": 1798804282,
-      "despawnTimestamp": 1798804282,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-01T11:51:22.000Z",
-      "publishedBy": ""
     }
   ],
   "lastSeen": [
@@ -52,8 +41,16 @@
       "pokemon": "Delibird",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1446,
+      "secondsAgo": 1837,
       "sourceId": 1798802800
+    },
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Unova",
+      "location": "",
+      "secondsAgo": 1254,
+      "sourceId": 1798803383
     }
   ],
   "alpha": {
