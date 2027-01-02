@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T11:15:49.694Z",
+  "fetchedAt": "2027-01-02T11:20:45.851Z",
   "swarms": [
     {
       "monsterId": 225,
@@ -27,10 +27,18 @@
   "lastSeen": [
     {
       "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 6418,
+      "sourceId": 1798882427
+    },
+    {
+      "monsterId": 86,
       "pokemon": "seel",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1790,
+      "secondsAgo": 2086,
       "sourceId": 1798886759
     },
     {
@@ -38,7 +46,7 @@
       "pokemon": "snorunt",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 963,
+      "secondsAgo": 1259,
       "sourceId": 1798887586
     }
   ],
@@ -52,6 +60,6 @@
     "hasValuable": false,
     "timestampUtc": "2027-01-02T06:35:10.000Z",
     "timestampRaw": "2027-01-02T06:35:10.000Z",
-    "publishedBy": ""
+    "publishedBy": "cikenrise"
   }
 }
