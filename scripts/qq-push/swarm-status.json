@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T08:16:19.992Z",
+  "fetchedAt": "2027-01-02T08:20:43.781Z",
   "swarms": [
     {
       "monsterId": 120,
@@ -7,9 +7,20 @@
       "region": "Kanto",
       "location": "",
       "sourceId": 1798878516,
-      "despawnTimestamp": 1798878515,
+      "despawnTimestamp": 1798878516,
       "hasValuable": false,
       "timestampUtc": "2027-01-02T08:28:36.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 220,
+      "pokemon": "swinub",
+      "region": "Johto",
+      "location": "",
+      "sourceId": 1798878741,
+      "despawnTimestamp": 1798878740,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-02T08:32:21.000Z",
       "publishedBy": ""
     },
     {
@@ -18,7 +29,7 @@
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798878415,
-      "despawnTimestamp": 1798878414,
+      "despawnTimestamp": 1798878415,
       "hasValuable": false,
       "timestampUtc": "2027-01-02T08:26:55.000Z",
       "publishedBy": ""
@@ -46,16 +57,7 @@
       "publishedBy": ""
     }
   ],
-  "lastSeen": [
-    {
-      "monsterId": 433,
-      "pokemon": "Chingling",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 1815,
-      "sourceId": 1798875964
-    }
-  ],
+  "lastSeen": [],
   "alpha": {
     "monsterId": 444,
     "pokemon": "Gabite",
