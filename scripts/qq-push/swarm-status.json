@@ -1,15 +1,26 @@
 {
-  "fetchedAt": "2027-01-02T00:35:55.478Z",
+  "fetchedAt": "2027-01-02T00:40:40.758Z",
   "swarms": [
     {
-      "monsterId": 433,
-      "pokemon": "Chingling",
+      "monsterId": 585,
+      "pokemon": "Deerling",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798851256,
+      "despawnTimestamp": 1798851256,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-02T00:54:16.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
       "region": "Johto",
       "location": "",
-      "sourceId": 1798850231,
-      "despawnTimestamp": 1798850230,
+      "sourceId": 1798851265,
+      "despawnTimestamp": 1798851265,
       "hasValuable": false,
-      "timestampUtc": "2027-01-02T00:37:11.000Z",
+      "timestampUtc": "2027-01-02T00:54:25.000Z",
       "publishedBy": ""
     },
     {
@@ -18,35 +29,30 @@
       "region": "Hoenn",
       "location": "",
       "sourceId": 1798851028,
-      "despawnTimestamp": 1798851028,
+      "despawnTimestamp": 1798851027,
       "hasValuable": false,
       "timestampUtc": "2027-01-02T00:50:28.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 459,
+      "pokemon": "Snover",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798851215,
+      "despawnTimestamp": 1798851215,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-02T00:53:35.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 2018,
-      "sourceId": 1798848137
-    },
-    {
-      "monsterId": 361,
-      "pokemon": "Snorunt",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 1725,
-      "sourceId": 1798848430
-    },
-    {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1100,
+      "secondsAgo": 1385,
       "sourceId": 1798849055
     }
   ],
