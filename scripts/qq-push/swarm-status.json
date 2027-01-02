@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2027-01-02T06:20:57.636Z",
+  "fetchedAt": "2027-01-02T06:25:41.965Z",
   "swarms": [
-    {
-      "monsterId": 234,
-      "pokemon": "stantler",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798870915,
-      "despawnTimestamp": 1798870915,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T06:21:55.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 120,
       "pokemon": "staryu",
@@ -37,11 +26,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 234,
+      "pokemon": "stantler",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1126,
+      "sourceId": 1798870015
+    },
+    {
       "monsterId": 131,
       "pokemon": "Lapras",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 2164,
+      "secondsAgo": 2448,
       "sourceId": 1798868693
     },
     {
@@ -49,8 +46,8 @@
       "pokemon": "Snover",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1438,
-      "sourceId": 1798869419
+      "secondsAgo": 1723,
+      "sourceId": 1798869418
     }
   ],
   "alpha": {
