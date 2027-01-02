@@ -1,55 +1,52 @@
 {
-  "fetchedAt": "2027-01-02T08:25:41.539Z",
+  "fetchedAt": "2027-01-02T08:30:59.825Z",
   "swarms": [
-    {
-      "monsterId": 120,
-      "pokemon": "staryu",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798878516,
-      "despawnTimestamp": 1798878516,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T08:28:36.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 220,
       "pokemon": "swinub",
       "region": "Johto",
       "location": "",
       "sourceId": 1798878741,
-      "despawnTimestamp": 1798878741,
+      "despawnTimestamp": 1798878740,
       "hasValuable": false,
       "timestampUtc": "2027-01-02T08:32:21.000Z",
       "publishedBy": ""
+    },
+    {
+      "monsterId": 361,
+      "pokemon": "Snorunt",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798879462,
+      "despawnTimestamp": 1798879462,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-02T08:44:22.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
+    {
+      "monsterId": 120,
+      "pokemon": "staryu",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1043,
+      "sourceId": 1798877616
     },
     {
       "monsterId": 131,
       "pokemon": "lapras",
       "region": "Hoenn",
       "location": "",
-      "sourceId": 1798878415,
-      "despawnTimestamp": 1798878415,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T08:26:55.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 363,
-      "pokemon": "spheal",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 1193,
-      "sourceId": 1798877148
+      "secondsAgo": 1143,
+      "sourceId": 1798877516
     },
     {
       "monsterId": 471,
       "pokemon": "Glaceon",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1113,
+      "secondsAgo": 1431,
       "sourceId": 1798877228
     }
   ],
