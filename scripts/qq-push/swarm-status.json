@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T08:00:58.945Z",
+  "fetchedAt": "2027-01-02T08:06:15.063Z",
   "swarms": [
     {
       "monsterId": 234,
@@ -7,20 +7,9 @@
       "region": "Kanto",
       "location": "",
       "sourceId": 1798877301,
-      "despawnTimestamp": 1798877300,
+      "despawnTimestamp": 1798877301,
       "hasValuable": false,
       "timestampUtc": "2027-01-02T08:08:21.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 433,
-      "pokemon": "Chingling",
-      "region": "Johto",
-      "location": "",
-      "sourceId": 1798876864,
-      "despawnTimestamp": 1798876863,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T08:01:04.000Z",
       "publishedBy": ""
     },
     {
@@ -35,25 +24,33 @@
       "publishedBy": ""
     },
     {
-      "monsterId": 131,
-      "pokemon": "Lapras",
-      "region": "Unova",
+      "monsterId": 363,
+      "pokemon": "spheal",
+      "region": "Sinnoh",
       "location": "",
-      "sourceId": 1798877035,
-      "despawnTimestamp": 1798877034,
+      "sourceId": 1798878048,
+      "despawnTimestamp": 1798878048,
       "hasValuable": false,
-      "timestampUtc": "2027-01-02T08:03:55.000Z",
+      "timestampUtc": "2027-01-02T08:20:48.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 120,
-      "pokemon": "Staryu",
-      "region": "Sinnoh",
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Johto",
       "location": "",
-      "secondsAgo": 1987,
-      "sourceId": 1798874871
+      "secondsAgo": 1210,
+      "sourceId": 1798875965
+    },
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Unova",
+      "location": "",
+      "secondsAgo": 1039,
+      "sourceId": 1798876136
     }
   ],
   "alpha": {
