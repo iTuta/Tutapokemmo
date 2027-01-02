@@ -1,53 +1,53 @@
 {
-  "fetchedAt": "2027-01-02T11:20:45.851Z",
+  "fetchedAt": "2027-01-02T11:25:55.289Z",
   "swarms": [
+    {
+      "monsterId": 471,
+      "pokemon": "glaceon",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798889815,
+      "despawnTimestamp": 1798889815,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-02T11:36:55.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 363,
+      "pokemon": "spheal",
+      "region": "Sinnoh",
+      "location": "",
+      "sourceId": 1798889850,
+      "despawnTimestamp": 1798889850,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-02T11:37:30.000Z",
+      "publishedBy": ""
+    }
+  ],
+  "lastSeen": [
     {
       "monsterId": 225,
       "pokemon": "delibird",
       "region": "Kanto",
       "location": "",
-      "sourceId": 1798889041,
-      "despawnTimestamp": 1798889040,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T11:24:01.000Z",
-      "publishedBy": ""
+      "secondsAgo": 1013,
+      "sourceId": 1798888142
+    },
+    {
+      "monsterId": 86,
+      "pokemon": "Seel",
+      "region": "Johto",
+      "location": "",
+      "secondsAgo": 6728,
+      "sourceId": 1798882427
     },
     {
       "monsterId": 234,
       "pokemon": "stantler",
       "region": "Unova",
       "location": "",
-      "sourceId": 1798888858,
-      "despawnTimestamp": 1798888858,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T11:20:58.000Z",
-      "publishedBy": ""
-    }
-  ],
-  "lastSeen": [
-    {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 6418,
-      "sourceId": 1798882427
-    },
-    {
-      "monsterId": 86,
-      "pokemon": "seel",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 2086,
-      "sourceId": 1798886759
-    },
-    {
-      "monsterId": 361,
-      "pokemon": "snorunt",
-      "region": "Sinnoh",
-      "location": "",
-      "secondsAgo": 1259,
-      "sourceId": 1798887586
+      "secondsAgo": 1196,
+      "sourceId": 1798887959
     }
   ],
   "alpha": {
