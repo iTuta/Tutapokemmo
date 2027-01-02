@@ -1,13 +1,24 @@
 {
-  "fetchedAt": "2027-01-02T06:40:52.945Z",
+  "fetchedAt": "2027-01-02T06:45:50.132Z",
   "swarms": [
+    {
+      "monsterId": 363,
+      "pokemon": "Spheal",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798873220,
+      "despawnTimestamp": 1798873220,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-02T07:00:20.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 225,
       "pokemon": "Delibird",
       "region": "Johto",
       "location": "",
       "sourceId": 1798872579,
-      "despawnTimestamp": 1798872578,
+      "despawnTimestamp": 1798872579,
       "hasValuable": false,
       "timestampUtc": "2027-01-02T06:49:39.000Z",
       "publishedBy": ""
@@ -26,28 +37,20 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 234,
-      "pokemon": "stantler",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 2037,
-      "sourceId": 1798870015
-    },
-    {
       "monsterId": 120,
       "pokemon": "staryu",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1655,
-      "sourceId": 1798870397
+      "secondsAgo": 1952,
+      "sourceId": 1798870398
     },
     {
       "monsterId": 585,
       "pokemon": "deerling",
       "region": "Unova",
       "location": "",
-      "secondsAgo": 1385,
-      "sourceId": 1798870667
+      "secondsAgo": 1682,
+      "sourceId": 1798870668
     }
   ],
   "alpha": {
