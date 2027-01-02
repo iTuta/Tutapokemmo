@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2027-01-02T08:55:56.865Z",
+  "fetchedAt": "2027-01-02T09:01:02.017Z",
   "swarms": [
-    {
-      "monsterId": 585,
-      "pokemon": "Deerling",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798880398,
-      "despawnTimestamp": 1798880397,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T08:59:58.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 433,
       "pokemon": "Chingling",
@@ -26,11 +15,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 585,
+      "pokemon": "Deerling",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 963,
+      "sourceId": 1798879498
+    },
+    {
       "monsterId": 238,
       "pokemon": "Smoochum",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 1109,
+      "secondsAgo": 1414,
       "sourceId": 1798879047
     },
     {
@@ -38,7 +35,7 @@
       "pokemon": "Pineco",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1331,
+      "secondsAgo": 1636,
       "sourceId": 1798878825
     },
     {
@@ -46,7 +43,7 @@
       "pokemon": "Snorunt",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1593,
+      "secondsAgo": 1898,
       "sourceId": 1798878563
     }
   ],
