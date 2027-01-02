@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2027-01-02T07:50:55.310Z",
+  "fetchedAt": "2027-01-02T07:56:09.383Z",
   "swarms": [
+    {
+      "monsterId": 234,
+      "pokemon": "Stantler",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798877301,
+      "despawnTimestamp": 1798877301,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-02T08:08:21.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 433,
       "pokemon": "Chingling",
@@ -10,6 +21,17 @@
       "despawnTimestamp": 1798876863,
       "hasValuable": false,
       "timestampUtc": "2027-01-02T08:01:04.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 225,
+      "pokemon": "delibird",
+      "region": "Hoenn",
+      "location": "",
+      "sourceId": 1798877457,
+      "despawnTimestamp": 1798877457,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-02T08:10:57.000Z",
       "publishedBy": ""
     },
     {
@@ -26,27 +48,11 @@
   ],
   "lastSeen": [
     {
-      "monsterId": 86,
-      "pokemon": "Seel",
-      "region": "Kanto",
-      "location": "",
-      "secondsAgo": 1276,
-      "sourceId": 1798874979
-    },
-    {
-      "monsterId": 220,
-      "pokemon": "swinub",
-      "region": "Hoenn",
-      "location": "",
-      "secondsAgo": 1677,
-      "sourceId": 1798874578
-    },
-    {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1383,
+      "secondsAgo": 1697,
       "sourceId": 1798874872
     }
   ],
