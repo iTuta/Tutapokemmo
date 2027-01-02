@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2027-01-02T05:46:24.911Z",
+  "fetchedAt": "2027-01-02T05:50:52.545Z",
   "swarms": [
-    {
-      "monsterId": 433,
-      "pokemon": "chingling",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798868911,
-      "despawnTimestamp": 1798868910,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T05:48:31.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 131,
       "pokemon": "Lapras",
@@ -21,17 +10,6 @@
       "despawnTimestamp": 1798869592,
       "hasValuable": false,
       "timestampUtc": "2027-01-02T05:59:53.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 225,
-      "pokemon": "delibird",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798868825,
-      "despawnTimestamp": 1798868825,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T05:47:05.000Z",
       "publishedBy": ""
     },
     {
@@ -51,13 +29,30 @@
       "region": "Unova",
       "location": "",
       "sourceId": 1798869543,
-      "despawnTimestamp": 1798869542,
+      "despawnTimestamp": 1798869543,
       "hasValuable": false,
       "timestampUtc": "2027-01-02T05:59:03.000Z",
       "publishedBy": ""
     }
   ],
-  "lastSeen": [],
+  "lastSeen": [
+    {
+      "monsterId": 433,
+      "pokemon": "chingling",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 1040,
+      "sourceId": 1798868012
+    },
+    {
+      "monsterId": 225,
+      "pokemon": "delibird",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 1126,
+      "sourceId": 1798867926
+    }
+  ],
   "alpha": {
     "monsterId": 444,
     "pokemon": "Gabite",
