@@ -1,56 +1,53 @@
 {
-  "fetchedAt": "2027-01-02T12:40:49.390Z",
+  "fetchedAt": "2027-01-02T12:45:51.544Z",
   "swarms": [
+    {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Kanto",
+      "location": "",
+      "sourceId": 1798894800,
+      "despawnTimestamp": 1798894800,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-02T13:00:00.000Z",
+      "publishedBy": ""
+    },
     {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Johto",
       "location": "",
       "sourceId": 1798894454,
-      "despawnTimestamp": 1798894454,
+      "despawnTimestamp": 1798894453,
       "hasValuable": false,
       "timestampUtc": "2027-01-02T12:54:14.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 459,
-      "pokemon": "Snover",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798893804,
-      "despawnTimestamp": 1798893804,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T12:43:24.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 433,
-      "pokemon": "Chingling",
-      "region": "Unova",
-      "location": "",
-      "sourceId": 1798893910,
-      "despawnTimestamp": 1798893910,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T12:45:10.000Z",
       "publishedBy": ""
     }
   ],
   "lastSeen": [
     {
-      "monsterId": 585,
-      "pokemon": "Deerling",
-      "region": "Kanto",
+      "monsterId": 459,
+      "pokemon": "Snover",
+      "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1966,
-      "sourceId": 1798891683
+      "secondsAgo": 1047,
+      "sourceId": 1798892904
     },
     {
       "monsterId": 204,
       "pokemon": "pineco",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1461,
-      "sourceId": 1798892188
+      "secondsAgo": 1764,
+      "sourceId": 1798892187
+    },
+    {
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Unova",
+      "location": "",
+      "secondsAgo": 941,
+      "sourceId": 1798893010
     }
   ],
   "alpha": {
