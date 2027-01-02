@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2027-01-02T12:55:45.688Z",
+  "fetchedAt": "2027-01-02T13:01:02.019Z",
   "swarms": [
-    {
-      "monsterId": 471,
-      "pokemon": "Glaceon",
-      "region": "Kanto",
-      "location": "",
-      "sourceId": 1798894800,
-      "despawnTimestamp": 1798894800,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T13:00:00.000Z",
-      "publishedBy": ""
-    },
     {
       "monsterId": 131,
       "pokemon": "Lapras",
@@ -48,11 +37,19 @@
   ],
   "lastSeen": [
     {
+      "monsterId": 471,
+      "pokemon": "Glaceon",
+      "region": "Kanto",
+      "location": "",
+      "secondsAgo": 960,
+      "sourceId": 1798893901
+    },
+    {
       "monsterId": 120,
       "pokemon": "Staryu",
       "region": "Johto",
       "location": "",
-      "secondsAgo": 991,
+      "secondsAgo": 1307,
       "sourceId": 1798893554
     }
   ],
