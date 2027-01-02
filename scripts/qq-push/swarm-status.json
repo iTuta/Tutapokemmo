@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:45:51.744Z",
+  "fetchedAt": "2027-01-02T00:50:40.984Z",
   "swarms": [
     {
       "monsterId": 585,
@@ -18,20 +18,9 @@
       "region": "Johto",
       "location": "",
       "sourceId": 1798851265,
-      "despawnTimestamp": 1798851265,
+      "despawnTimestamp": 1798851264,
       "hasValuable": false,
       "timestampUtc": "2027-01-02T00:54:25.000Z",
-      "publishedBy": ""
-    },
-    {
-      "monsterId": 204,
-      "pokemon": "Pineco",
-      "region": "Hoenn",
-      "location": "",
-      "sourceId": 1798851028,
-      "despawnTimestamp": 1798851027,
-      "hasValuable": false,
-      "timestampUtc": "2027-01-02T00:50:28.000Z",
       "publishedBy": ""
     },
     {
@@ -51,13 +40,22 @@
       "region": "Unova",
       "location": "",
       "sourceId": 1798851553,
-      "despawnTimestamp": 1798851553,
+      "despawnTimestamp": 1798851552,
       "hasValuable": false,
       "timestampUtc": "2027-01-02T00:59:13.000Z",
       "publishedBy": ""
     }
   ],
-  "lastSeen": [],
+  "lastSeen": [
+    {
+      "monsterId": 204,
+      "pokemon": "Pineco",
+      "region": "Hoenn",
+      "location": "",
+      "secondsAgo": 912,
+      "sourceId": 1798850128
+    }
+  ],
   "alpha": {
     "monsterId": 354,
     "pokemon": "Banette",
