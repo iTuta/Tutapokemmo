@@ -1,29 +1,44 @@
 {
-  "fetchedAt": "2027-01-02T07:45:41.588Z",
-  "swarms": [],
+  "fetchedAt": "2027-01-02T07:50:55.310Z",
+  "swarms": [
+    {
+      "monsterId": 433,
+      "pokemon": "Chingling",
+      "region": "Johto",
+      "location": "",
+      "sourceId": 1798876864,
+      "despawnTimestamp": 1798876863,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-02T08:01:04.000Z",
+      "publishedBy": ""
+    },
+    {
+      "monsterId": 131,
+      "pokemon": "Lapras",
+      "region": "Unova",
+      "location": "",
+      "sourceId": 1798877035,
+      "despawnTimestamp": 1798877035,
+      "hasValuable": false,
+      "timestampUtc": "2027-01-02T08:03:55.000Z",
+      "publishedBy": ""
+    }
+  ],
   "lastSeen": [
     {
       "monsterId": 86,
       "pokemon": "Seel",
       "region": "Kanto",
       "location": "",
-      "secondsAgo": 962,
+      "secondsAgo": 1276,
       "sourceId": 1798874979
-    },
-    {
-      "monsterId": 225,
-      "pokemon": "Delibird",
-      "region": "Johto",
-      "location": "",
-      "secondsAgo": 4261,
-      "sourceId": 1798871680
     },
     {
       "monsterId": 220,
       "pokemon": "swinub",
       "region": "Hoenn",
       "location": "",
-      "secondsAgo": 1363,
+      "secondsAgo": 1677,
       "sourceId": 1798874578
     },
     {
@@ -31,16 +46,8 @@
       "pokemon": "Staryu",
       "region": "Sinnoh",
       "location": "",
-      "secondsAgo": 1070,
-      "sourceId": 1798874871
-    },
-    {
-      "monsterId": 238,
-      "pokemon": "smoochum",
-      "region": "Unova",
-      "location": "",
-      "secondsAgo": 1707,
-      "sourceId": 1798874234
+      "secondsAgo": 1383,
+      "sourceId": 1798874872
     }
   ],
   "alpha": {
